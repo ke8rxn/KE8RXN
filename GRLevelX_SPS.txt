@@ -3,9 +3,18 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-03 20:45:18 UTC
+; Generated: 2026-12-03 20:50:27 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 3 at 2:37PM CST by NWS Lake Charles LA\nExpires: 2026-12-03 21:00 Z\nAt 237 PM CST, Doppler radar was tracking a strong thunderstorm over Burr Ferry, or 8 miles southeast of Toledo Bend Dam, moving northeast at 45 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Leesville, Anacoco and Burr Ferry.\nGenerated: 2026-12-03 20:45:18 UTC"
+Line: 2,,"Special Weather Statement issued December 3 at 2:45PM CST by NWS Lake Charles LA\nExpires: 2026-12-03 21:15 Z\nAt 245 PM CST, Doppler radar was tracking a strong thunderstorm over Hornbeck, or near Anacoco, moving northeast at 30 mph.  HAZARD...Wind gusts up to 50 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Anacoco and Hornbeck.\nGenerated: 2026-12-03 20:50:27 UTC"
+  31.2500, -93.3700
+  31.2800, -93.4400
+  31.3600, -93.3900
+  31.3600, -93.2300
+  31.2500, -93.3700
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 3 at 2:37PM CST by NWS Lake Charles LA\nExpires: 2026-12-03 21:00 Z\nAt 237 PM CST, Doppler radar was tracking a strong thunderstorm over Burr Ferry, or 8 miles southeast of Toledo Bend Dam, moving northeast at 45 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Leesville, Anacoco and Burr Ferry.\nGenerated: 2026-12-03 20:50:27 UTC"
   31.0800, -93.5900
   31.3600, -93.3200
   31.3600, -93.2700
