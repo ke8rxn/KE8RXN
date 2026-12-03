@@ -3,36 +3,27 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-03 12:25:29 UTC
+; Generated: 2026-12-03 12:30:23 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 3 at 6:20AM CST by NWS Shreveport LA\nExpires: 2026-12-03 13:00 Z\nAt 620 AM CST, Doppler radar was tracking a strong thunderstorm 19 miles southeast of Many, or 30 miles southwest of Natchitoches, moving northeast at 40 mph.  HAZARD...Wind gusts up to 40 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Natchitoches, Provencal, Natchez, Bellwood, Flora, Cypress, Kisatchie, Melrose, Cloutierville, Gorum and Chopin.\nGenerated: 2026-12-03 12:25:29 UTC"
+Line: 2,,"Special Weather Statement issued December 3 at 6:26AM CST by NWS Lake Charles LA\nExpires: 2026-12-03 13:00 Z\nAt 626 AM CST, Doppler radar was tracking a strong thunderstorm 7 miles southeast of Batson, or 8 miles south of Saratoga, moving north at 40 mph.  HAZARD...Pea size hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible.  Locations impacted include... Kountze, Saratoga, Wildwood, Honey Island, Village Mills, Batson and Caney Head.\nGenerated: 2026-12-03 12:30:23 UTC"
+  30.1100, -94.5700
+  30.1200, -94.6000
+  30.2300, -94.6400
+  30.4900, -94.5900
+  30.4900, -94.5400
+  30.6000, -94.5600
+  30.6200, -94.5600
+  30.5300, -94.1500
+  30.1100, -94.4400
+  30.1100, -94.5700
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 3 at 6:20AM CST by NWS Shreveport LA\nExpires: 2026-12-03 13:00 Z\nAt 620 AM CST, Doppler radar was tracking a strong thunderstorm 19 miles southeast of Many, or 30 miles southwest of Natchitoches, moving northeast at 40 mph.  HAZARD...Wind gusts up to 40 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Natchitoches, Provencal, Natchez, Bellwood, Flora, Cypress, Kisatchie, Melrose, Cloutierville, Gorum and Chopin.\nGenerated: 2026-12-03 12:30:23 UTC"
   31.3000, -93.4300
   31.7400, -93.1800
   31.5700, -92.7800
   31.3600, -93.0000
   31.3600, -93.3900
   31.3000, -93.4300
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 3 at 5:47AM CST by NWS Houston/Galveston TX\nExpires: 2026-12-03 12:30 Z\nAt 547 AM CST, Doppler radar was tracking a strong thunderstorm near Smith Point, or 8 miles southeast of Beach City, moving northeast at 35 mph.  HAZARD...Wind gusts up to 40 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor hail damage to vegetation is possible.  Locations impacted include... Eastern Baytown, Beach City, Mont Belvieu, Anahuac, Old River-Winfree, Cove, Hankamer, Wallisville, and Oak Island.\nGenerated: 2026-12-03 12:25:29 UTC"
-  29.5700, -94.7400
-  29.6100, -94.8700
-  29.8800, -94.9600
-  29.9500, -94.6000
-  29.8400, -94.4500
-  29.5700, -94.7400
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 3 at 5:44AM CST by NWS Shreveport LA\nExpires: 2026-12-03 12:30 Z\nAt 544 AM CST, Doppler radar was tracking a strong thunderstorm 10 miles southeast of Hemphill, or 47 miles southeast of Center, moving northeast at 35 mph.  HAZARD...Wind gusts up to 40 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Milam, Many, Zwolle, Hemphill, Florien, Fisher, Columbus, Negreet, Yellowpine, Fairmount and Mount Carmel.\nGenerated: 2026-12-03 12:25:29 UTC"
-  31.1400, -93.9900
-  31.6800, -93.7800
-  31.5200, -93.2900
-  31.2800, -93.4400
-  31.2800, -93.5400
-  31.2400, -93.5600
-  31.2000, -93.5400
-  31.1700, -93.5800
-  31.1400, -93.9900
 End:
