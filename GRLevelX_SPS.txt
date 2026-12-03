@@ -3,9 +3,33 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-03 15:55:16 UTC
+; Generated: 2026-12-03 16:00:31 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 3 at 9:47AM CST by NWS Shreveport LA\nExpires: 2026-12-03 16:30 Z\nAt 947 AM CST, Doppler radar was tracking an area of strong thunderstorms extending from 6 miles west of Ringgold to 15 miles southwest of Jonesboro, or extending from 21 miles south of Minden to 15 miles southwest of Jonesboro, moving northeast at 40 mph.  HAZARD...Wind gusts up to 30 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Ruston, Minden, Grambling, Arcadia, Ringgold, Sibley, Gibsland, Dubberly, Heflin, Simsboro, Hall Summit, Saline, Lucky, Ashland, Castor, Athens and Bienville.\nGenerated: 2026-12-03 15:55:16 UTC"
+Line: 2,,"Special Weather Statement issued December 3 at 7:56AM PST by NWS Eureka CA\nExpires: 2026-12-03 16:45 Z\nAt 756 AM PST, Doppler radar was tracking a line of showers extending from 6 miles south of Bertsch-Oceanview to 12 miles northwest of Trinidad, or extending from 8 miles south of Crescent City to 16 miles southwest of Orick, moving east at 25 mph.  HAZARD...Wind gusts up to 30 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Crescent City, Klamath, Orick, Bertsch-Oceanview, Crescent City North, Klamath Glen and Requa.\nGenerated: 2026-12-03 16:00:31 UTC"
+  41.7800, -124.2500
+  41.7300, -123.8700
+  41.3300, -123.9700
+  41.0800, -124.0600
+  41.1000, -124.1600
+  41.1400, -124.1600
+  41.1400, -124.1400
+  41.2200, -124.1100
+  41.3700, -124.0700
+  41.4400, -124.0600
+  41.5500, -124.0800
+  41.5700, -124.1000
+  41.6000, -124.1000
+  41.6600, -124.1400
+  41.7300, -124.1500
+  41.7500, -124.1800
+  41.7400, -124.1900
+  41.7500, -124.1900
+  41.7500, -124.2200
+  41.7800, -124.2500
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 3 at 9:47AM CST by NWS Shreveport LA\nExpires: 2026-12-03 16:30 Z\nAt 947 AM CST, Doppler radar was tracking an area of strong thunderstorms extending from 6 miles west of Ringgold to 15 miles southwest of Jonesboro, or extending from 21 miles south of Minden to 15 miles southwest of Jonesboro, moving northeast at 40 mph.  HAZARD...Wind gusts up to 30 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Ruston, Minden, Grambling, Arcadia, Ringgold, Sibley, Gibsland, Dubberly, Heflin, Simsboro, Hall Summit, Saline, Lucky, Ashland, Castor, Athens and Bienville.\nGenerated: 2026-12-03 16:00:31 UTC"
   32.1600, -93.4400
   32.7500, -93.2400
   32.8100, -92.8400
@@ -13,17 +37,4 @@ Line: 2,,"Special Weather Statement issued December 3 at 9:47AM CST by NWS Shrev
   32.0300, -92.9300
   32.1500, -93.1500
   32.1600, -93.4400
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 3 at 9:32AM CST by NWS Houston/Galveston TX\nExpires: 2026-12-03 16:00 Z\nAt 932 AM CST, Doppler radar was tracking a line of strong thunderstorms extending from near Willis to over Hooks Airport, or extending from near Willis to near Tomball, moving east at 10 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Conroe, Tomball, Willis, The Woodlands, Spring, Oak Ridge North, Panorama Village, Shenandoah, Cut And Shoot, Woodloch, Chateau Woods and The Woodlands Pavillion.\nGenerated: 2026-12-03 15:55:16 UTC"
-  29.9900, -95.6400
-  30.4800, -95.5000
-  30.5100, -95.4300
-  30.5100, -95.3600
-  30.5400, -95.3600
-  30.5500, -95.2400
-  30.3000, -95.2600
-  29.9900, -95.4400
-  29.9900, -95.6400
 End:
