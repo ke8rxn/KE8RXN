@@ -3,9 +3,9 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-04 05:10:19 UTC
+; Generated: 2026-12-04 05:15:18 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 3 at 11:08PM CST by NWS Shreveport LA\nExpires: 2026-12-04 06:00 Z\nAt 1108 PM CST, Doppler radar was tracking a strong thunderstorm 19 miles south of Montgomery, or 24 miles south of Natchitoches, moving northeast at 40 mph.  HAZARD...Wind gusts up to 40 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Colfax, Dry Prong, Lake Iatt, Aloha, Chopin, Bentley and Gorum.\nGenerated: 2026-12-04 05:10:19 UTC"
+Line: 2,,"Special Weather Statement issued December 3 at 11:08PM CST by NWS Shreveport LA\nExpires: 2026-12-04 06:00 Z\nAt 1108 PM CST, Doppler radar was tracking a strong thunderstorm 19 miles south of Montgomery, or 24 miles south of Natchitoches, moving northeast at 40 mph.  HAZARD...Wind gusts up to 40 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Colfax, Dry Prong, Lake Iatt, Aloha, Chopin, Bentley and Gorum.\nGenerated: 2026-12-04 05:15:18 UTC"
   31.3600, -93.0600
   31.7100, -92.6700
   31.4500, -92.3600
@@ -30,7 +30,7 @@ Line: 2,,"Special Weather Statement issued December 3 at 11:08PM CST by NWS Shre
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 3 at 11:03PM CST by NWS Lake Charles LA\nExpires: 2026-12-04 05:30 Z\nAt 1103 PM CST, Doppler radar was tracking a line of strong thunderstorms extending from over Hutton to near Fullerton, or extending from 9 miles northeast of Slagle to 8 miles northwest of Pitkin, moving northeast at 50 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Boyce, Hineston, Slagle, Lena, Fort Polk, Lacamp, Leander, Sieper, Clifton, Hutton, Otis, Flatwoods, Gardner, Elmer, Calcasieu and Simpson.\nGenerated: 2026-12-04 05:10:19 UTC"
+Line: 2,,"Special Weather Statement issued December 3 at 11:03PM CST by NWS Lake Charles LA\nExpires: 2026-12-04 05:30 Z\nAt 1103 PM CST, Doppler radar was tracking a line of strong thunderstorms extending from over Hutton to near Fullerton, or extending from 9 miles northeast of Slagle to 8 miles northwest of Pitkin, moving northeast at 50 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Boyce, Hineston, Slagle, Lena, Fort Polk, Lacamp, Leander, Sieper, Clifton, Hutton, Otis, Flatwoods, Gardner, Elmer, Calcasieu and Simpson.\nGenerated: 2026-12-04 05:15:18 UTC"
   30.9200, -93.2400
   31.3300, -93.1400
   31.3600, -93.0800
@@ -51,40 +51,4 @@ Line: 2,,"Special Weather Statement issued December 3 at 11:03PM CST by NWS Lake
   31.3900, -92.6300
   31.1200, -92.6200
   30.9200, -93.2400
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 3 at 10:42PM CST by NWS Shreveport LA\nExpires: 2026-12-04 05:15 Z\nAt 1042 PM CST, Doppler radar was tracking an area of strong thunderstorms 17 miles southeast of Many, or 20 miles south of Natchitoches, moving northeast at 40 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Montgomery, Natchez, Bellwood, Cypress, Flora, Melrose, Cloutierville, Bermuda and Kisatchie.\nGenerated: 2026-12-04 05:10:19 UTC"
-  31.3600, -93.3900
-  31.7600, -93.0100
-  31.7400, -92.9700
-  31.7300, -92.9700
-  31.7100, -92.9800
-  31.7100, -92.9200
-  31.6200, -92.7700
-  31.3600, -93.0700
-  31.3600, -93.3900
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 3 at 8:39PM PST by NWS Eureka CA\nExpires: 2026-12-04 05:15 Z\nAt 839 PM PST, Doppler radar was tracking a strong thunderstorm 7 miles west of Eureka, moving southeast at 15 mph.  HAZARD...Wind gusts up to 30 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Eureka, Maple Creek, Freshwater, Kneeland, Pine Hills, Cutten, Myrtletown, Bayview, Humboldt Hill and Hydesville.\nGenerated: 2026-12-04 05:10:19 UTC"
-  40.5400, -124.0100
-  40.6900, -124.2800
-  40.7600, -124.2300
-  40.7400, -124.2300
-  40.7000, -124.2700
-  40.6800, -124.2200
-  40.7000, -124.2200
-  40.7100, -124.2100
-  40.7400, -124.2200
-  40.7500, -124.2000
-  40.7700, -124.2000
-  40.7600, -124.1900
-  40.8000, -124.1800
-  40.8100, -124.1500
-  40.8100, -124.1200
-  40.8200, -124.0900
-  40.8400, -124.0800
-  40.7700, -123.8600
-  40.5400, -124.0100
 End:
