@@ -3,30 +3,28 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-04 21:55:18 UTC
+; Generated: 2026-12-04 22:00:30 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 4 at 3:33PM CST by NWS Birmingham AL\nExpires: 2026-12-04 22:00 Z\nAt 333 PM CST, Doppler radar was tracking a strong thunderstorm near Texasville, or 13 miles northwest of Abbeville, moving northeast at 30 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Eufaula, Richards Crossroads, Osco, and Baker Hill.  This includes the following highways... US Highway 82 near mile marker 237. US Highway 431 between mile markers 53 and 66.\nGenerated: 2026-12-04 21:55:18 UTC"
-  31.7100, -85.3800
-  31.7600, -85.4300
-  31.9400, -85.2200
-  31.9100, -85.1100
-  31.9000, -85.1100
-  31.8900, -85.1300
-  31.8800, -85.1300
-  31.8600, -85.1400
-  31.8000, -85.1300
-  31.7700, -85.1500
-  31.7700, -85.1600
-  31.7600, -85.1700
-  31.7000, -85.3400
-  31.7100, -85.3800
+Line: 2,,"Special Weather Statement issued December 4 at 4:00PM CST by NWS Jackson MS\nExpires: 2026-12-04 23:00 Z\nAt 400 PM CST, Doppler radar was tracking a strong thunderstorm over Lone Star, or 9 miles northeast of Prentiss, moving east at 25 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  This strong thunderstorm will be near... Mount Olive around 405 PM CST. Collins around 410 PM CST.\nGenerated: 2026-12-04 22:00:30 UTC"
+  31.7200, -89.8200
+  31.7900, -89.5500
+  31.8000, -89.4000
+  31.6300, -89.4000
+  31.6300, -89.7600
+  31.7200, -89.8200
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 4 at 4:23PM EST by NWS Jacksonville FL\nExpires: 2026-12-04 22:00 Z\nAt 423 PM EST, Doppler radar was tracking a strong thunderstorm near Mcalpin, or 7 miles south of Live Oak, moving east at 15 mph.  HAZARD...Wind gusts up to 50 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Live Oak, White Springs, Wellborn and Houston.\nGenerated: 2026-12-04 21:55:18 UTC"
-  30.1300, -83.0500
-  30.3300, -83.0600
-  30.4000, -82.7600
-  30.1700, -82.7100
-  30.1300, -83.0500
+Line: 2,,"Special Weather Statement issued December 4 at 4:59PM EST by NWS Jacksonville FL\nExpires: 2026-12-04 22:30 Z\nAt 459 PM EST, Doppler radar was tracking a strong thunderstorm near Wellborn, or 9 miles west of Lake City, moving east at 20 mph.  HAZARD...Landspouts and wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Lake City, Winfield, Suwannee Valley, Five Points, Wellborn and Watertown.\nGenerated: 2026-12-04 22:00:30 UTC"
+  30.1300, -82.8700
+  30.3000, -82.8800
+  30.3200, -82.7600
+  30.3200, -82.7400
+  30.3300, -82.7400
+  30.3300, -82.7200
+  30.3200, -82.7200
+  30.3300, -82.7100
+  30.3500, -82.6000
+  30.1300, -82.5900
+  30.1300, -82.8700
 End:
