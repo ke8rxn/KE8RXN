@@ -3,9 +3,20 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-04 18:55:15 UTC
+; Generated: 2026-12-04 19:00:30 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 4 at 12:49PM CST by NWS Jackson MS\nExpires: 2026-12-04 19:45 Z\nAt 1249 PM CST, Doppler radar was tracking a strong thunderstorm near Duffee, or 8 miles east of Decatur, moving east at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  This strong thunderstorm will be near... Meridian, Collinsville, Duffee, Suqualena, and Martin around 1255 PM CST. Prismatic around 100 PM CST. Meridian Station, Daleville, and Blackwater around 105 PM CST. Lauderdale around 115 PM CST. Tamola around 120 PM CST. Porterville around 125 PM CST.\nGenerated: 2026-12-04 18:55:15 UTC"
+Line: 2,,"Special Weather Statement issued December 4 at 1:56PM EST by NWS Peachtree City GA\nExpires: 2026-12-04 19:30 Z\nAt 156 PM EST, Doppler radar was tracking line of strong thunderstorms along a line from 8 miles south of Bishop to 8 miles southeast of Monticello, or along a line from 10 miles northeast of Madison to 8 miles southeast of Monticello, moving east at 40 mph.  HAZARD...40 to 50 mph wind, up to penny sized hail, frequent cloud to ground lightning and heavy rain.  SOURCE...Radar indicated.  IMPACT...Expect minor damage to tree limbs and blowing around of light, unsecured objects. Heavy rain may cause temporary street flooding especially in poor drainage areas.  Locations impacted include... Eatonton, Madison, Greensboro, Monticello, Sparta, Crawfordville, Union Point, Woodville, White Plains, Siloam, Shady Dale, Maxeys, Rayle, Buckhead, Phoenix, Reynolds at Lake Oconee, Liberty, Stephens and Meriwether.\nGenerated: 2026-12-04 19:00:30 UTC"
+  33.1200, -83.8000
+  33.4700, -83.5700
+  33.7900, -83.4800
+  33.8600, -82.8200
+  33.4400, -82.9000
+  33.1400, -83.0300
+  33.1200, -83.8000
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 4 at 12:49PM CST by NWS Jackson MS\nExpires: 2026-12-04 19:45 Z\nAt 1249 PM CST, Doppler radar was tracking a strong thunderstorm near Duffee, or 8 miles east of Decatur, moving east at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  This strong thunderstorm will be near... Meridian, Collinsville, Duffee, Suqualena, and Martin around 1255 PM CST. Prismatic around 100 PM CST. Meridian Station, Daleville, and Blackwater around 105 PM CST. Lauderdale around 115 PM CST. Tamola around 120 PM CST. Porterville around 125 PM CST.\nGenerated: 2026-12-04 19:00:30 UTC"
   32.3600, -88.4100
   32.2400, -88.9300
   32.5500, -88.9300
@@ -13,25 +24,4 @@ Line: 2,,"Special Weather Statement issued December 4 at 12:49PM CST by NWS Jack
   32.5800, -89.0800
   32.8700, -88.3600
   32.3600, -88.4100
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 4 at 1:32PM EST by NWS Peachtree City GA\nExpires: 2026-12-04 19:00 Z\nAt 132 PM EST, Doppler radar was tracking a strong thunderstorm 7 miles southwest of Mansfield, or 11 miles northwest of Monticello, moving northeast at 40 mph.  HAZARD...Up to 40 mph wind, frequent cloud to ground lightning and heavy rain.  SOURCE...Radar indicated.  IMPACT...Expect minor damage to tree limbs and blowing around of light, unsecured objects. Heavy rain may cause temporary street flooding especially in poor drainage areas.  Locations impacted include... Madison, Rutledge, Newborn, Mansfield, Shady Dale, Stewart, Farrar, Calvin, Eudora, Godfrey, North Alcovy and Turtle Cove.\nGenerated: 2026-12-04 18:55:15 UTC"
-  33.3300, -83.8500
-  33.4900, -83.8600
-  33.6600, -83.5500
-  33.4400, -83.4100
-  33.3100, -83.8400
-  33.3300, -83.8400
-  33.3300, -83.8500
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 4 at 12:03PM CST by NWS Jackson MS\nExpires: 2026-12-04 19:00 Z\nAt 1203 PM CST, Doppler radar was tracking a strong thunderstorm near Homewood, or 9 miles south of Forest, moving northeast at 40 mph.  HAZARD...Wind gusts up to 50 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor hail damage to vegetation is possible.  This strong thunderstorm will be near... Lake, Roberts, and Lawrence around 1210 PM CST. Newton around 1215 PM CST. Decatur around 1225 PM CST. Hickory around 1230 PM CST. Duffee and Little Rock around 1240 PM CST. Chunky around 1245 PM CST.\nGenerated: 2026-12-04 18:55:15 UTC"
-  32.0800, -89.5900
-  32.2100, -89.5400
-  32.3000, -89.5500
-  32.5700, -88.9200
-  32.2200, -88.9100
-  32.0800, -89.5900
 End:
