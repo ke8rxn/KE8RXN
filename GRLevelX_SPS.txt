@@ -3,9 +3,34 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-04 08:55:18 UTC
+; Generated: 2026-12-04 09:00:30 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 4 at 12:54AM PST by NWS Eureka CA\nExpires: 2026-12-04 09:15 Z\nAt 1254 AM PST, Doppler radar was tracking strong showers over Rio Dell and Fortuna, or 10 miles west of Grizzly Creek Redwoods State Park, moving southeast at 35 mph.  HAZARD...Pea size hail.  SOURCE...Radar indicated.  IMPACT...Accumulating small hail and ponding water over roadways and hazardous conditions to motorists.  Locations impacted include... Fortuna, Rio Dell, Scotia, Carlotta, Rohnerville and Hydesville.\nGenerated: 2026-12-04 08:55:18 UTC"
+Line: 2,,"Special Weather Statement issued December 4 at 2:58AM CST by NWS Shreveport LA\nExpires: 2026-12-04 09:30 Z\nAt 258 AM CST, Doppler radar was tracking an area of strong thunderstorms 9 miles southwest of Midway, or 35 miles southeast of Winnfield, moving northeast at 35 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Jena, Midway, Nebo, Catahoula Lake and Rogers.\nGenerated: 2026-12-04 09:00:30 UTC"
+  31.4800, -92.2400
+  31.5100, -92.2500
+  31.5000, -92.2500
+  31.5200, -92.2700
+  31.5300, -92.2700
+  31.5500, -92.3000
+  31.5700, -92.3000
+  31.5800, -92.3200
+  31.5900, -92.3100
+  31.6000, -92.3400
+  31.9200, -92.0100
+  31.5200, -92.0100
+  31.4400, -92.1600
+  31.4500, -92.1600
+  31.4600, -92.1700
+  31.4700, -92.1600
+  31.4700, -92.1900
+  31.4900, -92.2200
+  31.4900, -92.2400
+  31.4800, -92.2300
+  31.4800, -92.2400
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 4 at 12:54AM PST by NWS Eureka CA\nExpires: 2026-12-04 09:15 Z\nAt 1254 AM PST, Doppler radar was tracking strong showers over Rio Dell and Fortuna, or 10 miles west of Grizzly Creek Redwoods State Park, moving southeast at 35 mph.  HAZARD...Pea size hail.  SOURCE...Radar indicated.  IMPACT...Accumulating small hail and ponding water over roadways and hazardous conditions to motorists.  Locations impacted include... Fortuna, Rio Dell, Scotia, Carlotta, Rohnerville and Hydesville.\nGenerated: 2026-12-04 09:00:30 UTC"
   40.5400, -124.2900
   40.6000, -124.1600
   40.5800, -124.0900
@@ -23,27 +48,4 @@ Line: 2,,"Special Weather Statement issued December 4 at 12:54AM PST by NWS Eure
   40.4700, -124.0700
   40.3900, -124.1800
   40.5400, -124.2900
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 4 at 2:22AM CST by NWS Shreveport LA\nExpires: 2026-12-04 09:00 Z\nAt 222 AM CST, Doppler radar was tracking an area of strong thunderstorms 10 miles southeast of Colfax, or 36 miles southeast of Natchitoches, moving northeast at 50 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Jena, Midway, Pollock, Dry Prong, Georgetown, Fishville, Bentley, Zenoria, Rogers, Rochelle, Williana and Nebo.\nGenerated: 2026-12-04 08:55:18 UTC"
-  31.5000, -92.7000
-  31.8000, -92.4700
-  31.8000, -92.3600
-  31.6400, -92.0100
-  31.4500, -92.3300
-  31.3900, -92.6300
-  31.3900, -92.6600
-  31.4100, -92.6700
-  31.4000, -92.6800
-  31.4000, -92.7000
-  31.4200, -92.6800
-  31.4300, -92.6900
-  31.4500, -92.6800
-  31.4500, -92.7100
-  31.4700, -92.7100
-  31.4700, -92.6900
-  31.4900, -92.7000
-  31.5000, -92.6800
-  31.5000, -92.7000
 End:
