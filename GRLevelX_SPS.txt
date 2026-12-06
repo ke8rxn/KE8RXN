@@ -3,9 +3,34 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-06 20:40:18 UTC
+; Generated: 2026-12-06 20:45:18 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 6 at 3:34PM EST by NWS Louisville KY\nExpires: 2026-12-06 21:00 Z\nAt 334 PM EST /234 PM CST/, Doppler radar was tracking a line of showers extending from over Windsor to over Hegira, or extending from 13 miles south of Liberty to 8 miles west of Albany, moving east at 30 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Albany, Jamestown, Rowena, Sewellton, Long Bottom, Cumberland City, Helm, Karlus, Manntown and Narvel.\nGenerated: 2026-12-06 20:40:18 UTC"
+Line: 2,,"Special Weather Statement issued December 6 at 3:42PM EST by NWS Jackson KY\nExpires: 2026-12-06 21:15 Z\nAt 342 PM EST, Doppler radar was tracking a line of showers extending from 6 miles northwest of Woodstock to over Albany, or extending from 15 miles west of Mount Vernon to 17 miles southwest of Monticello, moving east at 45 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Somerset, Monticello, Whitley City, Science Hill, Burnside, General Burnside S.P., Tateville, Bronston, Quinton, Elihu, Sloans Valley, Somerset Pulaski Airport, Kidder, Alpine, Frazer, Ruth, Delta, Greenwood, Pulaski County Park and Grade.\nGenerated: 2026-12-06 20:45:18 UTC"
+  37.0900, -84.9100
+  37.1500, -84.8500
+  37.3000, -84.6400
+  37.2700, -84.0900
+  36.6800, -84.4300
+  36.6600, -85.0000
+  36.6700, -85.0100
+  36.6800, -85.0000
+  36.7000, -85.0200
+  36.7500, -85.0000
+  36.8100, -85.0300
+  36.8300, -85.0600
+  36.8600, -85.0600
+  36.9200, -84.9600
+  36.9600, -84.9500
+  36.9600, -84.9300
+  36.9500, -84.9100
+  37.0000, -84.8400
+  37.0100, -84.8600
+  37.0500, -84.9100
+  37.0900, -84.9100
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 6 at 3:34PM EST by NWS Louisville KY\nExpires: 2026-12-06 21:00 Z\nAt 334 PM EST /234 PM CST/, Doppler radar was tracking a line of showers extending from over Windsor to over Hegira, or extending from 13 miles south of Liberty to 8 miles west of Albany, moving east at 30 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Albany, Jamestown, Rowena, Sewellton, Long Bottom, Cumberland City, Helm, Karlus, Manntown and Narvel.\nGenerated: 2026-12-06 20:45:18 UTC"
   36.6500, -85.0000
   36.7100, -85.3400
   37.2200, -84.8800
@@ -24,16 +49,7 @@ Line: 2,,"Special Weather Statement issued December 6 at 3:34PM EST by NWS Louis
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 6 at 3:17PM EST by NWS Jackson KY\nExpires: 2026-12-06 20:45 Z\nAt 317 PM EST, Doppler radar was tracking a shower over Hollybush, or 8 miles east of Hindman, moving northeast at 55 mph.  HAZARD...Wind gusts up to 30 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Pikeville, Hindman, Estill, Coal Run Village, Wheelwright, Pippa Passes, Wayland, Craynor, East McDowell, Orkney, McDowell, Buckhorn Hollow, Beaver, Hi Hat, Price, Galveston, Ligon, Drift, Minnie and Blue Moon.\nGenerated: 2026-12-06 20:40:18 UTC"
-  37.2100, -83.0300
-  37.4200, -82.9700
-  37.6700, -82.4700
-  37.4300, -82.3800
-  37.2100, -83.0300
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 6 at 3:09PM EST by NWS Morristown TN\nExpires: 2026-12-06 21:15 Z\nAt 308 PM EST, Doppler radar was tracking strong thunderstorms along a line extending from Madisonville to 11 miles south of Benton. Movement was east at 30 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Madisonville, Andrews, Murphy, Ducktown, Etowah, Smoky Mountains-Twentymile Creek, Smoky Mountains-Fontana Area, Englewood, Vonore, and Tellico Plains.\nGenerated: 2026-12-06 20:40:18 UTC"
+Line: 2,,"Special Weather Statement issued December 6 at 3:09PM EST by NWS Morristown TN\nExpires: 2026-12-06 21:15 Z\nAt 308 PM EST, Doppler radar was tracking strong thunderstorms along a line extending from Madisonville to 11 miles south of Benton. Movement was east at 30 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Madisonville, Andrews, Murphy, Ducktown, Etowah, Smoky Mountains-Twentymile Creek, Smoky Mountains-Fontana Area, Englewood, Vonore, and Tellico Plains.\nGenerated: 2026-12-06 20:45:18 UTC"
   34.9900, -84.7000
   35.0000, -84.7000
   35.5900, -84.4000
@@ -55,39 +71,4 @@ Line: 2,,"Special Weather Statement issued December 6 at 3:09PM EST by NWS Morri
   35.2400, -83.7700
   34.9900, -83.8800
   34.9900, -84.7000
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 6 at 3:09PM EST by NWS Charleston WV\nExpires: 2026-12-06 20:45 Z\nAt 308 PM EST, a shower was located near Grayson Lake State Park, moving northeast at 45 mph.  Winds up to 45 mph are possible with this shower, which may down weakened trees.  Locations impacted include... Huntington, Ashland, Ironton, Grayson, Louisa, Coal Grove, Wayne, Blaine, Cannonsburg, Grayson Lake State Park, Yatesville Lake State Park, Kenova, Catlettsburg, Ceredo, Fort Gay, Webbville, Princess, Coalton, Denton, and Burnaugh.  This includes the following highways... Interstate 64 in Kentucky between mile markers 172 and 191. Interstate 64 in West Virginia between mile markers 1 and 5.\nGenerated: 2026-12-06 20:40:18 UTC"
-  38.5900, -82.6600
-  38.1900, -82.3400
-  37.9700, -83.0200
-  38.0000, -83.0200
-  38.0400, -83.0000
-  38.0500, -82.9600
-  38.0900, -82.9300
-  38.1000, -82.9100
-  38.1200, -82.8900
-  38.1300, -82.9100
-  38.1700, -82.9200
-  38.1700, -82.9800
-  38.2000, -83.0100
-  38.2000, -83.0400
-  38.1800, -83.0500
-  38.2200, -83.0800
-  38.5900, -82.6600
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 6 at 2:56PM EST by NWS Morristown TN\nExpires: 2026-12-06 20:45 Z\nAt 256 PM EST, Doppler radar was tracking strong thunderstorms along a line extending from near Plainview to near Rockford. Movement was northeast at 60 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Knoxville, Morristown, Sevierville, Alcoa, Jefferson City, Dandridge, Maynardville, Sneedville, Rutledge, and Bean Station.\nGenerated: 2026-12-06 20:40:18 UTC"
-  36.4100, -83.2300
-  36.4000, -83.2800
-  36.3800, -83.2900
-  36.3500, -83.2600
-  36.3100, -83.2700
-  36.0300, -83.3800
-  35.8600, -83.9800
-  36.3400, -83.7300
-  36.5900, -83.1500
-  36.4100, -83.2300
 End:
