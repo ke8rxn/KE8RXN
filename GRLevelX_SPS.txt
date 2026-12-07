@@ -3,9 +3,27 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-07 14:10:19 UTC
+; Generated: 2026-12-07 14:15:19 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 7 at 9:01AM EST by NWS Gray ME\nExpires: 2026-12-07 14:30 Z\nAt 901 AM EST, Doppler radar was tracking strong thunderstorms along a line extending from Bradford to near Grafton to near Windsor. Movement was northeast at 75 mph.  HAZARD...Wind gusts of 50 to 55 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Laconia, Franklin, Bethlehem, Lincoln, New London, Moultonborough, Plymouth, Meredith, Ossipee, Grafton, Hanover, Loudon, Alton, Haverhill, Barnstead, Enfield, Canaan, Gilmanton, Canterbury, and Holderness.  This includes the following highways... Interstate 89 between mile markers 16 and 38. Interstate 93 between mile markers 47 and 121.\nGenerated: 2026-12-07 14:10:19 UTC"
+Line: 2,,"Special Weather Statement issued December 7 at 9:10AM EST by NWS Jacksonville FL\nExpires: 2026-12-07 15:00 Z\nAt 910 AM EST, Doppler radar was tracking a strong thunderstorm 10 miles southeast of Belmont, or 12 miles northeast of White Springs, moving east at 25 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Taylor.\nGenerated: 2026-12-07 14:15:19 UTC"
+  30.7200, -82.4500
+  30.7200, -82.1700
+  30.5700, -82.2200
+  30.5600, -82.2300
+  30.5400, -82.2400
+  30.5300, -82.2300
+  30.5100, -82.2300
+  30.4900, -82.2000
+  30.4300, -82.2100
+  30.4000, -82.2000
+  30.3800, -82.1900
+  30.3600, -82.1900
+  30.3500, -82.4600
+  30.7200, -82.4500
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 7 at 9:01AM EST by NWS Gray ME\nExpires: 2026-12-07 14:30 Z\nAt 901 AM EST, Doppler radar was tracking strong thunderstorms along a line extending from Bradford to near Grafton to near Windsor. Movement was northeast at 75 mph.  HAZARD...Wind gusts of 50 to 55 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Laconia, Franklin, Bethlehem, Lincoln, New London, Moultonborough, Plymouth, Meredith, Ossipee, Grafton, Hanover, Loudon, Alton, Haverhill, Barnstead, Enfield, Canaan, Gilmanton, Canterbury, and Holderness.  This includes the following highways... Interstate 89 between mile markers 16 and 38. Interstate 93 between mile markers 47 and 121.\nGenerated: 2026-12-07 14:15:19 UTC"
   43.8600, -72.1900
   43.9600, -72.1000
   44.0100, -72.1100
@@ -27,15 +45,4 @@ Line: 2,,"Special Weather Statement issued December 7 at 9:01AM EST by NWS Gray 
   43.5900, -72.0600
   43.7900, -72.2000
   43.8600, -72.1900
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 7 at 8:36AM EST by NWS Jacksonville FL\nExpires: 2026-12-07 14:15 Z\nAt 836 AM EST, Doppler radar was tracking a strong thunderstorm 6 miles northwest of White Springs, moving east at 30 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... White Springs and Belmont.\nGenerated: 2026-12-07 14:10:19 UTC"
-  30.3200, -82.8900
-  30.4800, -82.9500
-  30.7200, -82.4500
-  30.5800, -82.4500
-  30.5800, -82.4600
-  30.3500, -82.4600
-  30.3200, -82.8900
 End:
