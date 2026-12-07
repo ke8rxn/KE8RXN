@@ -3,9 +3,34 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-07 14:00:25 UTC
+; Generated: 2026-12-07 14:04:08 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 7 at 8:36AM EST by NWS Jacksonville FL\nExpires: 2026-12-07 14:15 Z\nAt 836 AM EST, Doppler radar was tracking a strong thunderstorm 6 miles northwest of White Springs, moving east at 30 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... White Springs and Belmont.\nGenerated: 2026-12-07 14:00:25 UTC"
+Line: 2,,"Special Weather Statement issued December 7 at 9:01AM EST by NWS Gray ME\nExpires: 2026-12-07 14:30 Z\nAt 901 AM EST, Doppler radar was tracking strong thunderstorms along a line extending from Bradford to near Grafton to near Windsor. Movement was northeast at 75 mph.  HAZARD...Wind gusts of 50 to 55 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Laconia, Franklin, Bethlehem, Lincoln, New London, Moultonborough, Plymouth, Meredith, Ossipee, Grafton, Hanover, Loudon, Alton, Haverhill, Barnstead, Enfield, Canaan, Gilmanton, Canterbury, and Holderness.  This includes the following highways... Interstate 89 between mile markers 16 and 38. Interstate 93 between mile markers 47 and 121.\nGenerated: 2026-12-07 14:04:08 UTC"
+  43.8600, -72.1900
+  43.9600, -72.1000
+  44.0100, -72.1100
+  44.0800, -72.0300
+  44.1000, -72.0300
+  44.1100, -72.0600
+  44.1500, -72.0400
+  44.3300, -71.6700
+  44.3000, -71.5900
+  44.2500, -71.5700
+  44.2600, -71.4900
+  44.1400, -71.3500
+  44.0900, -71.3400
+  44.1000, -71.3100
+  44.0200, -71.2100
+  43.4500, -71.1100
+  43.1900, -72.0300
+  43.1300, -72.1600
+  43.5900, -72.0600
+  43.7900, -72.2000
+  43.8600, -72.1900
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 7 at 8:36AM EST by NWS Jacksonville FL\nExpires: 2026-12-07 14:15 Z\nAt 836 AM EST, Doppler radar was tracking a strong thunderstorm 6 miles northwest of White Springs, moving east at 30 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... White Springs and Belmont.\nGenerated: 2026-12-07 14:04:08 UTC"
   30.3200, -82.8900
   30.4800, -82.9500
   30.7200, -82.4500
