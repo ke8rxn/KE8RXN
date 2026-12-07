@@ -3,28 +3,43 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-07 02:10:17 UTC
+; Generated: 2026-12-07 02:15:19 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 6 at 8:38PM EST by NWS Peachtree City GA\nExpires: 2026-12-07 02:15 Z\nAt 838 PM EST, Doppler radar was tracking line of strong thunderstorms along a line from near Woodbury to near Fort Benning/Lawson Army Air Fld, or along a line from 6 miles southeast of Greenville to 10 miles south of Phenix City, moving east at 55 mph.  HAZARD...40 to 50 mph wind, frequent cloud to ground lightning and heavy rain.  SOURCE...Radar indicated.  IMPACT...Expect minor damage to tree limbs and blowing around of light, unsecured objects. Heavy rain may cause temporary street flooding especially in poor drainage areas.  Locations impacted include... Columbus, Thomaston, Hamilton, Talbotton, Greenville, Cusseta, Manchester, Pine Mountain, Woodbury, Waverly Hall, Warm Springs, Woodland, Molena, Meansville, Geneva, Aldora, Upatoi, Pine Mountain-Callaway Gardens and North Fort Benning.\nGenerated: 2026-12-07 02:10:17 UTC"
-  32.6100, -85.0800
-  32.8700, -84.8800
-  32.8700, -84.8600
-  32.9000, -84.8600
-  33.0300, -84.7600
-  33.0900, -84.1500
-  32.6700, -84.5000
-  32.2400, -84.5800
-  32.2800, -84.9100
-  32.3000, -84.9400
-  32.3200, -85.0000
-  32.3400, -85.0000
-  32.3800, -84.9700
-  32.3800, -84.9900
-  32.3900, -84.9700
-  32.4100, -84.9800
-  32.4200, -84.9600
-  32.4500, -85.0000
-  32.5200, -85.0100
-  32.5800, -85.0700
-  32.6100, -85.0800
+Line: 2,,"Special Weather Statement issued December 6 at 9:14PM EST by NWS Peachtree City GA\nExpires: 2026-12-07 02:45 Z\nAt 914 PM EST, Doppler radar was tracking line of strong thunderstorms along a line from near Monticello to 7 miles northeast of Yatesville, or along a line from near Monticello to 8 miles southwest of Forsyth, moving east at 35 mph.  HAZARD...Up to 40 mph wind, frequent cloud to ground lightning and heavy rain.  SOURCE...Radar indicated.  IMPACT...Expect minor damage to tree limbs and blowing around of light, unsecured objects. Heavy rain may cause temporary street flooding especially in poor drainage areas.  Locations impacted include... Eatonton, Forsyth, Gray, Monticello, Hillsboro, Jarrell Plantation, Juliette, Adgateville, Round Oak, Dames Ferry, McElheneys Crossroads, Plant Scherer, Berner, Wayside, Bradley, Clinton, Bolingbroke, Arkwright and Stanfordville.\nGenerated: 2026-12-07 02:15:19 UTC"
+  32.9800, -84.1200
+  33.1400, -83.9100
+  33.3800, -83.8300
+  33.3800, -83.3600
+  33.0600, -83.4800
+  32.8500, -83.7300
+  32.9700, -84.1200
+  32.9800, -84.1200
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 6 at 9:13PM EST by NWS Greenville-Spartanburg SC\nExpires: 2026-12-07 03:00 Z\nAt 913 PM EST, Doppler radar was tracking strong thunderstorms along a line extending from 5 miles east of Hickory to 7 miles south of Forest City. Movement was east at 35 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Shelby, Newton, Forest City, Hickory, Conover, Boiling Springs NC, Maiden, Claremont, Belwood, and Catawba.\nGenerated: 2026-12-07 02:15:19 UTC"
+  35.7400, -81.0700
+  35.7100, -81.0600
+  35.1800, -81.5700
+  35.1900, -81.9700
+  35.2500, -81.9700
+  35.7000, -81.4500
+  35.7800, -81.1100
+  35.7400, -81.0700
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 6 at 9:12PM EST by NWS Greenville-Spartanburg SC\nExpires: 2026-12-07 03:00 Z\nAt 912 PM EST, Doppler radar was tracking strong thunderstorms along a line extending from 13 miles south of Forest City to 3 miles east of Greenville Downtown. Movement was east at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Greenville Downtown, Spartanburg, Greer, Taylors, Boiling Springs SC, Duncan, Lyman, Cowpens, Wellford, and Inman.\nGenerated: 2026-12-07 02:15:19 UTC"
+  34.8500, -82.4200
+  35.1900, -82.0300
+  35.1900, -81.8900
+  35.1800, -81.8700
+  35.0600, -81.8100
+  35.0400, -81.8100
+  35.0300, -81.7900
+  34.9300, -81.7600
+  34.8800, -82.1700
+  34.8700, -82.2300
+  34.8600, -82.2500
+  34.8500, -82.4200
 End:
