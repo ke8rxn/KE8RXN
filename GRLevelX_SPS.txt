@@ -3,9 +3,49 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-07 04:15:18 UTC
+; Generated: 2026-12-07 04:20:19 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 6 at 11:08PM EST by NWS Wilmington OH\nExpires: 2026-12-07 05:00 Z\nAt 1108 PM EST, radar was tracking a strong thunderstorm 6 miles southwest of Owenton, moving east at 45 mph.  HAZARD...Wind gusts up to 45 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Covington, Florence, Independence, Erlanger, Edgewood, Elsmere, Fort Wright, Williamstown, Walton, Union, Crittenden, Dry Ridge, Warsaw, Owenton, Patriot, Kentucky Speedway, Glencoe, Sanders and Corinth.  This includes the following highways... I-75 in Kentucky between mile markers 144 and 179. I-71 in Kentucky between mile markers 54 and 77.\nGenerated: 2026-12-07 04:15:18 UTC"
+Line: 2,,"Special Weather Statement issued December 6 at 11:17PM EST by NWS Tallahassee FL\nExpires: 2026-12-07 05:00 Z\nAt 1117 PM EST, Doppler radar was tracking a strong thunderstorm 7 miles south of Cuthbert, moving east at 30 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Dawson, Shellman, Martins Crossroads, Aycock Mill, Doverel, Fountain Bridge, Pachitla, Goffs Mill, Graves, Shivers Mill, Clarks Mill, Herod, Dawson Municipal A/P, Yeomans, Carnegie, Randolph Co A/p and Coleman.\nGenerated: 2026-12-07 04:20:19 UTC"
+  31.6300, -84.9000
+  31.7000, -84.8800
+  31.8600, -84.4300
+  31.6200, -84.3700
+  31.6200, -84.8200
+  31.6300, -84.9000
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 6 at 11:15PM EST by NWS Tallahassee FL\nExpires: 2026-12-07 05:00 Z\nAt 1115 PM EST /1015 PM CST/, Doppler radar was tracking a line of strong thunderstorms extending from 8 miles southwest of Fort Gaines to 9 miles north of Geneva, or extending from 8 miles east of Abbeville to 9 miles north of Geneva, moving east at 15 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Daleville, Abbeville, Fort Gaines, Headland, Dothan, Fort Rucker, Hartford, Taylor, Midland City, Kinsey, Ashford, Slocomb, Cowarts, Newton, Webb, Columbia and Pinckard.\nGenerated: 2026-12-07 04:20:19 UTC"
+  31.1300, -86.0300
+  31.6100, -85.2500
+  31.6200, -84.9500
+  31.6100, -84.9500
+  31.6100, -84.9200
+  31.6200, -84.9200
+  31.6200, -84.8200
+  31.5300, -84.8200
+  31.5300, -84.8000
+  31.5200, -84.8000
+  31.5100, -84.8100
+  31.5100, -84.8300
+  31.5000, -84.8300
+  31.0900, -85.2900
+  31.1300, -86.0300
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 6 at 11:15PM EST by NWS Louisville KY\nExpires: 2026-12-07 04:45 Z\nAt 1115 PM EST, Doppler radar was tracking a line of showers extending from over Frankfort to near Fox Creek, or extending from over Frankfort to near Lawrenceburg, moving east at 60 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Lexington, Frankfort, Lawrenceburg, Versailles, Dunbar High School, Cardinal Hill, Meadowthorpe and Fayette Mall.\nGenerated: 2026-12-07 04:20:19 UTC"
+  37.9600, -85.0800
+  38.0600, -85.0100
+  38.2100, -84.9900
+  38.1700, -84.4000
+  38.1100, -84.4200
+  37.9200, -84.4900
+  37.9600, -85.0800
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 6 at 11:08PM EST by NWS Wilmington OH\nExpires: 2026-12-07 05:00 Z\nAt 1108 PM EST, radar was tracking a strong thunderstorm 6 miles southwest of Owenton, moving east at 45 mph.  HAZARD...Wind gusts up to 45 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Covington, Florence, Independence, Erlanger, Edgewood, Elsmere, Fort Wright, Williamstown, Walton, Union, Crittenden, Dry Ridge, Warsaw, Owenton, Patriot, Kentucky Speedway, Glencoe, Sanders and Corinth.  This includes the following highways... I-75 in Kentucky between mile markers 144 and 179. I-71 in Kentucky between mile markers 54 and 77.\nGenerated: 2026-12-07 04:20:19 UTC"
   38.6900, -84.9700
   38.8400, -84.9700
   39.0200, -84.5300
@@ -30,7 +70,7 @@ Line: 2,,"Special Weather Statement issued December 6 at 11:08PM EST by NWS Wilm
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 6 at 11:04PM EST by NWS Louisville KY\nExpires: 2026-12-07 04:30 Z\nAt 1104 PM EST, Doppler radar was tracking a line of showers extending from 8 miles northeast of Port Royal to over Clay Village, or extending from 16 miles northeast of New Castle to 6 miles east of Shelbyville, moving east at 50 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Frankfort, Flag Fork, Ottusville, Polsgrove, Orville, Harvieland, Bryant, Defoe, Fallis and Lockport.\nGenerated: 2026-12-07 04:15:18 UTC"
+Line: 2,,"Special Weather Statement issued December 6 at 11:04PM EST by NWS Louisville KY\nExpires: 2026-12-07 04:30 Z\nAt 1104 PM EST, Doppler radar was tracking a line of showers extending from 8 miles northeast of Port Royal to over Clay Village, or extending from 16 miles northeast of New Castle to 6 miles east of Shelbyville, moving east at 50 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Frankfort, Flag Fork, Ottusville, Polsgrove, Orville, Harvieland, Bryant, Defoe, Fallis and Lockport.\nGenerated: 2026-12-07 04:20:19 UTC"
   38.2200, -85.1700
   38.4200, -85.0600
   38.5700, -85.0500
@@ -55,7 +95,7 @@ Line: 2,,"Special Weather Statement issued December 6 at 11:04PM EST by NWS Loui
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 6 at 10:53PM EST by NWS Peachtree City GA\nExpires: 2026-12-07 04:30 Z\nAt 1053 PM EST, Doppler radar was tracking a strong thunderstorm near Perry, moving east at 40 mph.  HAZARD...40 to 50 mph wind and increased chance of a brief tornado.  SOURCE...Radar indicated.  IMPACT...While winds should result in minor damage to tree limbs and blowing around of light, unsecured objects, this storm has also exhibited localized rotation. A brief tornado could quickly form.  Locations impacted include... Perry, Warner Robins, Robins AFB, Bonaire, Kathleen, Houston Lake, Sand Bed, Bullard, Tarversville, Meadowdale and District Path.\nGenerated: 2026-12-07 04:15:18 UTC"
+Line: 2,,"Special Weather Statement issued December 6 at 10:53PM EST by NWS Peachtree City GA\nExpires: 2026-12-07 04:30 Z\nAt 1053 PM EST, Doppler radar was tracking a strong thunderstorm near Perry, moving east at 40 mph.  HAZARD...40 to 50 mph wind and increased chance of a brief tornado.  SOURCE...Radar indicated.  IMPACT...While winds should result in minor damage to tree limbs and blowing around of light, unsecured objects, this storm has also exhibited localized rotation. A brief tornado could quickly form.  Locations impacted include... Perry, Warner Robins, Robins AFB, Bonaire, Kathleen, Houston Lake, Sand Bed, Bullard, Tarversville, Meadowdale and District Path.\nGenerated: 2026-12-07 04:20:19 UTC"
   32.4800, -83.8600
   32.5000, -83.8700
   32.6700, -83.4800
