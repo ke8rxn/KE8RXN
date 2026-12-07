@@ -3,9 +3,37 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-07 12:25:29 UTC
+; Generated: 2026-12-07 12:30:23 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 7 at 6:55AM EST by NWS Jacksonville FL\nExpires: 2026-12-07 12:45 Z\nAt 655 AM EST, Doppler radar was tracking a strong thunderstorm near Nashville, moving east at 25 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Pearson.\nGenerated: 2026-12-07 12:25:29 UTC"
+Line: 2,,"Special Weather Statement issued December 7 at 7:28AM EST by NWS Jacksonville FL\nExpires: 2026-12-07 13:15 Z\nAt 728 AM EST, Doppler radar was tracking a strong thunderstorm 7 miles southwest of Needmore, or 13 miles west of Fargo, moving east at 25 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Fargo and Needmore.\nGenerated: 2026-12-07 12:30:23 UTC"
+  30.5500, -82.8600
+  30.7600, -82.7600
+  30.8100, -82.4700
+  30.5500, -82.4600
+  30.5500, -82.8600
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 7 at 7:27AM EST by NWS Tallahassee FL\nExpires: 2026-12-07 13:30 Z\nAt 727 AM EST, Doppler radar was tracking a line of strong thunderstorms extending from 10 miles southwest of Madison to 17 miles east of St. Marks, moving east at 15 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Perry, Lee, Boyd, Lake Bird, Shady Grove, Secotan, Moseley Hall, Ebb, Sirmans, Fenholloway, Foley, Perry-Foley Airport, Bucell Junction, Hopewell, Smith, Iddo, Hampton Springs, Eridu, Day and Chancey.\nGenerated: 2026-12-07 12:30:23 UTC"
+  30.1400, -84.0400
+  30.1800, -83.9700
+  30.1800, -83.9400
+  30.2000, -83.9400
+  30.2000, -83.9100
+  30.2100, -83.9100
+  30.4100, -83.5700
+  30.4200, -83.1800
+  30.3500, -83.1900
+  30.3500, -83.2100
+  30.2900, -83.2200
+  30.2900, -83.2500
+  30.2300, -83.2500
+  30.0400, -83.4500
+  30.1400, -84.0400
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 7 at 6:55AM EST by NWS Jacksonville FL\nExpires: 2026-12-07 12:45 Z\nAt 655 AM EST, Doppler radar was tracking a strong thunderstorm near Nashville, moving east at 25 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Pearson.\nGenerated: 2026-12-07 12:30:23 UTC"
   31.3100, -83.0600
   31.3800, -82.8800
   31.2300, -82.8000
@@ -16,19 +44,4 @@ Line: 2,,"Special Weather Statement issued December 7 at 6:55AM EST by NWS Jacks
   31.3000, -83.0500
   31.3000, -83.0600
   31.3100, -83.0600
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 7 at 6:55AM EST by NWS Wakefield VA\nExpires: 2026-12-07 12:30 Z\nAt 655 AM EST, Doppler radar was tracking a line of thunderstorms extending from over Prince George to over Alberta, or extending from near Fort Lee to 8 miles north of Lawrenceville, moving east at 55 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Petersburg, Dinwiddie, McKenney, Purdy, Disputanta, Sussex, Alberta, Stony Creek, Dewitt, Carson, Homeville, Garysville, Wharfs Store, Cherry Hill, Butterworth, Huske, Fields Crossroads, Burgess, Center Star and Owens.\nGenerated: 2026-12-07 12:25:29 UTC"
-  36.8300, -78.0200
-  36.9900, -77.9600
-  36.9900, -77.8900
-  37.0500, -77.8900
-  37.2700, -77.1100
-  37.1400, -77.1300
-  37.1100, -77.1600
-  37.1000, -77.1300
-  36.8800, -77.1600
-  36.7500, -78.0300
-  36.8300, -78.0200
 End:
