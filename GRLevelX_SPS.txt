@@ -3,9 +3,26 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-11 23:30:38 UTC
+; Generated: 2026-12-11 23:35:24 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 11 at 4:13PM MST by NWS Missoula MT\nExpires: 2026-12-11 23:45 Z\nAt 413 PM MST, Doppler radar was tracking an intense snow shower near Lolo, or 6 miles northwest of the S-curves Missoula, moving east at 40 mph. Visibility could quickly drop to 1/2 mile or less with roads conditions rapidly changing.  Locations impacted include... Missoula, Lolo, Turah and Clinton.\nGenerated: 2026-12-11 23:30:38 UTC"
+Line: 2,,"Special Weather Statement issued December 11 at 3:30PM PST by NWS Spokane WA\nExpires: 2026-12-12 01:00 Z\nAt 330 PM PST, Doppler radar was tracking snow showers north of Spokane moving south at 40 mph. Areas could have quick reductions in visibility and brief periods of icy road conditions.  Locations impacted include... Spokane, Spokane Valley, Post Falls, Rathdrum, Liberty Lake, Airway Heights, Medical Lake, Nine Mile Falls, Deer Park, Chewelah, Millwood, Hauser, Suncrest, Chattaroy, Fairwood, Country Homes, Town And Country, Mead, Fairchild AFB and Dishman.\nGenerated: 2026-12-11 23:35:24 UTC"
+  48.2800, -118.1500
+  48.4700, -117.7800
+  48.4700, -117.7600
+  48.4800, -117.7600
+  48.4900, -117.6000
+  47.8600, -116.8300
+  47.7000, -116.9200
+  47.5200, -117.7000
+  48.1600, -118.1900
+  48.2100, -118.1900
+  48.2400, -118.1500
+  48.2700, -118.1400
+  48.2800, -118.1500
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 11 at 4:13PM MST by NWS Missoula MT\nExpires: 2026-12-11 23:45 Z\nAt 413 PM MST, Doppler radar was tracking an intense snow shower near Lolo, or 6 miles northwest of the S-curves Missoula, moving east at 40 mph. Visibility could quickly drop to 1/2 mile or less with roads conditions rapidly changing.  Locations impacted include... Missoula, Lolo, Turah and Clinton.\nGenerated: 2026-12-11 23:35:24 UTC"
   46.8700, -114.1700
   46.9100, -114.1500
   46.7900, -113.5300
@@ -17,7 +34,7 @@ Line: 2,,"Special Weather Statement issued December 11 at 4:13PM MST by NWS Miss
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 11 at 3:44PM MST by NWS Cheyenne WY\nExpires: 2026-12-11 23:45 Z\nAt 344 PM MST, A band of snowfall associated with the cold front is passing across Carbon County, bringing periods of moderate to occasionally heavy snowfall alongside lowered visibilities.  Locations impacted include... Rawlins, Sinclair, Elk Mountain, Fort Steele Historic Site, Dugway Campground, Rawlins Municipal Airport, Rim Lake, Arlington, McFadden and Carbon County Fairgrounds.\nGenerated: 2026-12-11 23:30:38 UTC"
+Line: 2,,"Special Weather Statement issued December 11 at 3:44PM MST by NWS Cheyenne WY\nExpires: 2026-12-11 23:45 Z\nAt 344 PM MST, A band of snowfall associated with the cold front is passing across Carbon County, bringing periods of moderate to occasionally heavy snowfall alongside lowered visibilities.  Locations impacted include... Rawlins, Sinclair, Elk Mountain, Fort Steele Historic Site, Dugway Campground, Rawlins Municipal Airport, Rim Lake, Arlington, McFadden and Carbon County Fairgrounds.\nGenerated: 2026-12-11 23:35:24 UTC"
   41.6900, -107.5100
   41.8200, -107.5100
   41.9700, -107.5000
