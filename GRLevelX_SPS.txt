@@ -3,9 +3,29 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-11 08:25:28 UTC
+; Generated: 2026-12-11 08:30:22 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 11 at 1:13AM MST by NWS Missoula MT\nExpires: 2026-12-11 09:15 Z\nAt 113 AM MST, Doppler radar was tracking a snow squall along a line from 22 miles south of West Valley to 24 miles northeast of Walkerville, or along a line from 22 miles south of Anaconda to 26 miles northeast of Butte, moving east at 25 mph. Gusty winds to 40 mph and reduced visibility are expected. Roads may become quickly snow packed.  Locations impacted include... Butte, Silver Bow, Walkerville, Gregson Hot Springs, Divide, Ramsay, Nissler, Crackerville, Opportunity, Newcomb, Janney, Melrose and Fishtrap.\nGenerated: 2026-12-11 08:25:28 UTC"
+Line: 2,,"Special Weather Statement issued December 11 at 1:27AM MST by NWS Great Falls MT\nExpires: 2026-12-11 09:30 Z\nAt 125 AM MST, Doppler radar was tracking snow squalls along a line extending from 18 miles northeast of Wisdom to 11 miles east of North Fork. Movement was east southeast at 25 mph.  HAZARD...Wind gusts up to 50 mph and snow.  SOURCE...Radar indicated.  IMPACT...Roads becoming slippery and snow and blowing snow briefly reducing visibility below a half mile.  Locations impacted include... Wisdom, Jackson, Wise River, Polaris, and Dewey.\nGenerated: 2026-12-11 08:30:22 UTC"
+  45.5100, -113.7600
+  45.8900, -113.1600
+  45.8800, -113.1000
+  45.8100, -113.0000
+  45.7600, -112.7700
+  45.6900, -112.7500
+  45.6800, -112.7000
+  45.6200, -112.6900
+  45.0600, -113.4700
+  45.1200, -113.5100
+  45.1300, -113.5700
+  45.1800, -113.5900
+  45.3300, -113.7400
+  45.3900, -113.7300
+  45.4100, -113.7800
+  45.5100, -113.7600
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 11 at 1:13AM MST by NWS Missoula MT\nExpires: 2026-12-11 09:15 Z\nAt 113 AM MST, Doppler radar was tracking a snow squall along a line from 22 miles south of West Valley to 24 miles northeast of Walkerville, or along a line from 22 miles south of Anaconda to 26 miles northeast of Butte, moving east at 25 mph. Gusty winds to 40 mph and reduced visibility are expected. Roads may become quickly snow packed.  Locations impacted include... Butte, Silver Bow, Walkerville, Gregson Hot Springs, Divide, Ramsay, Nissler, Crackerville, Opportunity, Newcomb, Janney, Melrose and Fishtrap.\nGenerated: 2026-12-11 08:30:22 UTC"
   46.1100, -112.9200
   46.2300, -112.5900
   46.1800, -112.5800
@@ -27,22 +47,4 @@ Line: 2,,"Special Weather Statement issued December 11 at 1:13AM MST by NWS Miss
   45.8200, -113.2700
   45.8100, -113.3800
   46.1100, -112.9200
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 11 at 12:26AM MST by NWS Great Falls MT\nExpires: 2026-12-11 08:30 Z\nAt 1224 AM MST, Doppler radar was tracking gusty rain and snow showers along a line extending from 14 miles west of Cascade to 14 miles west of Helena. Movement was east at 50 mph.  HAZARD...Wind gusts up to 50 mph, and rain quickly changing to snow.  SOURCE...Radar indicated.  IMPACT...Roads becoming slippery and snow and blowing snow briefly reducing visibility below one mile.  Locations impacted include... Helena, Cascade, East Helena, Wolf Creek, York, Spring Meadow Lake State Park, Eden, Austin, Stockett, Marysville, Tower Rock State Park, Winston, Craig, Canyon Creek, Black Sandy State Park, and Goose Bay.  Plan for variable road conditions, including slippery roads and reduced visibility.\nGenerated: 2026-12-11 08:25:28 UTC"
-  47.4000, -112.1200
-  47.3700, -111.0200
-  46.4500, -111.4600
-  46.4800, -111.7200
-  46.5100, -111.7800
-  46.5700, -111.7900
-  46.5700, -112.0200
-  46.5500, -112.0300
-  46.5100, -112.1000
-  46.5300, -112.3000
-  46.6200, -112.3000
-  46.6600, -112.3300
-  46.6600, -112.3600
-  47.4000, -112.1200
 End:
