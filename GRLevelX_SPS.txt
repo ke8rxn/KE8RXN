@@ -3,9 +3,33 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-13 23:40:25 UTC
+; Generated: 2026-12-13 23:45:26 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 13 at 5:31PM CST by NWS Austin/San Antonio TX\nExpires: 2026-12-14 00:00 Z\nAt 530 PM CST, Doppler radar was tracking a strong thunderstorm near Round Top, or 10 miles northeast of La Grange, moving northeast at 30 mph.  HAZARD...Half inch hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible.  Locations impacted include... Round Top, Carmine, Winedale, Walhalla, Nechanitz, and Waldeck.\nGenerated: 2026-12-13 23:40:25 UTC"
+Line: 2,,"Special Weather Statement issued December 13 at 5:41PM CST by NWS Houston/Galveston TX\nExpires: 2026-12-14 00:15 Z\nAt 541 PM CST, Doppler radar was tracking a strong thunderstorm near Burton, or 13 miles west of Brenham, moving northeast at 45 mph.  HAZARD...Pea size hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible.  Locations impacted include... Brenham, Burton, Quarry and Independence.\nGenerated: 2026-12-13 23:45:26 UTC"
+  30.1400, -96.7600
+  30.3700, -96.3600
+  30.3700, -96.3400
+  30.3800, -96.3100
+  30.3800, -96.3000
+  30.1400, -96.1600
+  30.1600, -96.1800
+  30.1400, -96.1700
+  30.1400, -96.1900
+  30.1300, -96.1800
+  30.0600, -96.5700
+  30.0700, -96.5900
+  30.0600, -96.6200
+  30.1100, -96.6400
+  30.1300, -96.6500
+  30.1500, -96.6500
+  30.1500, -96.6800
+  30.1600, -96.6900
+  30.1500, -96.7100
+  30.1400, -96.7600
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 13 at 5:31PM CST by NWS Austin/San Antonio TX\nExpires: 2026-12-14 00:00 Z\nAt 530 PM CST, Doppler radar was tracking a strong thunderstorm near Round Top, or 10 miles northeast of La Grange, moving northeast at 30 mph.  HAZARD...Half inch hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible.  Locations impacted include... Round Top, Carmine, Winedale, Walhalla, Nechanitz, and Waldeck.\nGenerated: 2026-12-13 23:45:26 UTC"
   30.0000, -96.8200
   30.0400, -96.8600
   30.1400, -96.7500
@@ -18,25 +42,4 @@ Line: 2,,"Special Weather Statement issued December 13 at 5:31PM CST by NWS Aust
   30.0800, -96.6300
   30.0600, -96.6200
   30.0000, -96.8200
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 13 at 5:08PM CST by NWS Fort Worth TX\nExpires: 2026-12-13 23:45 Z\nAt 507 PM CST, Doppler radar was tracking a strong thunderstorm near Calvert, or near Hearne, moving northeast at 35 mph.  HAZARD...Half inch hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible.  This strong thunderstorm will be near... Franklin around 520 PM CST.  Other locations impacted by this storm include New Baden.\nGenerated: 2026-12-13 23:40:25 UTC"
-  30.8700, -96.7000
-  30.8800, -96.6900
-  30.9000, -96.7000
-  30.9100, -96.6900
-  30.9000, -96.7300
-  30.9200, -96.7300
-  30.9100, -96.7400
-  30.9300, -96.7600
-  30.9400, -96.7500
-  30.9700, -96.7700
-  30.9900, -96.7500
-  31.0000, -96.7500
-  31.0000, -96.7700
-  31.1800, -96.5500
-  30.9800, -96.3600
-  30.8400, -96.6700
-  30.8700, -96.7000
 End:
