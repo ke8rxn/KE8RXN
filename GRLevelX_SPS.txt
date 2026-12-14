@@ -3,9 +3,30 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-13 23:55:14 UTC
+; Generated: 2026-12-14 00:00:23 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 13 at 5:50PM CST by NWS Shreveport LA\nExpires: 2026-12-14 00:30 Z\nAt 550 PM CST, Doppler radar was tracking a strong thunderstorm 18 miles west of Diboll, moving northeast at 40 mph.  HAZARD...Wind gusts up to 30 mph and penny size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Hudson, Wells, Pollok, Forest, Douglass, Central, Clawson, Redland and Linwood.\nGenerated: 2026-12-13 23:55:14 UTC"
+Line: 2,,"Special Weather Statement issued December 13 at 5:57PM CST by NWS Houston/Galveston TX\nExpires: 2026-12-14 00:30 Z\nAt 557 PM CST, Doppler radar was tracking a strong thunderstorm near Snook, or 12 miles southwest of College Station, moving northeast at 30 mph.  HAZARD...Pea size hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible.  Locations impacted include... College Station, Snook, Millican and Wellborn.\nGenerated: 2026-12-14 00:00:23 UTC"
+  30.3900, -96.4600
+  30.4400, -96.5000
+  30.6900, -96.2500
+  30.4800, -96.0800
+  30.3900, -96.4600
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 13 at 5:56PM CST by NWS Fort Worth TX\nExpires: 2026-12-14 00:30 Z\nAt 556 PM CST, Doppler radar was tracking a strong thunderstorm over Camp Creek Lake, or 19 miles northeast of Hearne, moving northeast at 35 mph.  HAZARD...Half inch hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible.  This strong thunderstorm will be near... Camp Creek Lake around 600 PM CST.  Other locations impacted by this storm include Normangee, Marquez, Easterly, Hilltop Lakes, Flynn, New Baden, Ridge, and Robbins.\nGenerated: 2026-12-14 00:00:23 UTC"
+  30.9000, -96.4100
+  31.0500, -96.5100
+  31.3300, -96.1800
+  31.0700, -96.0200
+  31.0700, -96.0500
+  31.0000, -96.1600
+  30.9800, -96.2300
+  30.9000, -96.4100
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 13 at 5:50PM CST by NWS Shreveport LA\nExpires: 2026-12-14 00:30 Z\nAt 550 PM CST, Doppler radar was tracking a strong thunderstorm 18 miles west of Diboll, moving northeast at 40 mph.  HAZARD...Wind gusts up to 30 mph and penny size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Hudson, Wells, Pollok, Forest, Douglass, Central, Clawson, Redland and Linwood.\nGenerated: 2026-12-14 00:00:23 UTC"
   31.7200, -94.9800
   31.5600, -94.6200
   31.2400, -94.8700
@@ -29,7 +50,7 @@ Line: 2,,"Special Weather Statement issued December 13 at 5:50PM CST by NWS Shre
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 13 at 5:41PM CST by NWS Houston/Galveston TX\nExpires: 2026-12-14 00:15 Z\nAt 541 PM CST, Doppler radar was tracking a strong thunderstorm near Burton, or 13 miles west of Brenham, moving northeast at 45 mph.  HAZARD...Pea size hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible.  Locations impacted include... Brenham, Burton, Quarry and Independence.\nGenerated: 2026-12-13 23:55:14 UTC"
+Line: 2,,"Special Weather Statement issued December 13 at 5:41PM CST by NWS Houston/Galveston TX\nExpires: 2026-12-14 00:15 Z\nAt 541 PM CST, Doppler radar was tracking a strong thunderstorm near Burton, or 13 miles west of Brenham, moving northeast at 45 mph.  HAZARD...Pea size hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible.  Locations impacted include... Brenham, Burton, Quarry and Independence.\nGenerated: 2026-12-14 00:00:23 UTC"
   30.1400, -96.7600
   30.3700, -96.3600
   30.3700, -96.3400
@@ -50,20 +71,4 @@ Line: 2,,"Special Weather Statement issued December 13 at 5:41PM CST by NWS Hous
   30.1600, -96.6900
   30.1500, -96.7100
   30.1400, -96.7600
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 13 at 5:31PM CST by NWS Austin/San Antonio TX\nExpires: 2026-12-14 00:00 Z\nAt 530 PM CST, Doppler radar was tracking a strong thunderstorm near Round Top, or 10 miles northeast of La Grange, moving northeast at 30 mph.  HAZARD...Half inch hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible.  Locations impacted include... Round Top, Carmine, Winedale, Walhalla, Nechanitz, and Waldeck.\nGenerated: 2026-12-13 23:55:14 UTC"
-  30.0000, -96.8200
-  30.0400, -96.8600
-  30.1400, -96.7500
-  30.1500, -96.7100
-  30.1700, -96.6900
-  30.1500, -96.6800
-  30.1400, -96.6500
-  30.1300, -96.6500
-  30.1100, -96.6300
-  30.0800, -96.6300
-  30.0600, -96.6200
-  30.0000, -96.8200
 End:
