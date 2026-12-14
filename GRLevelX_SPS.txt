@@ -3,22 +3,27 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-14 18:25:29 UTC
+; Generated: 2026-12-14 18:30:31 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 14 at 1:05PM EST by NWS Greenville-Spartanburg SC\nExpires: 2026-12-14 18:30 Z\nAt 105 PM EST, Doppler radar was tracking a strong thunderstorm 13 miles south of Spartanburg, or near Woodruff, moving northeast at 30 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Woodruff, Moore, Croft State Park, and Pauline.\nGenerated: 2026-12-14 18:25:29 UTC"
-  34.7000, -82.0500
-  34.7000, -82.0600
-  34.7100, -82.0600
-  34.7800, -82.0900
-  34.9400, -81.8400
-  34.8400, -81.7800
-  34.7500, -81.8100
-  34.6900, -82.0500
-  34.7000, -82.0500
+Line: 2,,"Special Weather Statement issued December 14 at 12:26PM CST by NWS New Orleans LA\nExpires: 2026-12-14 18:45 Z\nAt 1226 PM CST, Doppler radar was tracking a line of strong thunderstorms extending from over Helena to 6 miles south of Gautier, or extending from 5 miles northeast of Escatawpa to 8 miles southwest of Pascagoula, moving northeast at 60 mph.  HAZARD...Wind gusts up to 40 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Pascagoula, Moss Point, Escatawpa, Gautier and Helena.\nGenerated: 2026-12-14 18:30:31 UTC"
+  30.3400, -88.7600
+  30.6100, -88.4100
+  30.3900, -88.3900
+  30.3800, -88.4100
+  30.3700, -88.4000
+  30.3400, -88.4000
+  30.3300, -88.4400
+  30.2900, -88.4900
+  30.3000, -88.5300
+  30.3200, -88.5500
+  30.3200, -88.6000
+  30.3400, -88.6300
+  30.3200, -88.7200
+  30.3400, -88.7600
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 14 at 12:55PM EST by NWS Raleigh NC\nExpires: 2026-12-14 18:45 Z\nAt 1255 PM EST, Doppler radar was tracking a line of showers and embedded thunderstorms near Dunn, Spivey's Corner and Clinton, moving northeast at 30 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Smithfield, Dunn, Benson, Micro, Selma, Four Oaks, Pine Level, Princeton, Newton Grove, Salemburg, Hobbton, Spivey's Corner and Grantham.\nGenerated: 2026-12-14 18:25:29 UTC"
+Line: 2,,"Special Weather Statement issued December 14 at 12:55PM EST by NWS Raleigh NC\nExpires: 2026-12-14 18:45 Z\nAt 1255 PM EST, Doppler radar was tracking a line of showers and embedded thunderstorms near Dunn, Spivey's Corner and Clinton, moving northeast at 30 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Smithfield, Dunn, Benson, Micro, Selma, Four Oaks, Pine Level, Princeton, Newton Grove, Salemburg, Hobbton, Spivey's Corner and Grantham.\nGenerated: 2026-12-14 18:30:31 UTC"
   35.2500, -78.6400
   35.2900, -78.6600
   35.5800, -78.5000
@@ -30,13 +35,4 @@ Line: 2,,"Special Weather Statement issued December 14 at 12:55PM EST by NWS Ral
   35.2200, -78.6200
   35.2500, -78.6200
   35.2500, -78.6400
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 14 at 12:44PM EST by NWS Greenville-Spartanburg SC\nExpires: 2026-12-14 18:30 Z\nAt 1244 PM EST, Doppler radar was tracking gusty showers 13 miles northwest of Laurens, or near Fountain Inn, moving east at 20 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Fountain Inn, Gray Court, Woodruff, Enoree, and Ora.\nGenerated: 2026-12-14 18:25:29 UTC"
-  34.5900, -82.2500
-  34.6900, -82.2600
-  34.7600, -81.9200
-  34.5900, -81.8800
-  34.5900, -82.2500
 End:
