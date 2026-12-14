@@ -3,9 +3,20 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-14 19:55:17 UTC
+; Generated: 2026-12-14 20:00:26 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 14 at 2:44PM EST by NWS Jacksonville FL\nExpires: 2026-12-14 20:15 Z\nAt 244 PM EST, Doppler radar was tracking a strong thunderstorm over Moss Bluff, or 7 miles southeast of Lynne, moving northeast at 45 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Lynne, Juniper Springs, Fort McCoy, Moss Bluff, Ocklawaha, Silver Springs Shores, Weirsdale, Lake Weir and The Village of Briar Meadow.\nGenerated: 2026-12-14 19:55:17 UTC"
+Line: 2,,"Special Weather Statement issued December 14 at 1:56PM CST by NWS Mobile AL\nExpires: 2026-12-14 20:45 Z\nAt 156 PM CST, Doppler radar was tracking a line of strong thunderstorms extending from 6 miles southeast of I65 And AL 113 to over Jay, or extending from 9 miles west of Brewton to 6 miles east of Century, moving east at 35 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Brewton, East Brewton, Castleberry, Jay, Pollard, Riverview, I65 And AL 113, Roberts, Damascus, Rock Hill, Kirkland, Parker Springs, Sellersville, McLellan, Belandville, Rock Creek, Brooklyn, Dixonville, Dixie and Nymph.\nGenerated: 2026-12-14 20:00:26 UTC"
+  30.9000, -87.2100
+  31.2000, -87.3400
+  31.4700, -86.7500
+  31.3000, -86.6100
+  31.1000, -86.5400
+  30.9200, -86.6300
+  30.9000, -87.2100
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 14 at 2:44PM EST by NWS Jacksonville FL\nExpires: 2026-12-14 20:15 Z\nAt 244 PM EST, Doppler radar was tracking a strong thunderstorm over Moss Bluff, or 7 miles southeast of Lynne, moving northeast at 45 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Lynne, Juniper Springs, Fort McCoy, Moss Bluff, Ocklawaha, Silver Springs Shores, Weirsdale, Lake Weir and The Village of Briar Meadow.\nGenerated: 2026-12-14 20:00:26 UTC"
   28.9600, -81.9800
   29.2000, -82.0800
   29.4600, -81.9100
@@ -14,28 +25,4 @@ Line: 2,,"Special Weather Statement issued December 14 at 2:44PM EST by NWS Jack
   29.0500, -81.6600
   28.9600, -81.6600
   28.9600, -81.9800
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 14 at 2:35PM EST by NWS Greenville-Spartanburg SC\nExpires: 2026-12-14 20:00 Z\nAt 235 PM EST, Doppler radar was tracking gusty showers 9 miles southwest of Gastonia, or near Crowders Mountain State Park, moving northeast at 30 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Gastonia, Bessemer City, Dallas, Crowders Mountain State Park, Ranlo, Kings Mountain, Cramerton, Lowell, and Crowders.\nGenerated: 2026-12-14 19:55:17 UTC"
-  35.2300, -81.0800
-  35.1600, -81.3000
-  35.1600, -81.3700
-  35.1800, -81.4100
-  35.3600, -81.2000
-  35.2300, -81.0800
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 14 at 2:34PM EST by NWS Melbourne FL\nExpires: 2026-12-14 20:00 Z\nAt 234 PM EST, Doppler radar was tracking a strong thunderstorm 6 miles southeast of Geneva, moving northeast at 40 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... New Smyrna Beach, Edgewater, Oak Hill, Scottsmoor, Mims, Maytown, Apollo Beach, Bethune Beach, Aurantia, Shiloh, Eldora, Lake Harney and Turtle Mound.\nGenerated: 2026-12-14 19:55:17 UTC"
-  28.8200, -80.7200
-  28.6100, -81.0000
-  28.6100, -81.0400
-  28.6800, -81.1200
-  29.0500, -80.9100
-  28.9800, -80.8200
-  28.9600, -80.8100
-  28.9500, -80.8100
-  28.9300, -80.7900
-  28.8200, -80.7200
 End:
