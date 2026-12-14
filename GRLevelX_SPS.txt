@@ -3,31 +3,37 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-14 09:10:22 UTC
+; Generated: 2026-12-14 09:15:18 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 14 at 3:51AM EST by NWS Jacksonville FL\nExpires: 2026-12-14 09:30 Z\nAt 351 AM EST, Doppler radar was tracking a shower near Homeland, or near Folkston, moving northeast at 30 mph.  HAZARD...Landspouts and wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Folkston, Nahunta, Homeland, Hickox and Winokur.\nGenerated: 2026-12-14 09:10:22 UTC"
+Line: 2,,"Special Weather Statement issued December 14 at 4:13AM EST by NWS Tallahassee FL\nExpires: 2026-12-14 10:00 Z\nAt 413 AM EST, Doppler radar was tracking a strong thunderstorm 18 miles northwest of Steinhatchee, moving northeast at 35 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Mayo, Steinhatchee, Cross City, Perry, Horseshoe Point, Horseshoe Beach, Clara, Tennille, Jonesboro, Hines, Salem, Cooks Hammock, Jena, Carbur, Howell Place, Shamrock, San Pedro Junction, Fish Creek, Blue Springs and Athena.\nGenerated: 2026-12-14 09:15:18 UTC"
+  29.9100, -83.8400
+  30.1300, -83.6200
+  30.2200, -83.2500
+  30.1100, -83.2400
+  30.0900, -83.0600
+  29.9400, -82.9100
+  29.9000, -82.9200
+  29.8600, -82.8700
+  29.8300, -82.9300
+  29.7000, -82.9400
+  29.7000, -82.9700
+  29.6700, -82.9400
+  29.6300, -82.9700
+  29.5400, -82.9600
+  29.3900, -83.0200
+  29.3800, -83.4000
+  29.4800, -83.4900
+  29.5700, -83.5000
+  29.6500, -83.6400
+  29.8400, -83.7600
+  29.9100, -83.8400
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 14 at 3:51AM EST by NWS Jacksonville FL\nExpires: 2026-12-14 09:30 Z\nAt 351 AM EST, Doppler radar was tracking a shower near Homeland, or near Folkston, moving northeast at 30 mph.  HAZARD...Landspouts and wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Folkston, Nahunta, Homeland, Hickox and Winokur.\nGenerated: 2026-12-14 09:15:18 UTC"
   30.8500, -82.1500
   31.2400, -82.0100
   31.1500, -81.7000
   30.8000, -82.0400
   30.8500, -82.1500
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 14 at 3:37AM EST by NWS Peachtree City GA\nExpires: 2026-12-14 09:15 Z\nAt 337 AM EST, Doppler radar was tracking moderate to heavy rainfall over metro Atlanta.  HAZARD...Heavy rain.  SOURCE...Radar indicated.  IMPACT...Heavy rain may cause temporary street flooding especially in poor drainage areas.  Locations impacted include... Atlanta, Decatur, Fayetteville, Jonesboro, City of South Fulton, Peachtree Corners, Sandy Springs, Roswell, Dunwoody, East Point, Duluth, Stockbridge, Union City, Forest Park, Riverdale, College Park, Fairburn, Lilburn, Chamblee and Norcross.\nGenerated: 2026-12-14 09:10:22 UTC"
-  33.4200, -84.4600
-  33.5300, -84.6300
-  33.7100, -84.5700
-  33.7900, -84.5100
-  33.8300, -84.4600
-  33.8500, -84.4600
-  33.9000, -84.4400
-  34.0200, -84.2900
-  34.0100, -84.0900
-  33.8800, -84.0600
-  33.6400, -84.1400
-  33.6500, -84.1800
-  33.6000, -84.1600
-  33.4500, -84.2100
-  33.4200, -84.4600
 End:
