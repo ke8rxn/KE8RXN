@@ -3,9 +3,28 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-15 21:10:26 UTC
+; Generated: 2026-12-15 21:15:21 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 15 at 2:03PM MST by NWS Salt Lake City UT\nExpires: 2026-12-15 22:15 Z\nAt 203 PM MST, Doppler radar was tracking an area of heavy snow along a line from 6 miles east of Utah State University to 12 miles east of Utah Test and Training Range North, moving southeast at 35 mph. Expect a rapid onset o snow with visibility dropping to 1 mile or less and wind gusts of 30 to 50 mph.  Locations impacted include... Ogden, Layton, Logan, Farmington, Brigham City, Tremonton, Hill Air Force Base, Cache, Roy, Clearfield, Kaysville, Syracuse, Clinton, North Ogden, South Ogden, Smithfield, Washington Terrace, Riverdale and Hyrum.  This includes the following highways... Interstate 84 between mile markers 39 and 42...and between mile markers 82 and 102. US Route 89 between mile markers 459 and 475. Interstate 80 in Utah between mile markers 60 and 87. Interstate 15 between mile markers 323 and 384.\nGenerated: 2026-12-15 21:10:26 UTC"
+Line: 2,,"Special Weather Statement issued December 15 at 4:12PM EST by NWS Wakefield VA\nExpires: 2026-12-15 21:45 Z\nAt 412 PM EST, Doppler radar was tracking a line of showers extending from over Saint Stephens Church to 6 miles north of Hopewell, or extending from over Saint Stephens Church to 6 miles east of Chester, moving northeast at 30 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... King William, Tappahannock, Saint Stephens Church, Champlain, Highland Springs, Aylett, Manquin, Tunstall, Stevensville, Millers Tavern, Newtown, Bottoms Bridge, Rumford, Central Garage, Walkerton, Turpin, Biscoe, Upshaw, Henley Fork and Palls.\nGenerated: 2026-12-15 21:15:21 UTC"
+  37.4500, -77.3400
+  37.5800, -77.3000
+  37.9000, -77.1500
+  37.9700, -77.0700
+  38.0800, -76.9500
+  38.0800, -76.9300
+  38.0000, -76.9100
+  37.9900, -76.9100
+  37.9800, -76.8700
+  37.9400, -76.8500
+  37.9100, -76.8100
+  37.7500, -76.8900
+  37.4200, -77.2000
+  37.3800, -77.2900
+  37.4500, -77.3400
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 15 at 2:03PM MST by NWS Salt Lake City UT\nExpires: 2026-12-15 22:15 Z\nAt 203 PM MST, Doppler radar was tracking an area of heavy snow along a line from 6 miles east of Utah State University to 12 miles east of Utah Test and Training Range North, moving southeast at 35 mph. Expect a rapid onset o snow with visibility dropping to 1 mile or less and wind gusts of 30 to 50 mph.  Locations impacted include... Ogden, Layton, Logan, Farmington, Brigham City, Tremonton, Hill Air Force Base, Cache, Roy, Clearfield, Kaysville, Syracuse, Clinton, North Ogden, South Ogden, Smithfield, Washington Terrace, Riverdale and Hyrum.  This includes the following highways... Interstate 84 between mile markers 39 and 42...and between mile markers 82 and 102. US Route 89 between mile markers 459 and 475. Interstate 80 in Utah between mile markers 60 and 87. Interstate 15 between mile markers 323 and 384.\nGenerated: 2026-12-15 21:15:21 UTC"
   41.1200, -113.3100
   41.5100, -112.5700
   41.7600, -112.1900
@@ -24,7 +43,7 @@ Line: 2,,"Special Weather Statement issued December 15 at 2:03PM MST by NWS Salt
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 15 at 3:58PM EST by NWS Blacksburg VA\nExpires: 2026-12-15 21:30 Z\nAt 357 PM EST, Doppler radar was tracking gusty showers with some lightning over Troutville, moving northeast at 60 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Roanoke... Vinton... Buchanan... Glasgow... Troutville... Montvale... and Eagle Rock.\nGenerated: 2026-12-15 21:10:26 UTC"
+Line: 2,,"Special Weather Statement issued December 15 at 3:58PM EST by NWS Blacksburg VA\nExpires: 2026-12-15 21:30 Z\nAt 357 PM EST, Doppler radar was tracking gusty showers with some lightning over Troutville, moving northeast at 60 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Roanoke... Vinton... Buchanan... Glasgow... Troutville... Montvale... and Eagle Rock.\nGenerated: 2026-12-15 21:15:21 UTC"
   37.7600, -79.5000
   37.6200, -79.3100
   37.2600, -79.8600
@@ -34,45 +53,4 @@ Line: 2,,"Special Weather Statement issued December 15 at 3:58PM EST by NWS Blac
   37.7700, -79.6700
   37.7900, -79.6600
   37.7600, -79.5000
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 15 at 3:51PM EST by NWS Raleigh NC\nExpires: 2026-12-15 21:15 Z\nAt 351 PM EST, Doppler radar was tracking a strengthening line of showers with gusty winds extending from near Rockingham to 16 miles south of Hamlet, or extending from near Rockingham to 18 miles south of Rockingham, moving northeast at 45 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could produce tree damage and blow around unsecured objects.  Locations impacted include... Laurinburg, Rockingham, Hamlet, Hoffman, Ellerbe, Dobbins Heights, Wagram, Gibson, East Laurinburg, Norman, Sandhills Game Land, East Rockingham, Laurel Hill, Camp Mackall, Derby, Diggs and Blewett Falls Lake.\nGenerated: 2026-12-15 21:10:26 UTC"
-  35.0500, -79.8800
-  35.1800, -79.7300
-  35.1600, -79.6100
-  35.1200, -79.5800
-  35.0800, -79.5800
-  35.0700, -79.5700
-  35.0600, -79.4800
-  35.0000, -79.4000
-  34.9400, -79.3500
-  34.8500, -79.3400
-  34.6900, -79.5400
-  34.8000, -79.6800
-  34.8100, -79.9200
-  34.8600, -79.9000
-  34.9000, -79.8500
-  34.9500, -79.8700
-  34.9800, -79.8700
-  35.0100, -79.9000
-  35.0500, -79.8800
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 15 at 3:33PM EST by NWS Wakefield VA\nExpires: 2026-12-15 21:15 Z\nAt 333 PM EST, Doppler radar was tracking a shower over Chesterfield Court House, or over Chester, moving northeast at 50 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Richmond, King William, Highland Springs, Mechanicsville, Chester, Bottoms Bridge, East Highland Park, Studley, Tunstall, Bensley, Manquin, Bellwood, Aylett, Chesterfield Court House, Chesterfield, Sandston, Fair Oaks, Richmond International, Orapax Farms and Elko.\nGenerated: 2026-12-15 21:10:26 UTC"
-  37.2700, -77.5100
-  37.3500, -77.6200
-  37.8200, -77.1800
-  37.7600, -77.0900
-  37.7500, -77.0800
-  37.7500, -77.0700
-  37.7300, -77.0400
-  37.7200, -77.0400
-  37.7200, -77.0300
-  37.6500, -76.9200
-  37.4900, -77.1700
-  37.4900, -77.1800
-  37.4800, -77.1800
-  37.2700, -77.5100
 End:
