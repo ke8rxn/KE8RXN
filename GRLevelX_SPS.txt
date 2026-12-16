@@ -3,9 +3,34 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-16 09:10:25 UTC
+; Generated: 2026-12-16 09:15:18 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 16 at 1:55AM MST by NWS Great Falls MT\nExpires: 2026-12-16 10:00 Z\nAt 155 AM MST, Doppler radar was tracking an area of moderate to heavy snow located between Great Falls and Lewistown, slowly moving east southeast.  Locations impacted include... Stanford, Belt, Hobson, Geyser, Windham, Utica, Benchland, Raynesford, Moccasin, Ackley Lake State Park and Armington.  Expect winter driving conditions along highway 87 with visibilities dropping to less than a half of a mile at times.   Expect winter driving conditions along highway 87 with visibilities dropping to less than a half of a mile at times.\nGenerated: 2026-12-16 09:10:25 UTC"
+Line: 2,,"Special Weather Statement issued December 16 at 2:11AM MST by NWS Billings MT\nExpires: 2026-12-16 10:15 Z\nAt 211 AM MST, Doppler radar was tracking snow showers along a line from 15 miles south of Busby to 15 miles southwest of Dayton moving southeast at 20 mph.  Locations impacted include... Sheridan, Ranchester, Dayton, Lodge Grass, Big Horn, Clearmont, Tongue River Reservoir, Rosebud Battlefield Park, Banner, Kirby, Parkman, Leiter, Wyola, Arvada and Crow Indian Reservation.  This includes portions of I-90.\nGenerated: 2026-12-16 09:15:18 UTC"
+  45.0000, -107.7800
+  45.1500, -107.5600
+  45.4200, -107.3400
+  45.2900, -106.7700
+  45.1800, -106.7700
+  45.1800, -106.2800
+  44.9900, -106.2600
+  44.9900, -106.0200
+  44.5600, -106.0100
+  44.5600, -106.8400
+  44.6300, -106.9400
+  44.6100, -107.0300
+  44.6900, -107.2000
+  44.7400, -107.2000
+  44.9100, -107.4100
+  44.9200, -107.3800
+  44.9300, -107.3900
+  44.9500, -107.4900
+  44.9800, -107.4700
+  44.9500, -107.5200
+  45.0000, -107.7800
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 16 at 1:55AM MST by NWS Great Falls MT\nExpires: 2026-12-16 10:00 Z\nAt 155 AM MST, Doppler radar was tracking an area of moderate to heavy snow located between Great Falls and Lewistown, slowly moving east southeast.  Locations impacted include... Stanford, Belt, Hobson, Geyser, Windham, Utica, Benchland, Raynesford, Moccasin, Ackley Lake State Park and Armington.  Expect winter driving conditions along highway 87 with visibilities dropping to less than a half of a mile at times.   Expect winter driving conditions along highway 87 with visibilities dropping to less than a half of a mile at times.\nGenerated: 2026-12-16 09:15:18 UTC"
   47.3500, -111.0000
   47.5300, -110.8500
   47.5300, -110.8200
@@ -25,7 +50,7 @@ Line: 2,,"Special Weather Statement issued December 16 at 1:55AM MST by NWS Grea
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 16 at 3:52AM EST by NWS Peachtree City GA\nExpires: 2026-12-16 10:15 Z\nAt 352 AM EST, Doppler radar was tracking snow showers at elevations above 1500 feet in north-central and northeast Georgia.  Locations impacted include... Blue Ridge, Hiawassee, Blairsville, Young Harris, Helen, Morganton, Suches, Unicoi State Park, Jones Creek, Hurst, Margret, Hemp, Gaddistown, Dial, Nottely Dam, Loving, Ivy Log, Hawk Mountain Shelter, Owltown and Woods Hole Shelter.\nGenerated: 2026-12-16 09:10:25 UTC"
+Line: 2,,"Special Weather Statement issued December 16 at 3:52AM EST by NWS Peachtree City GA\nExpires: 2026-12-16 10:15 Z\nAt 352 AM EST, Doppler radar was tracking snow showers at elevations above 1500 feet in north-central and northeast Georgia.  Locations impacted include... Blue Ridge, Hiawassee, Blairsville, Young Harris, Helen, Morganton, Suches, Unicoi State Park, Jones Creek, Hurst, Margret, Hemp, Gaddistown, Dial, Nottely Dam, Loving, Ivy Log, Hawk Mountain Shelter, Owltown and Woods Hole Shelter.\nGenerated: 2026-12-16 09:15:18 UTC"
   34.9900, -84.7200
   34.9900, -83.5500
   34.9500, -83.5500
@@ -46,29 +71,4 @@ Line: 2,,"Special Weather Statement issued December 16 at 3:52AM EST by NWS Peac
   34.8100, -84.5100
   34.8300, -84.7100
   34.9900, -84.7200
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 16 at 1:11AM MST by NWS Billings MT\nExpires: 2026-12-16 09:15 Z\nAt 111 AM MST, Doppler radar was tracking snow showers along a line from near Lame Deer to 14 miles southwest of Dayton moving southeast at 35 mph.  Locations impacted include... Sheridan, Ranchester, Dayton, Lodge Grass, Busby, Crow Agency, Big Horn, Clearmont, Rosebud Battlefield Park, Kirby, Tongue River Reservoir, Parkman, Wyola, Banner, St. Xavier, Leiter, Arvada and Northern Cheyenne Indian Reservation.  This includes portions of I-90 and US-212.\nGenerated: 2026-12-16 09:10:25 UTC"
-  45.3300, -108.0700
-  45.9600, -107.1800
-  45.8300, -106.8800
-  45.6800, -106.9100
-  45.6800, -106.7300
-  45.1800, -106.7700
-  45.1800, -106.2600
-  44.9900, -106.2600
-  44.9900, -106.0200
-  44.5600, -106.0100
-  44.5600, -106.8400
-  44.6300, -106.9400
-  44.6100, -107.0300
-  44.6900, -107.2000
-  44.9800, -107.4700
-  44.9900, -107.6900
-  45.0000, -107.6600
-  45.1100, -107.6800
-  45.1200, -107.7700
-  45.3200, -107.9200
-  45.3300, -108.0700
 End:
