@@ -3,9 +3,51 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-16 00:25:14 UTC
+; Generated: 2026-12-16 00:30:28 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 15 at 5:22PM MST by NWS Pocatello ID\nExpires: 2026-12-16 02:00 Z\nAt 522 PM MST, Doppler radar was tracking a snow squall 10 miles northwest of Grace, or 10 miles northeast of Lava Hot Springs.  Locations impacted include... Soda Springs, Montpelier, Lava Hot Springs, Blackfoot Reservoir, Chesterfield Reservoir, Grace, Georgetown, Thatcher, Henry, Oneida Narrows Reservoir, Chesterfield, Dingle, Paris, Bloomington, Georgetown Summit, Niter, Emmigrant Summit, Liberty, Bern and Bennington.  Visibilities will drop quickly to less than a quarter of a mile in this snow squall.\nGenerated: 2026-12-16 00:25:14 UTC"
+Line: 2,,"Special Weather Statement issued December 15 at 5:29PM MST by NWS Riverton WY\nExpires: 2026-12-16 01:15 Z\nAt 529 PM MST, Doppler radar was tracking a snow squall along a line from 16 miles south of Crooks Gap to 30 miles southeast of Squaw Hollow Boat Ramp On Flaming Gorge, which is along a line near Bitter Creek Rest Area along I-80, moving southeast at 35 mph.  Locations impacted include... Wamsutter, Bairoil, Bitter Creek Rest Area, Creston Junction, Red Desert, Tipton and Bitter Creek.  Visibilities will drop quickly to less than a quarter of a mile in this snow squall.  This includes Interstate 80 between mile markers 144 and 198.\nGenerated: 2026-12-16 00:30:28 UTC"
+  41.0000, -109.3900
+  41.7200, -108.4400
+  42.3000, -107.9000
+  42.2900, -107.5200
+  42.0900, -107.5200
+  42.0900, -107.5000
+  41.7400, -107.5100
+  41.6600, -107.5100
+  41.6600, -107.9300
+  41.4000, -107.9300
+  41.4000, -107.9200
+  41.0000, -107.9200
+  41.0000, -109.3900
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 15 at 7:28PM EST by NWS Indianapolis IN\nExpires: 2026-12-16 02:00 Z\nAt 727 PM EST, a snow squall was located along a line extending from near Bloomfield to 11 miles southeast of Shoals. Movement was northeast at 15 mph.  Locations impacted include... Bloomington, Bedford, Bloomfield, Shoals, Ellettsville, Mitchell, Loogootee, Odon, Oolitic, Lyons, Medora, Elnora, Newberry, Crane, Cannelburg, Alfordsville, Smithville, West Boggs Lake, Tunnelton, and Lake Lemon.  Use extra caution if you must travel into or through this dangerous snow squall. Rapid changes in visibility and potentially slick roads are likely to lead to accidents. Consider delaying travel until the squall passes your location.  Conditions can deteriorate rapidly in winter weather situations. Be prepared for snow or ice covered roads. Slow down and allow extra time when traveling.\nGenerated: 2026-12-16 00:30:28 UTC"
+  38.8900, -87.1100
+  38.9000, -87.0900
+  38.9100, -87.1100
+  38.9800, -87.1400
+  39.1700, -86.7300
+  39.1700, -86.6800
+  39.1900, -86.6800
+  39.3400, -86.3500
+  38.7600, -86.1200
+  38.7800, -86.1800
+  38.7700, -86.2800
+  38.7400, -86.2900
+  38.7300, -86.3100
+  38.6900, -86.3100
+  38.6900, -86.6800
+  38.5300, -86.6800
+  38.5300, -86.8300
+  38.4900, -86.8800
+  38.5100, -86.9300
+  38.4900, -86.9400
+  38.8900, -87.1100
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 15 at 5:22PM MST by NWS Pocatello ID\nExpires: 2026-12-16 02:00 Z\nAt 522 PM MST, Doppler radar was tracking a snow squall 10 miles northwest of Grace, or 10 miles northeast of Lava Hot Springs.  Locations impacted include... Soda Springs, Montpelier, Lava Hot Springs, Blackfoot Reservoir, Chesterfield Reservoir, Grace, Georgetown, Thatcher, Henry, Oneida Narrows Reservoir, Chesterfield, Dingle, Paris, Bloomington, Georgetown Summit, Niter, Emmigrant Summit, Liberty, Bern and Bennington.  Visibilities will drop quickly to less than a quarter of a mile in this snow squall.\nGenerated: 2026-12-16 00:30:28 UTC"
   42.1800, -111.0500
   42.1800, -111.8700
   42.9000, -112.2300
@@ -17,7 +59,7 @@ Line: 2,,"Special Weather Statement issued December 15 at 5:22PM MST by NWS Poca
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 15 at 7:18PM EST by NWS Wakefield VA\nExpires: 2026-12-16 00:45 Z\nAt 718 PM EST, Doppler radar was tracking a shower over Lawrenceville, moving northeast at 35 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Lawrenceville, Purdy, Dolphin, Edgerton, Warfield and Callaville.\nGenerated: 2026-12-16 00:25:14 UTC"
+Line: 2,,"Special Weather Statement issued December 15 at 7:18PM EST by NWS Wakefield VA\nExpires: 2026-12-16 00:45 Z\nAt 718 PM EST, Doppler radar was tracking a shower over Lawrenceville, moving northeast at 35 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Lawrenceville, Purdy, Dolphin, Edgerton, Warfield and Callaville.\nGenerated: 2026-12-16 00:30:28 UTC"
   36.6800, -77.8800
   36.7800, -77.9500
   36.9800, -77.7100
@@ -30,13 +72,4 @@ Line: 2,,"Special Weather Statement issued December 15 at 7:18PM EST by NWS Wake
   36.8500, -77.5700
   36.8200, -77.5400
   36.6800, -77.8800
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 15 at 6:24PM EST by NWS Raleigh NC\nExpires: 2026-12-16 00:30 Z\nAt 624 PM EST, Doppler radar was tracking a shower with gusty winds near Norlina, or 7 miles west of Warrenton, moving northeast at 30 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could produce tree damage and blow around unsecured, outdoor objects.  Locations impacted include... Norlina, Wise and Drewry.\nGenerated: 2026-12-16 00:25:14 UTC"
-  36.4600, -78.3100
-  36.5400, -78.2200
-  36.5400, -77.9700
-  36.3800, -78.2900
-  36.4600, -78.3100
 End:
