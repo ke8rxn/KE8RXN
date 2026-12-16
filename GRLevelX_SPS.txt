@@ -3,34 +3,31 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-16 04:55:15 UTC
+; Generated: 2026-12-16 05:00:41 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 15 at 11:22PM EST by NWS Upton NY\nExpires: 2026-12-16 05:00 Z\nAt 1122 PM EST, Doppler radar was tracking a line of showers extending from near Babylon to 31 miles south of Robert Moses State Park, moving east at 45 mph.  HAZARD...Winds in excess of 30 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  The line of showers  will be near... Islip and Bay Shore around 1125 PM EST. Holbrook and Patchogue around 1135 PM EST. Medford around 1140 PM EST. Mastic Beach and Shirley around 1145 PM EST. Moriches Inlet and Center Moriches around 1150 PM EST. Westhampton Beach and Westhampton around 1155 PM EST.\nGenerated: 2026-12-16 04:55:15 UTC"
-  40.6800, -73.3000
-  40.7600, -73.3800
-  40.9600, -72.7400
-  40.8000, -72.5600
-  40.6100, -73.2400
-  40.6700, -73.2900
-  40.6700, -73.2400
-  40.6500, -73.2200
-  40.6700, -73.2100
-  40.6700, -73.1800
-  40.6600, -73.1700
-  40.6800, -73.0700
-  40.7300, -72.9500
-  40.7400, -73.0200
-  40.7200, -73.0300
-  40.7000, -73.1200
-  40.6800, -73.1500
-  40.7000, -73.1900
-  40.6900, -73.2200
-  40.6800, -73.2500
-  40.6800, -73.3000
+Line: 2,,"Special Weather Statement issued December 15 at 11:59PM EST by NWS Indianapolis IN\nExpires: 2026-12-16 06:30 Z\nAt 1159 PM EST, a snow squall was located along a line extending from near Vernon to 7 miles east of Bloomington. Movement was northeast at 10 mph.  Locations impacted include... Bloomington, Columbus, Seymour, Franklin, Martinsville, Greensburg, North Vernon, Nashville, Vernon, Edinburgh, Bargersville, Hope, Brooklyn, Flat Rock, Milford, Westport, Princes Lakes, Geneva, Trafalgar, and Morgantown.  This includes the following highways... Interstate 65 between mile markers 49 and 90. Interstate 74 between mile markers 132 and 144.  Icy roads are possible as the snow melts on the roads then quickly refreezes.  Conditions can deteriorate rapidly in winter weather situations. Be prepared for snow or ice covered roads. Slow down and allow extra time when traveling.\nGenerated: 2026-12-16 05:00:41 UTC"
+  39.2000, -85.4400
+  38.9500, -85.4400
+  38.9100, -85.4800
+  39.0300, -86.5700
+  39.5700, -86.3600
+  39.3200, -85.3000
+  39.2700, -85.3000
+  39.2000, -85.4400
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 15 at 8:48PM MST by NWS Missoula MT\nExpires: 2026-12-16 05:45 Z\nAt 848 PM MST, Doppler radar was tracking snow showers 12 miles east of St. Ignatius, or 29 miles north of Missoula, moving southeast at 10 mph.  Locations impacted include... Seeley Lake.\nGenerated: 2026-12-16 04:55:15 UTC"
+Line: 2,,"Special Weather Statement issued December 15 at 9:56PM MST by NWS Cheyenne WY\nExpires: 2026-12-16 05:45 Z\nAt 956 PM MST, Doppler radar was tracking snow showers 7 miles northeast of Rocking Star Ranch, or 13 miles northwest of Cheyenne, moving east at 35 mph.  Locations impacted include... Federal, Table Mountain Ranches, Rocking Star Ranch, Silver Sage Estates, Whitaker, Ranchettes and Warren AFB.  Visibilities will drop quickly to as low as a quarter of a mile in these snow showers.\nGenerated: 2026-12-16 05:00:41 UTC"
+  41.1700, -105.1400
+  41.4200, -105.0900
+  41.5000, -104.5300
+  41.2500, -104.5600
+  41.1700, -104.9500
+  41.1700, -105.1400
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 15 at 8:48PM MST by NWS Missoula MT\nExpires: 2026-12-16 05:45 Z\nAt 848 PM MST, Doppler radar was tracking snow showers 12 miles east of St. Ignatius, or 29 miles north of Missoula, moving southeast at 10 mph.  Locations impacted include... Seeley Lake.\nGenerated: 2026-12-16 05:00:41 UTC"
   47.2000, -113.8100
   47.3800, -113.8200
   47.2400, -113.4900
@@ -38,29 +35,4 @@ Line: 2,,"Special Weather Statement issued December 15 at 8:48PM MST by NWS Miss
   47.1700, -113.3200
   47.0800, -113.4100
   47.2000, -113.8100
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 15 at 10:25PM EST by NWS Indianapolis IN\nExpires: 2026-12-16 05:00 Z\nAt 1024 PM EST, a snow squall was located along a line extending from 9 miles northeast of Bloomington to 10 miles southeast of Seymour. Movement was northeast at 15 mph.  Locations impacted include... Bloomington, Columbus, Seymour, Bedford, North Vernon, Brownstown, Nashville, Vernon, Ellettsville, Edinburgh, Hope, Crothersville, Westport, Princes Lakes, Oolitic, Medora, Elizabethtown, Clifford, Jonesville, and Paris Crossing.  This includes Interstate 65 between mile markers 37 and 84.  Conditions can deteriorate rapidly in winter weather situations. Be prepared for snow or ice covered roads. Slow down and allow extra time when traveling.\nGenerated: 2026-12-16 04:55:15 UTC"
-  38.7600, -85.9900
-  38.7700, -85.9800
-  38.7600, -86.0300
-  38.7800, -86.0900
-  38.7600, -86.1400
-  38.7800, -86.2000
-  38.7600, -86.2900
-  38.9400, -86.6500
-  39.2600, -86.6500
-  39.4200, -85.9500
-  39.0800, -85.4400
-  38.9100, -85.4500
-  38.9100, -85.5400
-  38.8800, -85.5400
-  38.8800, -85.5700
-  38.8500, -85.5700
-  38.8200, -85.6300
-  38.8100, -85.7900
-  38.7500, -85.8400
-  38.7400, -85.8900
-  38.7600, -85.9900
 End:
