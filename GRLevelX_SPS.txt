@@ -3,9 +3,21 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-16 00:20:16 UTC
+; Generated: 2026-12-16 00:25:14 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 15 at 7:18PM EST by NWS Wakefield VA\nExpires: 2026-12-16 00:45 Z\nAt 718 PM EST, Doppler radar was tracking a shower over Lawrenceville, moving northeast at 35 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Lawrenceville, Purdy, Dolphin, Edgerton, Warfield and Callaville.\nGenerated: 2026-12-16 00:20:16 UTC"
+Line: 2,,"Special Weather Statement issued December 15 at 5:22PM MST by NWS Pocatello ID\nExpires: 2026-12-16 02:00 Z\nAt 522 PM MST, Doppler radar was tracking a snow squall 10 miles northwest of Grace, or 10 miles northeast of Lava Hot Springs.  Locations impacted include... Soda Springs, Montpelier, Lava Hot Springs, Blackfoot Reservoir, Chesterfield Reservoir, Grace, Georgetown, Thatcher, Henry, Oneida Narrows Reservoir, Chesterfield, Dingle, Paris, Bloomington, Georgetown Summit, Niter, Emmigrant Summit, Liberty, Bern and Bennington.  Visibilities will drop quickly to less than a quarter of a mile in this snow squall.\nGenerated: 2026-12-16 00:25:14 UTC"
+  42.1800, -111.0500
+  42.1800, -111.8700
+  42.9000, -112.2300
+  43.0000, -111.0500
+  42.9000, -111.0400
+  42.7200, -111.0400
+  42.4700, -111.0500
+  42.1800, -111.0500
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 15 at 7:18PM EST by NWS Wakefield VA\nExpires: 2026-12-16 00:45 Z\nAt 718 PM EST, Doppler radar was tracking a shower over Lawrenceville, moving northeast at 35 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Lawrenceville, Purdy, Dolphin, Edgerton, Warfield and Callaville.\nGenerated: 2026-12-16 00:25:14 UTC"
   36.6800, -77.8800
   36.7800, -77.9500
   36.9800, -77.7100
@@ -21,7 +33,7 @@ Line: 2,,"Special Weather Statement issued December 15 at 7:18PM EST by NWS Wake
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 15 at 6:24PM EST by NWS Raleigh NC\nExpires: 2026-12-16 00:30 Z\nAt 624 PM EST, Doppler radar was tracking a shower with gusty winds near Norlina, or 7 miles west of Warrenton, moving northeast at 30 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could produce tree damage and blow around unsecured, outdoor objects.  Locations impacted include... Norlina, Wise and Drewry.\nGenerated: 2026-12-16 00:20:16 UTC"
+Line: 2,,"Special Weather Statement issued December 15 at 6:24PM EST by NWS Raleigh NC\nExpires: 2026-12-16 00:30 Z\nAt 624 PM EST, Doppler radar was tracking a shower with gusty winds near Norlina, or 7 miles west of Warrenton, moving northeast at 30 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could produce tree damage and blow around unsecured, outdoor objects.  Locations impacted include... Norlina, Wise and Drewry.\nGenerated: 2026-12-16 00:25:14 UTC"
   36.4600, -78.3100
   36.5400, -78.2200
   36.5400, -77.9700
