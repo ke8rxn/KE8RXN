@@ -3,9 +3,23 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-21 18:10:22 UTC
+; Generated: 2026-12-21 18:15:43 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 21 at 10:45AM MST by NWS Great Falls MT\nExpires: 2026-12-21 18:30 Z\nAt 1045 AM MST, Doppler radar was tracking snow showers along a line from 29 miles southwest of Belt to 22 miles northwest of White Sulphur Springs, or along a line from 31 miles southeast of Cascade to 22 miles northwest of White Sulphur Springs, moving east at 30 mph.  Locations impacted include... Neihart, Newlan Creek Reservoir, Fort Logan On The Smith River and Fort Logan.\nGenerated: 2026-12-21 18:10:22 UTC"
+Line: 2,,"Special Weather Statement issued December 21 at 11:14AM MST by NWS Great Falls MT\nExpires: 2026-12-21 19:15 Z\nAt 1114 AM MST, Doppler radar was tracking snow showers along a line from near Havre to 11 miles east of Fort Benton, moving east at 25 mph.  Locations impacted include... Havre, Fort Benton, Big Sandy, Box Elder, St. Pierre, Boneau, Sangrey, Azure, Agency, Parker School, Beaver Creek, Carter, Virgelle, Rocky Boy, Laredo, Iliad, Kenilworth, Loma, Lloyd and Cleveland.\nGenerated: 2026-12-21 18:15:43 UTC"
+  47.7900, -111.3500
+  48.6000, -109.8500
+  48.6000, -109.5100
+  48.5500, -109.5000
+  48.5600, -109.3800
+  48.5100, -109.0400
+  48.4400, -108.9000
+  48.1100, -109.1600
+  47.6100, -109.9800
+  47.7900, -111.3500
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 21 at 10:45AM MST by NWS Great Falls MT\nExpires: 2026-12-21 18:30 Z\nAt 1045 AM MST, Doppler radar was tracking snow showers along a line from 29 miles southwest of Belt to 22 miles northwest of White Sulphur Springs, or along a line from 31 miles southeast of Cascade to 22 miles northwest of White Sulphur Springs, moving east at 30 mph.  Locations impacted include... Neihart, Newlan Creek Reservoir, Fort Logan On The Smith River and Fort Logan.\nGenerated: 2026-12-21 18:15:43 UTC"
   46.7500, -111.4000
   46.9000, -111.3200
   47.0500, -111.3500
@@ -24,15 +38,4 @@ Line: 2,,"Special Weather Statement issued December 21 at 10:45AM MST by NWS Gre
   46.7100, -111.3800
   46.7400, -111.3800
   46.7500, -111.4000
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 21 at 10:31AM MST by NWS Great Falls MT\nExpires: 2026-12-21 18:15 Z\nAt 1031 AM MST, Doppler radar was tracking a snow squall along a line from 16 miles northwest of Beaver Creek to 13 miles north of Fort Benton, or along a line from 20 miles northwest of Havre to 13 miles north of Fort Benton, moving east at 25 mph.  Locations impacted include... Havre, Big Sandy, Gildford, Box Elder, Boneau, Sangrey, Azure, St. Pierre, Beaver Creek, Hingham, Kenilworth, Kremlin, Virgelle, Laredo and Loma.\nGenerated: 2026-12-21 18:10:22 UTC"
-  47.9200, -111.2700
-  48.4600, -110.5700
-  48.8100, -110.3700
-  48.8200, -109.5100
-  48.3700, -109.6600
-  47.9500, -110.2800
-  47.9200, -111.2700
 End:
