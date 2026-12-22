@@ -3,9 +3,27 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-22 00:45:23 UTC
+; Generated: 2026-12-22 00:50:30 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 21 at 7:18PM EST by NWS Burlington VT\nExpires: 2026-12-22 01:15 Z\nAt 718 PM EST, Doppler radar was tracking an area of heavy snow near Bristol, or 6 miles northeast of Middlebury, moving southeast at 30 mph.  Locations impacted include... Middlebury, Granville, Hancock, Rochester, Braintree, Braintree Hill, Ripton, Lincoln, Bethel, Randolph, Bristol, Royalton, New Haven, Tunbridge, Lower Granville and East Granville.\nGenerated: 2026-12-22 00:45:23 UTC"
+Line: 2,,"Special Weather Statement issued December 21 at 7:45PM EST by NWS Albany NY\nExpires: 2026-12-22 01:15 Z\nAt 745 PM EST, Doppler radar was tracking a lake effect snow band over the Mohawk Valley.  Locations impacted include... Amsterdam, Gloversville, Johnstown, Little Falls, Canajoharie, Fonda, Glenville, Fort Plain, Dolgeville, St. Johnsville, Ephratah, Hagaman, Newport, Stratford, Middleville, Poland, Fort Johnson, Cold Brook, Ames and Caroga Lake Public Campground.  Visibilities will drop quickly to less than one mile in this heavy snow.\nGenerated: 2026-12-22 00:50:30 UTC"
+  43.3100, -75.1100
+  43.1900, -74.4400
+  42.9800, -74.1000
+  42.9600, -74.0900
+  42.9500, -74.0500
+  42.8900, -73.9500
+  42.7500, -74.4700
+  42.8900, -74.6900
+  43.2000, -75.0900
+  43.2300, -75.0700
+  43.2500, -75.1500
+  43.2600, -75.1600
+  43.3000, -75.1500
+  43.3100, -75.1100
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 21 at 7:18PM EST by NWS Burlington VT\nExpires: 2026-12-22 01:15 Z\nAt 718 PM EST, Doppler radar was tracking an area of heavy snow near Bristol, or 6 miles northeast of Middlebury, moving southeast at 30 mph.  Locations impacted include... Middlebury, Granville, Hancock, Rochester, Braintree, Braintree Hill, Ripton, Lincoln, Bethel, Randolph, Bristol, Royalton, New Haven, Tunbridge, Lower Granville and East Granville.\nGenerated: 2026-12-22 00:50:30 UTC"
   44.1300, -73.2200
   44.1800, -73.1900
   44.0900, -72.9200
@@ -19,7 +37,7 @@ Line: 2,,"Special Weather Statement issued December 21 at 7:18PM EST by NWS Burl
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 21 at 7:13PM EST by NWS Burlington VT\nExpires: 2026-12-22 01:00 Z\nAt 713 PM EST, Doppler radar was tracking an area of heavy snow over Cornwall, or 5 miles southwest of Middlebury, moving southeast at 40 mph.  Locations impacted include... Rutland, Middlebury, Chittenden, Goshen, Pittsfield, Hancock, Rochester, Brandon, Pittsford, Leicester, Mendon, Ripton, Rutland City, Salisbury, Stockbridge, Killington, Sudbury, Whiting and Bethel.\nGenerated: 2026-12-22 00:45:23 UTC"
+Line: 2,,"Special Weather Statement issued December 21 at 7:13PM EST by NWS Burlington VT\nExpires: 2026-12-22 01:00 Z\nAt 713 PM EST, Doppler radar was tracking an area of heavy snow over Cornwall, or 5 miles southwest of Middlebury, moving southeast at 40 mph.  Locations impacted include... Rutland, Middlebury, Chittenden, Goshen, Pittsfield, Hancock, Rochester, Brandon, Pittsford, Leicester, Mendon, Ripton, Rutland City, Salisbury, Stockbridge, Killington, Sudbury, Whiting and Bethel.\nGenerated: 2026-12-22 00:50:30 UTC"
   44.0300, -73.3900
   44.0900, -73.4600
   44.1300, -73.4100
@@ -29,7 +47,7 @@ Line: 2,,"Special Weather Statement issued December 21 at 7:13PM EST by NWS Burl
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 21 at 6:59PM EST by NWS Burlington VT\nExpires: 2026-12-22 01:00 Z\nAt 659 PM EST, Trained spotters reported an area of heavy snow along a line from 5 miles south of Santa Clara to near Edwards, or along a line from 9 miles west of Adirondack Regional Airport to 9 miles south of Hermon Village, moving southeast at 45 mph.  Locations impacted include... Tupper Lake Village, Adirondack Regional Airport, Saranac Lake, Lake Placid, Tupper Lake, Piercefield, Santa Clara, Waverly, Colton, Harrietstown, Hopkinton, Brighton, Clifton, Parishville, Clare, Newcomb, St Armand, North Elba and Fine.\nGenerated: 2026-12-22 00:45:23 UTC"
+Line: 2,,"Special Weather Statement issued December 21 at 6:59PM EST by NWS Burlington VT\nExpires: 2026-12-22 01:00 Z\nAt 659 PM EST, Trained spotters reported an area of heavy snow along a line from 5 miles south of Santa Clara to near Edwards, or along a line from 9 miles west of Adirondack Regional Airport to 9 miles south of Hermon Village, moving southeast at 45 mph.  Locations impacted include... Tupper Lake Village, Adirondack Regional Airport, Saranac Lake, Lake Placid, Tupper Lake, Piercefield, Santa Clara, Waverly, Colton, Harrietstown, Hopkinton, Brighton, Clifton, Parishville, Clare, Newcomb, St Armand, North Elba and Fine.\nGenerated: 2026-12-22 00:50:30 UTC"
   44.3400, -75.3400
   44.5200, -74.8900
   44.5000, -74.3900
