@@ -3,9 +3,24 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-22 01:50:23 UTC
+; Generated: 2026-12-22 01:55:19 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 21 at 5:49PM PST by NWS Spokane WA\nExpires: 2026-12-22 02:30 Z\nAt 549 PM PST, Doppler radar was tracking snow showers along a line from 16 miles southwest of Plummer to 20 miles south of Lookout Pass, or along a line from 28 miles southwest of St. Maries to 22 miles south of Wallace, moving east at 35 mph.  Locations impacted include... Moscow, St. Maries, Plummer, Troy, Potlatch, Deary, Bovill, Parkline, Onaway, Tensed, Clarkia, Fernwood, Calder, Santa, Huckleberry Campground, St. Joe, Emida, Helmer, Avery and Harvard.\nGenerated: 2026-12-22 01:50:23 UTC"
+Line: 2,,"Special Weather Statement issued December 21 at 8:50PM EST by NWS Burlington VT\nExpires: 2026-12-22 02:45 Z\nAt 850 PM EST, Doppler radar was tracking moderate to heavy snow training from near De Peyster to 11 miles south of Tupper Lake Village, or along a line from 6 miles northwest of Richville to 11 miles south of Tupper Lake Village, moving southeast at 30 mph. A narrow zone of additional 1-2" is possible in this corridor.  Locations impacted include... Richville, Clare, Clifton, Colton, Fine, Russell, Edwards, Piercefield, Hermon, De Kalb, Tupper Lake, Gouverneur, De Peyster, Macomb, Newton Falls, Cranberry Lake and Degrasse.\nGenerated: 2026-12-22 01:55:19 UTC"
+  44.4600, -75.6100
+  44.5200, -75.4200
+  44.4200, -75.1000
+  44.3500, -74.7700
+  44.1400, -74.3000
+  44.1200, -74.3300
+  44.1000, -74.5000
+  44.0800, -74.7200
+  44.2100, -75.0100
+  44.3700, -75.4500
+  44.4600, -75.6100
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 21 at 5:49PM PST by NWS Spokane WA\nExpires: 2026-12-22 02:30 Z\nAt 549 PM PST, Doppler radar was tracking snow showers along a line from 16 miles southwest of Plummer to 20 miles south of Lookout Pass, or along a line from 28 miles southwest of St. Maries to 22 miles south of Wallace, moving east at 35 mph.  Locations impacted include... Moscow, St. Maries, Plummer, Troy, Potlatch, Deary, Bovill, Parkline, Onaway, Tensed, Clarkia, Fernwood, Calder, Santa, Huckleberry Campground, St. Joe, Emida, Helmer, Avery and Harvard.\nGenerated: 2026-12-22 01:55:19 UTC"
   46.6900, -117.0300
   47.3400, -117.0300
   47.3800, -115.6100
