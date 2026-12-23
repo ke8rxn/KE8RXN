@@ -3,9 +3,33 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-23 12:55:19 UTC
+; Generated: 2026-12-23 13:00:34 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 7:53AM EST by NWS Tallahassee FL\nExpires: 2026-12-23 13:45 Z\nAt 753 AM EST /653 AM CST/, Doppler radar was tracking a line of strong thunderstorms extending from near Abbeville to 6 miles southeast of Taylor, or extending from near Abbeville to 8 miles west of Cottonwood, moving east at 40 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Abbeville, Cottonwood, Fort Gaines, Blakely, Headland, Dothan, Kinsey, Ashford, Cowarts, Webb, Columbia, Centerville, Rehobeth, Avon, Madrid, Gordon, Jakin and Bellville.\nGenerated: 2026-12-23 12:55:19 UTC"
+Line: 2,,"Special Weather Statement issued December 23 at 6:59AM CST by NWS Lake Charles LA\nExpires: 2026-12-23 13:30 Z\nAt 659 AM CST, Doppler radar was tracking a line of strong thunderstorms extending from over Abbeville to 18 miles south of Rockefeller Wildlife Range, moving southeast at 20 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Abbeville, Forked Island, Freshwater City, Avery Island, Pecan Island, Erath, Delcambre, Maurice, Esther, Henry, Meaux, Jefferson Island and Weeks Island.\nGenerated: 2026-12-23 13:00:34 UTC"
+  30.1200, -92.1500
+  29.7800, -91.6400
+  29.7700, -91.7700
+  29.8200, -91.8300
+  29.8500, -91.7900
+  29.7900, -92.1400
+  29.8600, -92.1300
+  29.7500, -92.2200
+  29.7500, -92.2100
+  29.7000, -92.1000
+  29.7000, -92.1800
+  29.6900, -92.2100
+  29.6700, -92.1300
+  29.6300, -92.1400
+  29.6100, -92.1000
+  29.6000, -92.1100
+  29.6100, -92.0100
+  29.5400, -92.2500
+  29.5800, -92.6200
+  30.1200, -92.1500
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 23 at 7:53AM EST by NWS Tallahassee FL\nExpires: 2026-12-23 13:45 Z\nAt 753 AM EST /653 AM CST/, Doppler radar was tracking a line of strong thunderstorms extending from near Abbeville to 6 miles southeast of Taylor, or extending from near Abbeville to 8 miles west of Cottonwood, moving east at 40 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Abbeville, Cottonwood, Fort Gaines, Blakely, Headland, Dothan, Kinsey, Ashford, Cowarts, Webb, Columbia, Centerville, Rehobeth, Avon, Madrid, Gordon, Jakin and Bellville.\nGenerated: 2026-12-23 13:00:34 UTC"
   31.0700, -85.4800
   31.3400, -85.3200
   31.5300, -85.3100
@@ -28,7 +52,7 @@ Line: 2,,"Special Weather Statement issued December 23 at 7:53AM EST by NWS Tall
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 7:46AM EST by NWS Peachtree City GA\nExpires: 2026-12-23 13:15 Z\nAt 746 AM EST, Doppler radar was tracking a strong thunderstorm near Smithville, or 11 miles northeast of Dawson, moving northeast at 50 mph.  HAZARD...Up to 40 mph wind, frequent cloud to ground lightning and heavy rain.  SOURCE...Radar indicated.  IMPACT...Expect minor damage to tree limbs and blowing around of light, unsecured objects. Heavy rain may cause temporary street flooding especially in poor drainage areas.  Locations impacted include... Americus, Oglethorpe, Leslie, Andersonville, Lilly, De Soto, Desoto, Sumter, Lamar, New Era, Methvins, Huntington, Pennington, Andersonville National Historic, Flint River Wma, Maddox, Drayton, Clearview and Croxton Crossroads.\nGenerated: 2026-12-23 12:55:19 UTC"
+Line: 2,,"Special Weather Statement issued December 23 at 7:46AM EST by NWS Peachtree City GA\nExpires: 2026-12-23 13:15 Z\nAt 746 AM EST, Doppler radar was tracking a strong thunderstorm near Smithville, or 11 miles northeast of Dawson, moving northeast at 50 mph.  HAZARD...Up to 40 mph wind, frequent cloud to ground lightning and heavy rain.  SOURCE...Radar indicated.  IMPACT...Expect minor damage to tree limbs and blowing around of light, unsecured objects. Heavy rain may cause temporary street flooding especially in poor drainage areas.  Locations impacted include... Americus, Oglethorpe, Leslie, Andersonville, Lilly, De Soto, Desoto, Sumter, Lamar, New Era, Methvins, Huntington, Pennington, Andersonville National Historic, Flint River Wma, Maddox, Drayton, Clearview and Croxton Crossroads.\nGenerated: 2026-12-23 13:00:34 UTC"
   31.9400, -84.4100
   32.1600, -84.1900
   32.1600, -84.1800
@@ -41,38 +65,4 @@ Line: 2,,"Special Weather Statement issued December 23 at 7:46AM EST by NWS Peac
   31.9200, -84.3800
   31.9300, -84.4000
   31.9400, -84.4100
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 6:34AM CST by NWS Lake Charles LA\nExpires: 2026-12-23 13:00 Z\nAt 634 AM CST, Doppler radar was tracking a line of strong thunderstorms extending from 7 miles northeast of Krotz Springs to over Jefferson Island, or extending from 7 miles northeast of Krotz Springs to 9 miles northwest of Avery Island, moving southeast at 40 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... New Iberia, Abbeville, Catahoula, Breaux Bridge, St. Martinville, Jeanerette, Krotz Springs, Avery Island, Broussard, Youngsville, Erath, Delcambre, Henderson, Loreauville, Cade, Acadiana Regional Airport, Coteau, Butte La Rose and Lake Fausse Pointe.\nGenerated: 2026-12-23 12:55:19 UTC"
-  29.9700, -92.1300
-  30.3200, -91.9200
-  30.7000, -91.7300
-  30.5600, -91.7600
-  30.5100, -91.7300
-  30.5000, -91.7600
-  30.5000, -91.7000
-  30.4400, -91.6400
-  30.3900, -91.6300
-  30.3700, -91.6500
-  30.3100, -91.6200
-  30.2500, -91.5800
-  30.2300, -91.4800
-  30.2000, -91.4900
-  30.1700, -91.4700
-  29.7600, -91.7000
-  29.8200, -91.8200
-  29.8400, -91.8100
-  29.8500, -91.7900
-  29.8500, -91.8700
-  29.9700, -92.1300
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 7:20AM EST by NWS Tallahassee FL\nExpires: 2026-12-23 13:00 Z\nAt 620 AM CST, Doppler radar was tracking a strong thunderstorm near Pinckard, or 9 miles east of Daleville, moving northeast at 35 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Headland, Midland City, Newton, Pinckard, Kinsey, Grimes, Newville, Napier Field, Haleburg, Blackwood, Kirkland Crossroads, Headland Municipal A/P, Sylvan Grove, Goldberg Field, Kelly Springs, Tumbleton, Dancey, Capps and Grandberry Crossroads.\nGenerated: 2026-12-23 12:55:19 UTC"
-  31.2300, -85.5900
-  31.3300, -85.6300
-  31.5300, -85.2800
-  31.3800, -85.1200
-  31.2300, -85.5900
 End:
