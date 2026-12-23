@@ -3,9 +3,34 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-23 18:55:39 UTC
+; Generated: 2026-12-23 19:00:34 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 12:53PM CST by NWS Birmingham AL\nExpires: 2026-12-23 19:15 Z\nAt 1253 PM CST, Doppler radar was tracking a strong thunderstorm over Consul, or 12 miles south of Uniontown, moving northeast at 65 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Central Mills, Bogue Chitto, Marion Junction, Vaiden, Consul, Perry County Correctional Center, Safford and Vaiden Field Airport.  This includes US Highway 80 between mile markers 58 and 74.\nGenerated: 2026-12-23 18:55:39 UTC"
+Line: 2,,"Special Weather Statement issued December 23 at 12:56PM CST by NWS New Orleans LA\nExpires: 2026-12-23 19:30 Z\nAt 1256 PM CST, Doppler radar was tracking a line of strong thunderstorms extending from over Buras-triumph to 35 miles south of Port Fourchon, or extending from 19 miles southeast of Port Sulphur to 42 miles south of Grand Isle, moving northeast at 50 mph.  HAZARD...Wind gusts up to 50 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Venice, Boothville-venice, Boothville, Buras, Buras-triumph, Empire and Boothville Asos.\nGenerated: 2026-12-23 19:00:34 UTC"
+  29.3600, -89.6700
+  29.4600, -89.5100
+  29.4300, -89.5200
+  29.4200, -89.5200
+  29.3600, -89.3700
+  29.4100, -89.3100
+  29.3400, -89.2400
+  29.3500, -89.1700
+  29.2200, -89.1300
+  29.1100, -89.0300
+  29.0900, -89.1200
+  28.9900, -89.2100
+  29.0400, -89.2600
+  28.9100, -89.4400
+  29.1300, -89.3200
+  29.1900, -89.5000
+  29.2700, -89.5100
+  29.2800, -89.5000
+  29.3000, -89.4200
+  29.3000, -89.4300
+  29.3600, -89.6700
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 23 at 12:53PM CST by NWS Birmingham AL\nExpires: 2026-12-23 19:15 Z\nAt 1253 PM CST, Doppler radar was tracking a strong thunderstorm over Consul, or 12 miles south of Uniontown, moving northeast at 65 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Central Mills, Bogue Chitto, Marion Junction, Vaiden, Consul, Perry County Correctional Center, Safford and Vaiden Field Airport.  This includes US Highway 80 between mile markers 58 and 74.\nGenerated: 2026-12-23 19:00:34 UTC"
   32.2700, -87.5000
   32.2600, -87.5200
   32.2100, -87.5200
@@ -17,51 +42,4 @@ Line: 2,,"Special Weather Statement issued December 23 at 12:53PM CST by NWS Bir
   32.2700, -87.4500
   32.2600, -87.4600
   32.2700, -87.5000
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 12:35PM CST by NWS Birmingham AL\nExpires: 2026-12-23 19:00 Z\nAt 1235 PM CST, Doppler radar was tracking a line of strong thunderstorms extending from 5 miles south of Freddie Jones Field to over Vineland, or extending from 8 miles southeast of Linden to 22 miles southeast of Linden, moving northeast at 50 mph.  HAZARD...Wind gusts 40 to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Thomaston, Magnolia, Surginer, Vineland, Miller, Consul, Shawnee and Octagon.  This includes US Highway 43 between mile markers 104 and 111.\nGenerated: 2026-12-23 18:55:39 UTC"
-  31.9900, -87.7500
-  32.0800, -87.7800
-  32.1800, -87.8200
-  32.3100, -87.5200
-  32.3100, -87.4700
-  32.2600, -87.4700
-  32.2700, -87.4800
-  32.2700, -87.5100
-  32.2600, -87.5200
-  32.1300, -87.5200
-  32.1300, -87.6200
-  32.0100, -87.6200
-  32.0000, -87.6700
-  31.9900, -87.6700
-  31.9900, -87.7500
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 12:10PM CST by NWS Jackson MS\nExpires: 2026-12-23 19:00 Z\nAt 1210 PM CST, Doppler radar was tracking an area of strong thunderstorms extending from over Bowling Green to over Thomastown, or extending from near Durant to 11 miles northwest of Carthage, moving northeast at 75 mph.  HAZARD...Wind gusts up to 40 mph and half inch size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  The strong thunderstorms will be near... Possumneck, Mcadams, West, Kosciusko, Thomastown, Bowling Green, Durant, Sallis and Newport around 1215 PM CST. Hesterville and Singleton around 1220 PM CST. Ethel, Smyrna and Zama around 1225 PM CST. Poplar Creek and French Camp around 1230 PM CST. Weir, Mccool and Kilmichael around 1235 PM CST. Chester and Mcmillan around 1240 PM CST.\nGenerated: 2026-12-23 18:55:39 UTC"
-  32.9500, -89.8300
-  33.1000, -90.0000
-  33.7200, -89.3000
-  33.7200, -89.1900
-  33.7400, -89.1900
-  33.7400, -89.1300
-  33.6100, -88.9200
-  33.3400, -88.8100
-  32.7400, -89.7500
-  32.9500, -89.8300
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 12:09PM CST by NWS Mobile AL\nExpires: 2026-12-23 19:00 Z\nAt 1209 PM CST, Doppler radar was tracking a line of strong thunderstorms extending from 8 miles northeast of Coffeeville to over Chatom, or extending from 16 miles northwest of Grove Hill to over Chatom, moving east at 35 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Jackson, Thomasville, Grove Hill, Chatom, Leroy, Saint Stephens, Wagarville, Whatley, Pine Hill, Coffeeville, Fulton, Zimco, Clarksville, Winn, Toddtown, McVay, Chilton, Mays Crossroads, McEntyre and Peacock.\nGenerated: 2026-12-23 18:55:39 UTC"
-  31.4100, -88.4200
-  31.9100, -88.0900
-  31.9900, -87.8400
-  31.9900, -87.6700
-  32.0000, -87.6700
-  32.0100, -87.6200
-  32.0600, -87.6200
-  32.1100, -87.4600
-  31.4300, -87.6600
-  31.4100, -88.4200
 End:
