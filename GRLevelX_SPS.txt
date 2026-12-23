@@ -3,9 +3,59 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-23 01:15:22 UTC
+; Generated: 2026-12-23 01:20:22 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 22 at 7:14PM CST by NWS New Orleans LA\nExpires: 2026-12-23 02:00 Z\nAt 714 PM CST, Doppler radar was tracking a strong thunderstorm 26 miles southwest of Labadieville, or 28 miles west of Houma, moving northeast at 55 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Thibodaux, Donaldsonville, Napoleonville, Schriever, Labadieville, Gray, Supreme, Bayou Cane, Chackbay, Paincourtville, Raceland and Belle Rose.\nGenerated: 2026-12-23 01:15:22 UTC"
+Line: 2,,"Special Weather Statement issued December 22 at 7:18PM CST by NWS Norman OK\nExpires: 2026-12-23 01:45 Z\nAt 718 PM CST, Doppler radar was tracking a line of strong thunderstorms extending from near Stratford to over Burneyville, or extending from 15 miles northeast of Pauls Valley to 8 miles west of Marietta, moving east at 45 mph.  HAZARD...Wind gusts up to 50 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Ardmore, Ada, Sulphur, Madill, Tishomingo, Davis, Marietta, Lone Grove, Healdton, Wynnewood, Wilson, Kingston, Stratford, Dickson, Byng, Mannsville, Roff and Springer.\nGenerated: 2026-12-23 01:20:22 UTC"
+  34.0400, -97.5600
+  34.8500, -97.1400
+  34.9200, -96.8000
+  34.8600, -96.7200
+  34.9300, -96.6900
+  34.8700, -96.5200
+  34.9300, -96.4100
+  33.8300, -96.7200
+  33.8500, -96.8600
+  33.9600, -96.9100
+  33.9600, -96.9800
+  33.8500, -97.0200
+  33.8500, -97.0900
+  33.7600, -97.0800
+  33.7500, -97.1800
+  33.9200, -97.2100
+  33.8200, -97.3800
+  33.8300, -97.4500
+  33.9200, -97.4900
+  33.9000, -97.5600
+  34.0400, -97.5600
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 22 at 7:15PM CST by NWS Fort Worth TX\nExpires: 2026-12-23 02:00 Z\nAt 715 PM CST, Doppler radar was tracking a strong thunderstorm near Montague, or 7 miles northeast of Bowie, moving east at 45 mph.  HAZARD...Wind gusts up to 40 mph and half inch size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  The strong thunderstorm will be near... Bowie around 715 PM CST. Montague and Mallard around 720 PM CST. Bonita around 730 PM CST. St. Jo around 735 PM CST. Muenster and Lake Muenster around 745 PM CST. Myra and Marysville around 750 PM CST. Hubert H Moss Lake, Gainesville and Lindsay around 755 PM CST.  This includes Interstate 35 between mile markers 472 and 503.\nGenerated: 2026-12-23 01:20:22 UTC"
+  33.4400, -97.9800
+  33.8900, -97.9800
+  33.8500, -97.8700
+  33.9100, -97.7800
+  33.9200, -97.6000
+  33.9000, -97.5600
+  33.9200, -97.5000
+  33.8300, -97.4500
+  33.8200, -97.3800
+  33.8900, -97.3100
+  33.8600, -97.2600
+  33.9100, -97.2300
+  33.8900, -97.1800
+  33.8200, -97.2000
+  33.7600, -97.1900
+  33.7200, -97.1500
+  33.7200, -97.1000
+  33.2800, -97.1100
+  33.2900, -97.9200
+  33.4300, -97.9200
+  33.4400, -97.9800
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 22 at 7:14PM CST by NWS New Orleans LA\nExpires: 2026-12-23 02:00 Z\nAt 714 PM CST, Doppler radar was tracking a strong thunderstorm 26 miles southwest of Labadieville, or 28 miles west of Houma, moving northeast at 55 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Thibodaux, Donaldsonville, Napoleonville, Schriever, Labadieville, Gray, Supreme, Bayou Cane, Chackbay, Paincourtville, Raceland and Belle Rose.\nGenerated: 2026-12-23 01:20:22 UTC"
   29.2600, -91.3000
   29.3200, -91.2900
   29.3600, -91.2400
@@ -30,7 +80,7 @@ Line: 2,,"Special Weather Statement issued December 22 at 7:14PM CST by NWS New 
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 22 at 6:56PM CST by NWS Tulsa OK\nExpires: 2026-12-23 01:30 Z\nAt 656 PM CST, Doppler radar indicated a strong thunderstorm over Collinsville, moving northeast at 45 mph. A second strong storm near Catoosa is also moving northeast at 45 mph.  HAZARD...Wind gusts up to 40 mph and penny size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down small tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations in or near the path include... Nowata...                          Owasso... Skiatook...                        Collinsville... Oologah...                         Talala... Vera...                            New Alluwe... Watova...\nGenerated: 2026-12-23 01:15:22 UTC"
+Line: 2,,"Special Weather Statement issued December 22 at 6:56PM CST by NWS Tulsa OK\nExpires: 2026-12-23 01:30 Z\nAt 656 PM CST, Doppler radar indicated a strong thunderstorm over Collinsville, moving northeast at 45 mph. A second strong storm near Catoosa is also moving northeast at 45 mph.  HAZARD...Wind gusts up to 40 mph and penny size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down small tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations in or near the path include... Nowata...                          Owasso... Skiatook...                        Collinsville... Oologah...                         Talala... Vera...                            New Alluwe... Watova...\nGenerated: 2026-12-23 01:20:22 UTC"
   36.3300, -96.0000
   36.7600, -95.8100
   36.6300, -95.4300
