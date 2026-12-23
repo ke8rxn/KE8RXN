@@ -3,9 +3,42 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-22 23:55:21 UTC
+; Generated: 2026-12-23 00:00:44 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 22 at 5:43PM CST by NWS Fort Worth TX\nExpires: 2026-12-23 00:30 Z\nAt 543 PM CST, Doppler radar was tracking a strong thunderstorm over Redtown, or 14 miles south of Palestine, moving northeast at 35 mph.  HAZARD...Wind gusts up to 40 mph and half inch size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  The strong thunderstorm will be near... Redtown around 545 PM CST. Cedar Creek around 550 PM CST. Elkhart and Salmon around 555 PM CST. Broom City around 600 PM CST. Slocum and Palestine around 605 PM CST. Crystal Lake around 610 PM CST. Neches around 620 PM CST.  This includes Interstate 45 between mile markers 172 and 176.\nGenerated: 2026-12-22 23:55:21 UTC"
+Line: 2,,"Special Weather Statement issued December 22 at 5:59PM CST by NWS Lake Charles LA\nExpires: 2026-12-23 00:30 Z\nAt 559 PM CST, Doppler radar was tracking a line of strong thunderstorms extending from near Kountze to near Sour Lake, moving east at 35 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Lumberton, Silsbee, Kountze, Sour Lake, Evadale, Buna, Bevil Oaks, Lakeview, Weiss Bluff and Caney Head.\nGenerated: 2026-12-23 00:00:44 UTC"
+  30.3400, -94.4900
+  30.5300, -94.1300
+  30.5200, -94.0700
+  30.5400, -94.0700
+  30.5500, -94.0800
+  30.5400, -94.0900
+  30.5500, -94.0900
+  30.6100, -93.9700
+  30.2900, -93.9300
+  30.0900, -94.4400
+  30.1100, -94.4500
+  30.1100, -94.4400
+  30.1200, -94.6000
+  30.3400, -94.4900
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 22 at 4:56PM MST by NWS Missoula MT\nExpires: 2026-12-23 01:00 Z\nAt 456 PM MST, Doppler radar was tracking snow showers along MT-200 between Bonner, Ovando, and Avon, east of Missoula, and is stationary.  Locations impacted include... Ovando, Helmville, Garnet, Clearwater, Greenough, Finn, Potomac, Avon, Twin Creeks and Elliston.\nGenerated: 2026-12-23 00:00:44 UTC"
+  46.9000, -113.8800
+  46.9800, -113.8700
+  47.0000, -113.4700
+  47.0800, -113.3500
+  47.1200, -113.0000
+  46.9900, -112.8400
+  46.8200, -112.8000
+  46.7900, -112.6100
+  46.5300, -112.4400
+  46.8200, -113.5100
+  46.9000, -113.8800
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 22 at 5:43PM CST by NWS Fort Worth TX\nExpires: 2026-12-23 00:30 Z\nAt 543 PM CST, Doppler radar was tracking a strong thunderstorm over Redtown, or 14 miles south of Palestine, moving northeast at 35 mph.  HAZARD...Wind gusts up to 40 mph and half inch size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  The strong thunderstorm will be near... Redtown around 545 PM CST. Cedar Creek around 550 PM CST. Elkhart and Salmon around 555 PM CST. Broom City around 600 PM CST. Slocum and Palestine around 605 PM CST. Crystal Lake around 610 PM CST. Neches around 620 PM CST.  This includes Interstate 45 between mile markers 172 and 176.\nGenerated: 2026-12-23 00:00:44 UTC"
   31.3800, -96.0700
   31.6700, -96.0300
   32.0300, -95.4300
@@ -30,7 +63,7 @@ Line: 2,,"Special Weather Statement issued December 22 at 5:43PM CST by NWS Fort
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 22 at 5:37PM CST by NWS Houston/Galveston TX\nExpires: 2026-12-23 00:15 Z\nAt 537 PM CST, Doppler radar was tracking a strong thunderstorm 14 miles west of Grapeland, or 20 miles northwest of Crockett, moving northeast at 35 mph.  HAZARD...Penny size hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible.  Locations impacted include... Mainly rural areas of Northwestern Houston County.\nGenerated: 2026-12-22 23:55:21 UTC"
+Line: 2,,"Special Weather Statement issued December 22 at 5:37PM CST by NWS Houston/Galveston TX\nExpires: 2026-12-23 00:15 Z\nAt 537 PM CST, Doppler radar was tracking a strong thunderstorm 14 miles west of Grapeland, or 20 miles northwest of Crockett, moving northeast at 35 mph.  HAZARD...Penny size hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible.  Locations impacted include... Mainly rural areas of Northwestern Houston County.\nGenerated: 2026-12-23 00:00:44 UTC"
   31.5700, -95.4200
   31.4300, -95.7100
   31.4500, -95.7100
@@ -44,15 +77,4 @@ Line: 2,,"Special Weather Statement issued December 22 at 5:37PM CST by NWS Hous
   31.5300, -95.6500
   31.5400, -95.6500
   31.5700, -95.4200
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 22 at 5:29PM CST by NWS Fort Worth TX\nExpires: 2026-12-23 00:00 Z\nAt 529 PM CST, Doppler radar was tracking a line of strong thunderstorms from just west of Olney to just north of Abilene, moving east at 40 MPH.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  The strong thunderstorm will be near... Padgett around 530 PM CST. Hubbard Creek Reservoir and Olney around 540 PM CST. Murray around 545 PM CST. Newcastle, Crystal Falls, Breckenridge and Eolian around 550 PM CST. Jean, Eliasville, Harpersville, Lake Graham, Lake Daniel, South Bend, Ivan and Gunsight around 555 PM CST.\nGenerated: 2026-12-22 23:55:21 UTC"
-  32.9600, -98.9500
-  33.4000, -98.9500
-  33.4000, -98.5000
-  32.5200, -98.8200
-  32.5100, -99.1000
-  32.9600, -99.1000
-  32.9600, -98.9500
 End:
