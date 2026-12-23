@@ -3,9 +3,20 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-23 08:25:24 UTC
+; Generated: 2026-12-23 08:30:26 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 2:12AM CST by NWS Austin/San Antonio TX\nExpires: 2026-12-23 09:00 Z\nAt 212 AM CST, Doppler radar was tracking a strong thunderstorm near Luling, moving east at 70 mph.  HAZARD...Wind gusts up to 40 mph and nickel size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Luling, La Grange, Schulenburg, Flatonia, Moulton, Waelder, Kingsbury, Staples, Cistern, Muldoon, Palmeto State Park, Fentress, Brownsboro, Elm Grove, Newtonville, Colony, Jeddo, Thompsonville, Nickle and Floy.\nGenerated: 2026-12-23 08:25:24 UTC"
+Line: 2,,"Special Weather Statement issued December 23 at 2:26AM CST by NWS Mobile AL\nExpires: 2026-12-23 09:15 Z\nAt 226 AM CST, Doppler radar was tracking a line of strong thunderstorms extending from 11 miles west of Molino to 7 miles north of Elberta, or extending from 14 miles northwest of Gonzalez to 8 miles east of Robertsdale, moving east at 35 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Ferry Pass, Ensley, Gonzalez, Pace, Molino, Floridatown, Pea Ridge, Cantonment, Cottage Hill, Quintette, Molino Crossroads, Beulah, Brickton, Pine Forest, Barrineau Park, Olive, Tenile, Seminole, Mulat and Elsanor.\nGenerated: 2026-12-23 08:30:26 UTC"
+  30.5100, -87.6600
+  30.6100, -87.6000
+  30.7300, -87.6000
+  30.7800, -87.1000
+  30.6200, -87.0800
+  30.4900, -87.1500
+  30.5100, -87.6600
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 23 at 2:12AM CST by NWS Austin/San Antonio TX\nExpires: 2026-12-23 09:00 Z\nAt 212 AM CST, Doppler radar was tracking a strong thunderstorm near Luling, moving east at 70 mph.  HAZARD...Wind gusts up to 40 mph and nickel size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Luling, La Grange, Schulenburg, Flatonia, Moulton, Waelder, Kingsbury, Staples, Cistern, Muldoon, Palmeto State Park, Fentress, Brownsboro, Elm Grove, Newtonville, Colony, Jeddo, Thompsonville, Nickle and Floy.\nGenerated: 2026-12-23 08:30:26 UTC"
   29.5300, -96.7500
   29.5500, -97.7700
   29.7400, -97.8400
@@ -23,7 +34,7 @@ Line: 2,,"Special Weather Statement issued December 23 at 2:12AM CST by NWS Aust
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 2:10AM CST by NWS Little Rock AR\nExpires: 2026-12-23 08:45 Z\nAt 210 AM CST, Doppler radar was tracking a line of strong thunderstorms extending from over Herpel to over Heber Springs, or extending from 6 miles east of Mountain View to over Heber Springs, moving northeast at 50 mph.  HAZARD...Wind gusts up to 50 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Batesville, Heber Springs, Cherokee Village, Mountain View, Melbourne, Ash Flat, Horseshoe Bend, Cave City, Calico Rock, Newark, Highland in Sharp County, Greers Ferry, Quitman, Oxford, Cushman, Mount Pleasant, Pleasant Plains, Oil Trough and Concord.\nGenerated: 2026-12-23 08:25:24 UTC"
+Line: 2,,"Special Weather Statement issued December 23 at 2:10AM CST by NWS Little Rock AR\nExpires: 2026-12-23 08:45 Z\nAt 210 AM CST, Doppler radar was tracking a line of strong thunderstorms extending from over Herpel to over Heber Springs, or extending from 6 miles east of Mountain View to over Heber Springs, moving northeast at 50 mph.  HAZARD...Wind gusts up to 50 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Batesville, Heber Springs, Cherokee Village, Mountain View, Melbourne, Ash Flat, Horseshoe Bend, Cave City, Calico Rock, Newark, Highland in Sharp County, Greers Ferry, Quitman, Oxford, Cushman, Mount Pleasant, Pleasant Plains, Oil Trough and Concord.\nGenerated: 2026-12-23 08:30:26 UTC"
   35.3600, -92.2300
   35.6800, -92.1100
   36.1400, -92.1400
@@ -37,37 +48,7 @@ Line: 2,,"Special Weather Statement issued December 23 at 2:10AM CST by NWS Litt
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 1:58AM CST by NWS Houston/Galveston TX\nExpires: 2026-12-23 08:30 Z\nAt 158 AM CST, Doppler radar was tracking a strong thunderstorm near Pattison, or 7 miles north of Brookshire, moving east at 55 mph.  HAZARD...Wind gusts of 50 to 55 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Katy, Tomball, Jersey Village, Sealy, Prairie View, Brookshire, Hunters Creek Village, Bunker Hill Village, Piney Point Village, Pinehurst and Addicks Park Ten.\nGenerated: 2026-12-23 08:25:24 UTC"
-  29.8100, -95.2800
-  29.6700, -96.0900
-  29.9700, -96.2300
-  30.3100, -95.5300
-  29.8100, -95.2800
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 1:54AM CST by NWS Houston/Galveston TX\nExpires: 2026-12-23 08:30 Z\nAt 154 AM CST, Doppler radar was tracking a strong thunderstorm 8 miles south of Apple Springs, moving northeast at 35 mph.  HAZARD...Wind gusts up to 40 mph and half inch size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Mainly rural areas of North Central Polk and East Central Trinity Counties.\nGenerated: 2026-12-23 08:25:24 UTC"
-  31.0200, -95.0100
-  31.1600, -95.0800
-  31.2600, -94.8900
-  31.2500, -94.8800
-  31.2300, -94.8600
-  31.2200, -94.8600
-  31.2100, -94.8700
-  31.1900, -94.8500
-  31.1600, -94.8500
-  31.1500, -94.8600
-  31.1400, -94.8200
-  31.1300, -94.8200
-  31.1300, -94.8000
-  31.1100, -94.7500
-  31.1100, -94.7200
-  31.1000, -94.7000
-  31.0200, -95.0100
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 1:54AM CST by NWS Jackson MS\nExpires: 2026-12-23 09:00 Z\nAt 154 AM CST, Doppler radar was tracking a strong thunderstorm over Redwater, or near Carthage, moving northeast at 35 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  The strong thunderstorm will be near... Redwater and Carthage around 155 AM CST. Singleton around 200 AM CST. Renfroe around 205 AM CST. Edinburg around 210 AM CST. Zama around 220 AM CST.\nGenerated: 2026-12-23 08:25:24 UTC"
+Line: 2,,"Special Weather Statement issued December 23 at 1:54AM CST by NWS Jackson MS\nExpires: 2026-12-23 09:00 Z\nAt 154 AM CST, Doppler radar was tracking a strong thunderstorm over Redwater, or near Carthage, moving northeast at 35 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  The strong thunderstorm will be near... Redwater and Carthage around 155 AM CST. Singleton around 200 AM CST. Renfroe around 205 AM CST. Edinburg around 210 AM CST. Zama around 220 AM CST.\nGenerated: 2026-12-23 08:30:26 UTC"
   32.5800, -89.6600
   32.9000, -89.7000
   33.2900, -89.1500
@@ -75,26 +56,4 @@ Line: 2,,"Special Weather Statement issued December 23 at 1:54AM CST by NWS Jack
   32.8100, -88.9100
   32.5800, -89.6400
   32.5800, -89.6600
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 1:48AM CST by NWS Mobile AL\nExpires: 2026-12-23 08:30 Z\nAt 148 AM CST, Doppler radar was tracking a line of strong thunderstorms extending from near Loxley to 5 miles southwest of Point Clear, moving east at 30 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Daphne, Fairhope, Foley, Robertsdale, Point Clear, Loxley, Magnolia Springs, Summerdale, Silverhill, Elberta, Rosinton, Clay City, Marlow, River Park, Elsanor, Belforest, Turkey Branch, Malbis, Montrose and Barnwell.\nGenerated: 2026-12-23 08:25:24 UTC"
-  30.4200, -88.0100
-  30.5500, -87.9200
-  30.7000, -87.9000
-  30.7200, -87.5100
-  30.5500, -87.4800
-  30.3600, -87.5700
-  30.4000, -88.0100
-  30.4200, -88.0100
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 1:42AM CST by NWS Austin/San Antonio TX\nExpires: 2026-12-23 08:30 Z\nAt 142 AM CST, Doppler radar was tracking a strong thunderstorm near Zorn, or near San Marcos, moving east at 50 mph.  HAZARD...Wind gusts up to 40 mph and nickel size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... San Marcos, Kyle, Lockhart, Bastrop, Martindale, Uhland, Niederwald, Staples, Cedar Creek, Fentress, Wyldwood, Rosanky, Zorn, Camp Swift, Upton, Brownsboro, Dale, Lytton Springs, St John Colony and McMahan.\nGenerated: 2026-12-23 08:25:24 UTC"
-  29.7000, -97.9600
-  29.8700, -98.0300
-  30.1700, -97.3200
-  29.8800, -97.2100
-  29.8300, -97.2700
-  29.7000, -97.9600
 End:
