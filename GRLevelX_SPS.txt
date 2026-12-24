@@ -3,9 +3,53 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-24 17:45:30 UTC
+; Generated: 2026-12-24 17:50:37 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 12:44PM EST by NWS Binghamton NY\nExpires: 2026-12-24 18:30 Z\nAt 1244 PM EST, Doppler radar was tracking gusty showers near Camden, moving northeast at 45 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Camden, Boonville, Florence, Ava, Point Rock, Hawkinsville, Glenmore, and Woodgate.\nGenerated: 2026-12-24 17:45:30 UTC"
+Line: 2,,"Special Weather Statement issued December 24 at 12:49PM EST by NWS Binghamton NY\nExpires: 2026-12-24 18:30 Z\nAt 1248 PM EST, Doppler radar was tracking gusty showers along a line extending from near Central Square to Kelloggsville. Movement was east at 35 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Onondaga, Syracuse, Clay, Rome, Cicero, De Witt, Sullivan, Oneida, Lenox, and Pompey.\nGenerated: 2026-12-24 17:50:37 UTC"
+  43.3400, -75.5700
+  42.6000, -75.9400
+  42.6600, -76.4700
+  43.2300, -76.2600
+  43.2000, -76.2200
+  43.2200, -76.2000
+  43.2700, -76.2100
+  43.2200, -76.0900
+  43.2000, -76.0800
+  43.2000, -76.0500
+  43.1800, -76.0100
+  43.1800, -75.9400
+  43.1500, -75.8900
+  43.2800, -75.8700
+  43.3300, -75.8800
+  43.3800, -75.8600
+  43.3400, -75.5700
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 24 at 12:45PM EST by NWS Melbourne FL\nExpires: 2026-12-24 18:30 Z\nAt 1245 PM EST, Doppler radar was tracking a line of strong thunderstorms extending from 12 miles south of Lake Kissimmee to 15 miles west of Basinger, moving northeast at 35 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Lake Marian, Kenansville, Lake Kissimmee, Holopaw, Kissimmee Prairie Preserve and Forever Florida.\nGenerated: 2026-12-24 17:50:37 UTC"
+  27.9200, -81.3200
+  28.0300, -81.2600
+  28.1800, -81.0900
+  27.9600, -80.9300
+  27.7900, -80.8800
+  27.6900, -80.8800
+  27.3900, -81.1200
+  27.4100, -81.1400
+  27.4500, -81.1500
+  27.4900, -81.2000
+  27.5300, -81.2100
+  27.6000, -81.1400
+  27.6600, -81.1300
+  27.7100, -81.1500
+  27.7300, -81.1700
+  27.7600, -81.1700
+  27.8300, -81.2200
+  27.8600, -81.3000
+  27.9200, -81.3200
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 24 at 12:44PM EST by NWS Binghamton NY\nExpires: 2026-12-24 18:30 Z\nAt 1244 PM EST, Doppler radar was tracking gusty showers near Camden, moving northeast at 45 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Camden, Boonville, Florence, Ava, Point Rock, Hawkinsville, Glenmore, and Woodgate.\nGenerated: 2026-12-24 17:50:37 UTC"
   43.5100, -75.1100
   43.2500, -75.8600
   43.2800, -75.8700
@@ -19,7 +63,7 @@ Line: 2,,"Special Weather Statement issued December 24 at 12:44PM EST by NWS Bin
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 12:44PM EST by NWS Tampa Bay Ruskin FL\nExpires: 2026-12-24 18:15 Z\nAt 1244 PM EST, Doppler radar was tracking a strong thunderstorm 8 miles northeast of Sebring Regional Airport, or 13 miles east of Sebring, moving northeast at 35 mph.  HAZARD...Landspouts and wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Avon Park Air Force Range and River Ranch.\nGenerated: 2026-12-24 17:45:30 UTC"
+Line: 2,,"Special Weather Statement issued December 24 at 12:44PM EST by NWS Tampa Bay Ruskin FL\nExpires: 2026-12-24 18:15 Z\nAt 1244 PM EST, Doppler radar was tracking a strong thunderstorm 8 miles northeast of Sebring Regional Airport, or 13 miles east of Sebring, moving northeast at 35 mph.  HAZARD...Landspouts and wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Avon Park Air Force Range and River Ranch.\nGenerated: 2026-12-24 17:50:37 UTC"
   27.5300, -81.3500
   27.8500, -81.2600
   27.8500, -81.2400
@@ -44,7 +88,7 @@ Line: 2,,"Special Weather Statement issued December 24 at 12:44PM EST by NWS Tam
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 12:30PM EST by NWS Jacksonville FL\nExpires: 2026-12-24 18:00 Z\nAt 1230 PM EST, Doppler radar was tracking a line of strong thunderstorms extending from near Satsuma to 11 miles east of Ponte Vedra Beach, moving northeast at 35 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Jacksonville, Saint Augustine, Palatka, Green Cove Springs, Hastings, East Palatka, Fruit Cove, Ponte Vedra Beach, Unf and Jacksonville Beach.\nGenerated: 2026-12-24 17:45:30 UTC"
+Line: 2,,"Special Weather Statement issued December 24 at 12:30PM EST by NWS Jacksonville FL\nExpires: 2026-12-24 18:00 Z\nAt 1230 PM EST, Doppler radar was tracking a line of strong thunderstorms extending from near Satsuma to 11 miles east of Ponte Vedra Beach, moving northeast at 35 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Jacksonville, Saint Augustine, Palatka, Green Cove Springs, Hastings, East Palatka, Fruit Cove, Ponte Vedra Beach, Unf and Jacksonville Beach.\nGenerated: 2026-12-24 17:50:37 UTC"
   29.4500, -81.8900
   30.2500, -81.5700
   30.3400, -81.3700
@@ -67,7 +111,7 @@ Line: 2,,"Special Weather Statement issued December 24 at 12:30PM EST by NWS Jac
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 12:24PM EST by NWS Melbourne FL\nExpires: 2026-12-24 18:00 Z\nAt 1224 PM EST, Doppler radar was tracking a strong thunderstorm near Avalon Park, moving northeast at 45 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Orlando, Kissimmee, Titusville, Oviedo, and Wedgefield.\nGenerated: 2026-12-24 17:45:30 UTC"
+Line: 2,,"Special Weather Statement issued December 24 at 12:24PM EST by NWS Melbourne FL\nExpires: 2026-12-24 18:00 Z\nAt 1224 PM EST, Doppler radar was tracking a strong thunderstorm near Avalon Park, moving northeast at 45 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Orlando, Kissimmee, Titusville, Oviedo, and Wedgefield.\nGenerated: 2026-12-24 17:50:37 UTC"
   28.8800, -80.9900
   28.8100, -80.9100
   28.7900, -80.9000
