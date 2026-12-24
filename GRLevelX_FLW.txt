@@ -3,9 +3,34 @@ Title: Flood Warnings
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-24 14:00:40 UTC
+; Generated: 2026-12-24 14:15:25 UTC
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 8:55AM EST by NWS Charleston SC\nExpires: 2026-12-25 14:00 Z\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Santee River near Jamestown.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 12.0 feet, several dirt logging roads are impassable.\n\n* ADDITIONAL DETAILS...\n- At 830 AM EST Thursday, the stage was 13.1 feet.\n- Forecast...The river is expected to rise to a crest of 13.8 feet\nearly Saturday morning.\n- Flood stage is 10.0 feet.\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 9:06AM EST until December 24 at 3:00PM EST by NWS Albany NY\nExpires: 2026-12-24 20:00 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Litchfield County in northern Connecticut...\nSouthern Dutchess County in east central New York...\nSoutheastern Ulster County in east central New York...\n\n* WHEN...Until 300 PM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring.\n\n* ADDITIONAL DETAILS...\n- At 906 AM EST, Doppler radar indicated heavy rain. Flooding is\nongoing or expected to begin shortly in the warned area. Between\n0.5 and 1.5 inches of rain have fallen.\n- Additional rainfall amounts of 1.5 to 2.5 inch... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
+  41.6000, -74.0600
+  41.7400, -73.9100
+  41.9600, -73.2200
+  41.9700, -72.8900
+  41.8900, -72.9400
+  41.8100, -72.9500
+  41.8000, -73.0200
+  41.6400, -72.9800
+  41.5600, -73.1600
+  41.5100, -73.1600
+  41.4900, -73.3300
+  41.4700, -73.3100
+  41.5100, -73.3900
+  41.4900, -73.4400
+  41.6700, -73.5200
+  41.5300, -73.5300
+  41.4900, -73.9300
+  41.4400, -73.9800
+  41.5200, -74.0000
+  41.5900, -73.9500
+  41.6000, -74.0600
+End:
+
+Color: 0 200 0
+Line: 2,,"Flood Warning issued December 24 at 8:55AM EST by NWS Charleston SC\nExpires: 2026-12-25 14:00 Z\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Santee River near Jamestown.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 12.0 feet, several dirt logging roads are impassable.\n\n* ADDITIONAL DETAILS...\n- At 830 AM EST Thursday, the stage was 13.1 feet.\n- Forecast...The river is expected to rise to a crest of 13.8 feet\nearly Saturday morning.\n- Flood stage is 10.0 feet.\nGenerated: 2026-12-24 14:15:25 UTC"
   33.4700, -80.0200
   33.5400, -79.9800
   33.2500, -79.3700
@@ -16,7 +41,7 @@ Line: 2,,"Flood Warning issued December 24 at 8:55AM EST by NWS Charleston SC\nE
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 8:54AM EST until December 24 at 2:45PM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 19:45 Z\n* WHAT...Flooding caused by excessive rainfall continues.\n\n* WHERE...Mercer County in central New Jersey...\nMiddlesex County in northern New Jersey...\nMorris County in northern New Jersey...\nSomerset County in northern New Jersey...\nHunterdon County in northwestern New Jersey...\nEast Central Bucks County in southeastern Pennsylvania...\n\n* WHEN...Until 245 PM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Streams\ncontinue to rise due to excess runoff from earlier rainfall.\n\n* ADDITIONAL DETAILS...\n- At 852 AM EST, multiple road clos... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 8:54AM EST until December 24 at 2:45PM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 19:45 Z\n* WHAT...Flooding caused by excessive rainfall continues.\n\n* WHERE...Mercer County in central New Jersey...\nMiddlesex County in northern New Jersey...\nMorris County in northern New Jersey...\nSomerset County in northern New Jersey...\nHunterdon County in northwestern New Jersey...\nEast Central Bucks County in southeastern Pennsylvania...\n\n* WHEN...Until 245 PM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Streams\ncontinue to rise due to excess runoff from earlier rainfall.\n\n* ADDITIONAL DETAILS...\n- At 852 AM EST, multiple road clos... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   40.4100, -75.0100
   40.6600, -75.0000
   40.8800, -74.8100
@@ -41,7 +66,7 @@ Line: 2,,"Flood Warning issued December 24 at 8:54AM EST until December 24 at 2:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 8:50AM EST until December 24 at 10:15AM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 15:15 Z\n* WHAT...Flooding caused by excessive rainfall continues.\n\n* WHERE...Northern New Castle County in northern Delaware...\nSoutheastern Bucks County in southeastern Pennsylvania...\nSoutheastern Chester County in southeastern Pennsylvania...\nDelaware County in southeastern Pennsylvania...\nSoutheastern Montgomery County in southeastern Pennsylvania...\nPhiladelphia County in southeastern Pennsylvania...\n\n* WHEN...Until 1015 AM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Streams\ncontinue to rise due to excess runoff from earlier rainfa... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 8:50AM EST until December 24 at 10:15AM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 15:15 Z\n* WHAT...Flooding caused by excessive rainfall continues.\n\n* WHERE...Northern New Castle County in northern Delaware...\nSoutheastern Bucks County in southeastern Pennsylvania...\nSoutheastern Chester County in southeastern Pennsylvania...\nDelaware County in southeastern Pennsylvania...\nSoutheastern Montgomery County in southeastern Pennsylvania...\nPhiladelphia County in southeastern Pennsylvania...\n\n* WHEN...Until 1015 AM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Streams\ncontinue to rise due to excess runoff from earlier rainfa... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   39.6300, -75.5600
   39.6000, -75.5500
   39.6100, -75.5300
@@ -63,16 +88,7 @@ Line: 2,,"Flood Warning issued December 24 at 8:50AM EST until December 24 at 10
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 25 at 11:16PM EST by NWS Gray ME\nExpires: 2026-12-25 02:00 Z\n...The Flood Warning continues for the following rivers in New\nHampshire...Maine...\n\nPemigewasset River At Woodstock affecting Grafton County.\n\nPemigewasset River At Plymouth affecting Belknap and Grafton\nCounties.\n\nSaco River At Conway affecting Oxford, Carroll and Cumberland\nCounties.\n\nSwift River At Roxbury affecting Oxford County.\n\n.Heavy rain will fall on snowpack, contributing to additional runoff.\nFlows in rivers will increase quickly and reach critical levels.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Pemigewasset River at Woodstock.\n\n* WHEN...From this afternoon to Friday evening.\n\n* IMPACTS... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
-  44.1000, -71.7500
-  44.1000, -71.6500
-  43.8300, -71.6200
-  43.8300, -71.7000
-  44.1000, -71.7500
-End:
-
-Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 25 at 11:00PM EST by NWS Gray ME\nExpires: 2026-12-25 02:00 Z\n...The National Weather Service in Gray has issued a Flood Warning\nfor the following rivers in Maine...New Hampshire...\n\nAndroscoggin River At Rumford affecting Franklin, Androscoggin and\nOxford Counties.\n\nCarrabassett River At North Anson affecting Franklin and Somerset\nCounties.\n\nAmmonoosuc River At Bethlehem affecting Grafton County.\n\n.Heavy rain will fall on snowpack, contributing to additional runoff.\nFlows in rivers will increase quickly and reach critical levels.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Androscoggin River at Rumford.\n\n* WHEN...From late tonight to Friday evening.\n\n* IMPACTS..... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 25 at 11:00PM EST by NWS Gray ME\nExpires: 2026-12-25 02:00 Z\n...The National Weather Service in Gray has issued a Flood Warning\nfor the following rivers in Maine...New Hampshire...\n\nAndroscoggin River At Rumford affecting Franklin, Androscoggin and\nOxford Counties.\n\nCarrabassett River At North Anson affecting Franklin and Somerset\nCounties.\n\nAmmonoosuc River At Bethlehem affecting Grafton County.\n\n.Heavy rain will fall on snowpack, contributing to additional runoff.\nFlows in rivers will increase quickly and reach critical levels.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Androscoggin River at Rumford.\n\n* WHEN...From late tonight to Friday evening.\n\n* IMPACTS..... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   44.4100, -71.0200
   44.4400, -70.8500
   44.5000, -70.7800
@@ -88,7 +104,18 @@ Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 25 at 11
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 25 at 11:00PM EST by NWS Gray ME\nExpires: 2026-12-25 02:00 Z\n...The National Weather Service in Gray has issued a Flood Warning\nfor the following rivers in Maine...New Hampshire...\n\nAndroscoggin River At Rumford affecting Franklin, Androscoggin and\nOxford Counties.\n\nCarrabassett River At North Anson affecting Franklin and Somerset\nCounties.\n\nAmmonoosuc River At Bethlehem affecting Grafton County.\n\n.Heavy rain will fall on snowpack, contributing to additional runoff.\nFlows in rivers will increase quickly and reach critical levels.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Carrabassett River at North Anson.\n\n* WHEN...From late tonight to Friday evening.\n\n* IMPAC... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 25 at 5:00PM EST by NWS Gray ME\nExpires: 2026-12-25 02:00 Z\n...The National Weather Service in Gray has issued a Flood Warning\nfor the following rivers in Maine...New Hampshire...\n\nAndroscoggin River At Rumford affecting Franklin, Androscoggin and\nOxford Counties.\n\nCarrabassett River At North Anson affecting Franklin and Somerset\nCounties.\n\nAmmonoosuc River At Bethlehem affecting Grafton County.\n\n.Heavy rain will fall on snowpack, contributing to additional runoff.\nFlows in rivers will increase quickly and reach critical levels.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Ammonoosuc River at Bethlehem.\n\n* WHEN...From this evening to Friday afternoon.\n\n* IMPACTS...... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
+  44.2000, -72.0500
+  44.3500, -71.7700
+  44.3200, -71.5000
+  44.2200, -71.5000
+  44.2500, -71.7500
+  44.1000, -72.0300
+  44.2000, -72.0500
+End:
+
+Color: 0 200 0
+Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 25 at 11:00PM EST by NWS Gray ME\nExpires: 2026-12-25 02:00 Z\n...The National Weather Service in Gray has issued a Flood Warning\nfor the following rivers in Maine...New Hampshire...\n\nAndroscoggin River At Rumford affecting Franklin, Androscoggin and\nOxford Counties.\n\nCarrabassett River At North Anson affecting Franklin and Somerset\nCounties.\n\nAmmonoosuc River At Bethlehem affecting Grafton County.\n\n.Heavy rain will fall on snowpack, contributing to additional runoff.\nFlows in rivers will increase quickly and reach critical levels.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Carrabassett River at North Anson.\n\n* WHEN...From late tonight to Friday evening.\n\n* IMPAC... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   45.0900, -70.1900
   44.9700, -70.1200
   44.9200, -70.0800
@@ -102,36 +129,7 @@ Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 25 at 11
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 25 at 5:00PM EST by NWS Gray ME\nExpires: 2026-12-25 02:00 Z\n...The National Weather Service in Gray has issued a Flood Warning\nfor the following rivers in Maine...New Hampshire...\n\nAndroscoggin River At Rumford affecting Franklin, Androscoggin and\nOxford Counties.\n\nCarrabassett River At North Anson affecting Franklin and Somerset\nCounties.\n\nAmmonoosuc River At Bethlehem affecting Grafton County.\n\n.Heavy rain will fall on snowpack, contributing to additional runoff.\nFlows in rivers will increase quickly and reach critical levels.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Ammonoosuc River at Bethlehem.\n\n* WHEN...From this evening to Friday afternoon.\n\n* IMPACTS...... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
-  44.2000, -72.0500
-  44.3500, -71.7700
-  44.3200, -71.5000
-  44.2200, -71.5000
-  44.2500, -71.7500
-  44.1000, -72.0300
-  44.2000, -72.0500
-End:
-
-Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 26 at 6:45AM EST by NWS Gray ME\nExpires: 2026-12-25 02:00 Z\n...The Flood Warning continues for the following rivers in New\nHampshire...Maine...\n\nPemigewasset River At Woodstock affecting Grafton County.\n\nPemigewasset River At Plymouth affecting Belknap and Grafton\nCounties.\n\nSaco River At Conway affecting Oxford, Carroll and Cumberland\nCounties.\n\nSwift River At Roxbury affecting Oxford County.\n\n.Heavy rain will fall on snowpack, contributing to additional runoff.\nFlows in rivers will increase quickly and reach critical levels.\n\n* WHAT...Major flooding is forecast.\n\n* WHERE...Pemigewasset River at Plymouth.\n\n* WHEN...From this evening to Saturday morning.\n\n* IMPACTS...A... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
-  43.8300, -71.7000
-  43.8300, -71.6200
-  43.6200, -71.6000
-  43.6200, -71.7300
-  43.8300, -71.7000
-End:
-
-Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 25 at 3:21PM EST by NWS Gray ME\nExpires: 2026-12-25 02:00 Z\n...The Flood Warning continues for the following rivers in New\nHampshire...Maine...\n\nPemigewasset River At Woodstock affecting Grafton County.\n\nPemigewasset River At Plymouth affecting Belknap and Grafton\nCounties.\n\nSaco River At Conway affecting Oxford, Carroll and Cumberland\nCounties.\n\nSwift River At Roxbury affecting Oxford County.\n\n.Heavy rain will fall on snowpack, contributing to additional runoff.\nFlows in rivers will increase quickly and reach critical levels.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Swift River at Roxbury.\n\n* WHEN...From this afternoon to Friday afternoon.\n\n* IMPACTS...At 1... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
-  44.7500, -70.7000
-  44.7600, -70.5900
-  44.5400, -70.5000
-  44.5200, -70.6000
-  44.7500, -70.7000
-End:
-
-Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 26 at 12:04PM EST by NWS Gray ME\nExpires: 2026-12-25 02:00 Z\n...The Flood Warning continues for the following rivers in New\nHampshire...Maine...\n\nPemigewasset River At Woodstock affecting Grafton County.\n\nPemigewasset River At Plymouth affecting Belknap and Grafton\nCounties.\n\nSaco River At Conway affecting Oxford, Carroll and Cumberland\nCounties.\n\nSwift River At Roxbury affecting Oxford County.\n\n.Heavy rain will fall on snowpack, contributing to additional runoff.\nFlows in rivers will increase quickly and reach critical levels.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Saco River at Conway.\n\n* WHEN...From this evening to Saturday afternoon.\n\n* IMPACTS...At 15.... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 26 at 12:04PM EST by NWS Gray ME\nExpires: 2026-12-25 02:00 Z\n...The Flood Warning continues for the following rivers in New\nHampshire...Maine...\n\nPemigewasset River At Woodstock affecting Grafton County.\n\nPemigewasset River At Plymouth affecting Belknap and Grafton\nCounties.\n\nSaco River At Conway affecting Oxford, Carroll and Cumberland\nCounties.\n\nSwift River At Roxbury affecting Oxford County.\n\n.Heavy rain will fall on snowpack, contributing to additional runoff.\nFlows in rivers will increase quickly and reach critical levels.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Saco River at Conway.\n\n* WHEN...From this evening to Saturday afternoon.\n\n* IMPACTS...At 15.... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   44.1100, -71.2100
   44.1100, -70.8800
   43.8300, -70.7400
@@ -142,7 +140,34 @@ Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 26 at 12
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 8:44AM EST until December 24 at 12:00PM EST by NWS State College PA\nExpires: 2026-12-24 17:00 Z\n* WHAT...Urban areas and small streams flooding caused by excessive\nrainfall continues.\n\n* WHERE...Southwestern Adams County in south central Pennsylvania...\n\n* WHEN...Until noon EST.\n\n* IMPACTS...Numerous roads remain closed due to flooding. Streams\ncontinue to rise due to excess runoff from earlier rainfall.\n\n* ADDITIONAL DETAILS...\n- At 843 AM EST, Doppler radar and automated rain gauges indicated\nthat periods of moderate to heavy rain have continued. Flooding\nis ongoing or expected to begin shortly in the warned area.\nBetween 2 and 3 inches of rain have fallen.\n- Additional rainfall amounts up to 1 inch ar... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 26 at 6:45AM EST by NWS Gray ME\nExpires: 2026-12-25 02:00 Z\n...The Flood Warning continues for the following rivers in New\nHampshire...Maine...\n\nPemigewasset River At Woodstock affecting Grafton County.\n\nPemigewasset River At Plymouth affecting Belknap and Grafton\nCounties.\n\nSaco River At Conway affecting Oxford, Carroll and Cumberland\nCounties.\n\nSwift River At Roxbury affecting Oxford County.\n\n.Heavy rain will fall on snowpack, contributing to additional runoff.\nFlows in rivers will increase quickly and reach critical levels.\n\n* WHAT...Major flooding is forecast.\n\n* WHERE...Pemigewasset River at Plymouth.\n\n* WHEN...From this evening to Saturday morning.\n\n* IMPACTS...A... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
+  43.8300, -71.7000
+  43.8300, -71.6200
+  43.6200, -71.6000
+  43.6200, -71.7300
+  43.8300, -71.7000
+End:
+
+Color: 0 200 0
+Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 25 at 3:21PM EST by NWS Gray ME\nExpires: 2026-12-25 02:00 Z\n...The Flood Warning continues for the following rivers in New\nHampshire...Maine...\n\nPemigewasset River At Woodstock affecting Grafton County.\n\nPemigewasset River At Plymouth affecting Belknap and Grafton\nCounties.\n\nSaco River At Conway affecting Oxford, Carroll and Cumberland\nCounties.\n\nSwift River At Roxbury affecting Oxford County.\n\n.Heavy rain will fall on snowpack, contributing to additional runoff.\nFlows in rivers will increase quickly and reach critical levels.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Swift River at Roxbury.\n\n* WHEN...From this afternoon to Friday afternoon.\n\n* IMPACTS...At 1... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
+  44.7500, -70.7000
+  44.7600, -70.5900
+  44.5400, -70.5000
+  44.5200, -70.6000
+  44.7500, -70.7000
+End:
+
+Color: 0 200 0
+Line: 2,,"Flood Warning issued December 24 at 8:47AM EST until December 25 at 11:16PM EST by NWS Gray ME\nExpires: 2026-12-25 02:00 Z\n...The Flood Warning continues for the following rivers in New\nHampshire...Maine...\n\nPemigewasset River At Woodstock affecting Grafton County.\n\nPemigewasset River At Plymouth affecting Belknap and Grafton\nCounties.\n\nSaco River At Conway affecting Oxford, Carroll and Cumberland\nCounties.\n\nSwift River At Roxbury affecting Oxford County.\n\n.Heavy rain will fall on snowpack, contributing to additional runoff.\nFlows in rivers will increase quickly and reach critical levels.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Pemigewasset River at Woodstock.\n\n* WHEN...From this afternoon to Friday evening.\n\n* IMPACTS... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
+  44.1000, -71.7500
+  44.1000, -71.6500
+  43.8300, -71.6200
+  43.8300, -71.7000
+  44.1000, -71.7500
+End:
+
+Color: 0 200 0
+Line: 2,,"Flood Warning issued December 24 at 8:44AM EST until December 24 at 12:00PM EST by NWS State College PA\nExpires: 2026-12-24 17:00 Z\n* WHAT...Urban areas and small streams flooding caused by excessive\nrainfall continues.\n\n* WHERE...Southwestern Adams County in south central Pennsylvania...\n\n* WHEN...Until noon EST.\n\n* IMPACTS...Numerous roads remain closed due to flooding. Streams\ncontinue to rise due to excess runoff from earlier rainfall.\n\n* ADDITIONAL DETAILS...\n- At 843 AM EST, Doppler radar and automated rain gauges indicated\nthat periods of moderate to heavy rain have continued. Flooding\nis ongoing or expected to begin shortly in the warned area.\nBetween 2 and 3 inches of rain have fallen.\n- Additional rainfall amounts up to 1 inch ar... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   39.7200, -77.4600
   39.9000, -77.3600
   39.8600, -77.1500
@@ -151,7 +176,7 @@ Line: 2,,"Flood Warning issued December 24 at 8:44AM EST until December 24 at 12
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 8:36AM EST until December 24 at 12:15PM EST by NWS Wakefield VA\nExpires: 2026-12-24 17:15 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Isle of Wight County in southeastern Virginia...\nSoutheastern Southampton County in southeastern Virginia...\nSouthwestern York County in southeastern Virginia...\nThe Northwestern City of Chesapeake in southeastern Virginia...\nThe City of Franklin in southeastern Virginia...\nThe City of Hampton in southeastern Virginia...\nThe Southern City of Newport News in southeastern Virginia...\nThe City of Norfolk in southeastern Virginia...\nThe City of Poquoson in southeastern Virginia...\nThe City of Portsmouth in southeastern Virginia...\nThe City of S... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 8:36AM EST until December 24 at 12:15PM EST by NWS Wakefield VA\nExpires: 2026-12-24 17:15 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Isle of Wight County in southeastern Virginia...\nSoutheastern Southampton County in southeastern Virginia...\nSouthwestern York County in southeastern Virginia...\nThe Northwestern City of Chesapeake in southeastern Virginia...\nThe City of Franklin in southeastern Virginia...\nThe City of Hampton in southeastern Virginia...\nThe Southern City of Newport News in southeastern Virginia...\nThe City of Norfolk in southeastern Virginia...\nThe City of Poquoson in southeastern Virginia...\nThe City of Portsmouth in southeastern Virginia...\nThe City of S... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   36.6300, -77.1500
   36.8500, -77.0100
   37.0600, -76.6200
@@ -176,7 +201,7 @@ Line: 2,,"Flood Warning issued December 24 at 8:36AM EST until December 24 at 12
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 5:25AM PST until December 25 at 3:00PM PST by NWS Seattle WA\nExpires: 2026-12-24 22:00 Z\n...The National Weather Service in Seattle has issued a Flood Warning\nfor the following rivers in Washington...\n\nSkokomish River At Potlatch affecting Mason County.\n\n.Moderate to heavy rainfall on top of recent snow will allow the\nSkokomish River to rise into flood stage today. Rainfall become\nlighter and transition into showers this afternoon as the river falls\nbelow flood stage late tonight into early Friday morning.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Skokomish River at Potlatch.\n\n* WHEN...Until Friday afternoon.\n\n* IMPACTS...At 17.5 feet, the Skokomish River will cause moderate\nflooding, wi... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 5:25AM PST until December 25 at 3:00PM PST by NWS Seattle WA\nExpires: 2026-12-24 22:00 Z\n...The National Weather Service in Seattle has issued a Flood Warning\nfor the following rivers in Washington...\n\nSkokomish River At Potlatch affecting Mason County.\n\n.Moderate to heavy rainfall on top of recent snow will allow the\nSkokomish River to rise into flood stage today. Rainfall become\nlighter and transition into showers this afternoon as the river falls\nbelow flood stage late tonight into early Friday morning.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Skokomish River at Potlatch.\n\n* WHEN...Until Friday afternoon.\n\n* IMPACTS...At 17.5 feet, the Skokomish River will cause moderate\nflooding, wi... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   47.3300, -123.1000
   47.2800, -123.1600
   47.3300, -123.3300
@@ -187,7 +212,7 @@ Line: 2,,"Flood Warning issued December 24 at 5:25AM PST until December 25 at 3:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 8:24AM EST until December 24 at 2:15PM EST by NWS Charleston SC\nExpires: 2026-12-24 19:15 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Bryan County in southeastern Georgia...\nBulloch County in southeastern Georgia...\nEvans County in southeastern Georgia...\nLiberty County in southeastern Georgia...\nLong County in southeastern Georgia...\nTattnall County in southeastern Georgia...\n\n* WHEN...Until 215 PM EST.\n\n* IMPACTS...Numerous roads remain closed due to flooding. Streams\ncontinue to rise due to excess runoff from earlier rainfall. Expect\nmany areas of slow moving or standing water.\n\n* ADDITIONAL DETAILS...\n- At 819 AM EST, various emergency management and law enforcement\no... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 8:24AM EST until December 24 at 2:15PM EST by NWS Charleston SC\nExpires: 2026-12-24 19:15 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Bryan County in southeastern Georgia...\nBulloch County in southeastern Georgia...\nEvans County in southeastern Georgia...\nLiberty County in southeastern Georgia...\nLong County in southeastern Georgia...\nTattnall County in southeastern Georgia...\n\n* WHEN...Until 215 PM EST.\n\n* IMPACTS...Numerous roads remain closed due to flooding. Streams\ncontinue to rise due to excess runoff from earlier rainfall. Expect\nmany areas of slow moving or standing water.\n\n* ADDITIONAL DETAILS...\n- At 819 AM EST, various emergency management and law enforcement\no... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   32.2700, -81.9700
   32.3100, -81.9500
   32.2700, -81.6300
@@ -212,7 +237,7 @@ Line: 2,,"Flood Warning issued December 24 at 8:24AM EST until December 24 at 2:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 7:16AM CST until December 28 at 6:00PM CST by NWS Mobile AL\nExpires: 2026-12-25 01:30 Z\n...The Flood Warning is extended for the following rivers in\nFlorida...\n\nShoal River Near Crestview affecting Okaloosa County.\n\nFor the Shoal River...including Crestview...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Shoal River near Crestview.\n\n* WHEN...Until Monday evening.\n\n* IMPACTS...At 12.0 feet, Residential areas on the south bank of\nriver near Crestview become isolated. Rattlesnake Bluff Road\nclosed.\n\n* ADDITIONAL DETAILS...\n- At 6:15 AM CST Thursday the stage was 8.8 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 7:16AM CST until December 28 at 6:00PM CST by NWS Mobile AL\nExpires: 2026-12-25 01:30 Z\n...The Flood Warning is extended for the following rivers in\nFlorida...\n\nShoal River Near Crestview affecting Okaloosa County.\n\nFor the Shoal River...including Crestview...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Shoal River near Crestview.\n\n* WHEN...Until Monday evening.\n\n* IMPACTS...At 12.0 feet, Residential areas on the south bank of\nriver near Crestview become isolated. Rattlesnake Bluff Road\nclosed.\n\n* ADDITIONAL DETAILS...\n- At 6:15 AM CST Thursday the stage was 8.8 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   30.7800, -86.5000
   30.7800, -86.4900
   30.6900, -86.5300
@@ -223,7 +248,7 @@ Line: 2,,"Flood Warning issued December 24 at 7:16AM CST until December 28 at 6:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 7:15AM CST until December 25 at 12:00PM CST by NWS Mobile AL\nExpires: 2026-12-25 01:15 Z\n...The Flood Warning continues for the following rivers in Alabama...\nFlorida...\n\nBlackwater River Near Baker affecting Escambia, Okaloosa, Santa\nRosa and Covington Counties.\n\nFor the Blackwater River...including Baker...Moderate flooding is\nforecast.\n\n* WHAT...Minor flooding is occurring and moderate flooding is\nforecast.\n\n* WHERE...Blackwater River near Baker.\n\n* WHEN...Until Friday afternoon.\n\n* IMPACTS...At 16.0 feet, Some residential flooding occurs downstream\nfrom the Highway 4 bridge.\n\n* ADDITIONAL DETAILS...\n- At 7:00 AM CST Thursday the stage was 15.9 feet.\n- Recent Activity...The maximum river stage... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 7:15AM CST until December 25 at 12:00PM CST by NWS Mobile AL\nExpires: 2026-12-25 01:15 Z\n...The Flood Warning continues for the following rivers in Alabama...\nFlorida...\n\nBlackwater River Near Baker affecting Escambia, Okaloosa, Santa\nRosa and Covington Counties.\n\nFor the Blackwater River...including Baker...Moderate flooding is\nforecast.\n\n* WHAT...Minor flooding is occurring and moderate flooding is\nforecast.\n\n* WHERE...Blackwater River near Baker.\n\n* WHEN...Until Friday afternoon.\n\n* IMPACTS...At 16.0 feet, Some residential flooding occurs downstream\nfrom the Highway 4 bridge.\n\n* ADDITIONAL DETAILS...\n- At 7:00 AM CST Thursday the stage was 15.9 feet.\n- Recent Activity...The maximum river stage... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   30.9900, -86.7400
   30.9900, -86.7100
   30.7500, -86.7200
@@ -234,7 +259,7 @@ Line: 2,,"Flood Warning issued December 24 at 7:15AM CST until December 25 at 12
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 7:13AM CST until December 26 at 7:42AM CST by NWS Mobile AL\nExpires: 2026-12-25 01:15 Z\n...The Flood Warning continues for the following rivers in Florida...\n\nBig Coldwater Creek Near Milton affecting Santa Rosa and Okaloosa\nCounties.\n\nFor the Big Coldwater Creek...including Milton...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Big Coldwater Creek near Milton.\n\n* WHEN...From this afternoon to Saturday morning.\n\n* IMPACTS...At 10.0 feet, flooding of lowlands and some fish camps\nwill occur.\n\n* ADDITIONAL DETAILS...\n- At 6:00 AM CST Thursday the stage was 9.2 feet.\n- Forecast...The river is expected to rise above flood stage this\nafternoon to a crest of 11.2 feet tomo... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 7:13AM CST until December 26 at 7:42AM CST by NWS Mobile AL\nExpires: 2026-12-25 01:15 Z\n...The Flood Warning continues for the following rivers in Florida...\n\nBig Coldwater Creek Near Milton affecting Santa Rosa and Okaloosa\nCounties.\n\nFor the Big Coldwater Creek...including Milton...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Big Coldwater Creek near Milton.\n\n* WHEN...From this afternoon to Saturday morning.\n\n* IMPACTS...At 10.0 feet, flooding of lowlands and some fish camps\nwill occur.\n\n* ADDITIONAL DETAILS...\n- At 6:00 AM CST Thursday the stage was 9.2 feet.\n- Forecast...The river is expected to rise above flood stage this\nafternoon to a crest of 11.2 feet tomo... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   30.9100, -86.9600
   30.8800, -86.9400
   30.8100, -87.0000
@@ -245,18 +270,7 @@ Line: 2,,"Flood Warning issued December 24 at 7:13AM CST until December 26 at 7:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 7:12AM CST until December 24 at 11:00PM CST by NWS Mobile AL\nExpires: 2026-12-25 01:15 Z\n...The Flood Warning continues for the following rivers in Alabama...\nFlorida...\n\nPerdido River Near Barrineau Park affecting Baldwin and Escambia\nCounties.\n\nFor the Perdido River...including Barrineau Park...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Perdido River near Barrineau Park.\n\n* WHEN...Until this evening.\n\n* IMPACTS...At 14.0 feet, Water begins to flood bridge roadway and\nFlorida side of bridge.\n\n* ADDITIONAL DETAILS...\n- At 6:00 AM CST Thursday the stage was 13.9 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
-  30.8000, -87.6100
-  30.8000, -87.5600
-  30.6500, -87.3700
-  30.5100, -87.4400
-  30.5200, -87.4600
-  30.6400, -87.4000
-  30.8000, -87.6100
-End:
-
-Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 8:12AM EST until December 24 at 12:00PM EST by NWS Wakefield VA\nExpires: 2026-12-24 17:00 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Northwestern Bertie County in northeastern North\nCarolina...\nNorthwestern Chowan County in northeastern North Carolina...\nGates County in northeastern North Carolina...\nHertford County in northeastern North Carolina...\nEastern Northampton County in northeastern North Carolina...\nSoutheastern Southampton County in southeastern Virginia...\nThe Southern City of Suffolk in southeastern Virginia...\n\n* WHEN...Until noon EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring.... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 8:12AM EST until December 24 at 12:00PM EST by NWS Wakefield VA\nExpires: 2026-12-24 17:00 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Northwestern Bertie County in northeastern North\nCarolina...\nNorthwestern Chowan County in northeastern North Carolina...\nGates County in northeastern North Carolina...\nHertford County in northeastern North Carolina...\nEastern Northampton County in northeastern North Carolina...\nSoutheastern Southampton County in southeastern Virginia...\nThe Southern City of Suffolk in southeastern Virginia...\n\n* WHEN...Until noon EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring.... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   36.2100, -77.3800
   36.2500, -77.3800
   36.2700, -77.4100
@@ -281,7 +295,18 @@ Line: 2,,"Flood Warning issued December 24 at 8:12AM EST until December 24 at 12
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 7:07AM CST until December 25 at 9:31AM CST by NWS Mobile AL\nExpires: 2026-12-25 01:15 Z\n...The Flood Warning continues for the following rivers in Alabama...\n\nStyx River Near Elsanor affecting Baldwin County.\n\nFor the Styx River...including Elsanor...Moderate flooding is\nforecast.\n\n* WHAT...Moderate flooding is occurring and moderate flooding is\nforecast.\n\n* WHERE...Styx River near Elsanor.\n\n* WHEN...Until Friday morning.\n\n* IMPACTS...At 16.0 feet, Water begins to flood low lying areas on\nDonovan Circle in the Seminole Landing community. Water begins to\noverflow bulkheads on Juniper Road. Goat Cooper and Waterworld Rds\nare flooded with Riverside and the Retreat RV parks flooded.\n\n* ADDITIONAL DET... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 7:12AM CST until December 24 at 11:00PM CST by NWS Mobile AL\nExpires: 2026-12-25 01:15 Z\n...The Flood Warning continues for the following rivers in Alabama...\nFlorida...\n\nPerdido River Near Barrineau Park affecting Baldwin and Escambia\nCounties.\n\nFor the Perdido River...including Barrineau Park...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Perdido River near Barrineau Park.\n\n* WHEN...Until this evening.\n\n* IMPACTS...At 14.0 feet, Water begins to flood bridge roadway and\nFlorida side of bridge.\n\n* ADDITIONAL DETAILS...\n- At 6:00 AM CST Thursday the stage was 13.9 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
+  30.8000, -87.6100
+  30.8000, -87.5600
+  30.6500, -87.3700
+  30.5100, -87.4400
+  30.5200, -87.4600
+  30.6400, -87.4000
+  30.8000, -87.6100
+End:
+
+Color: 0 200 0
+Line: 2,,"Flood Warning issued December 24 at 7:07AM CST until December 25 at 9:31AM CST by NWS Mobile AL\nExpires: 2026-12-25 01:15 Z\n...The Flood Warning continues for the following rivers in Alabama...\n\nStyx River Near Elsanor affecting Baldwin County.\n\nFor the Styx River...including Elsanor...Moderate flooding is\nforecast.\n\n* WHAT...Moderate flooding is occurring and moderate flooding is\nforecast.\n\n* WHERE...Styx River near Elsanor.\n\n* WHEN...Until Friday morning.\n\n* IMPACTS...At 16.0 feet, Water begins to flood low lying areas on\nDonovan Circle in the Seminole Landing community. Water begins to\noverflow bulkheads on Juniper Road. Goat Cooper and Waterworld Rds\nare flooded with Riverside and the Retreat RV parks flooded.\n\n* ADDITIONAL DET... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   30.6700, -87.6100
   30.6000, -87.4700
   30.5000, -87.4200
@@ -293,7 +318,7 @@ Line: 2,,"Flood Warning issued December 24 at 7:07AM CST until December 25 at 9:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 7:56AM EST until December 24 at 11:15AM EST by NWS State College PA\nExpires: 2026-12-24 16:15 Z\n* WHAT...Small stream and inundation flooding caused by excessive\nrainfall continues.\n\n* WHERE...Northwestern Cumberland County in south central\nPennsylvania...\nSouthwestern Perry County in south central Pennsylvania...\n\n* WHEN...Until 1115 AM EST.\n\n* IMPACTS...Numerous roads remain closed due to flooding. Streams\ncontinue to rise due to excess runoff from earlier rainfall.\n\n* ADDITIONAL DETAILS...\n- At 754 AM EST, 911 centers reported flooding in the warned area.\nFlooding is already occurring. Between 1.5 and 2.5 inches of rain\nhave fallen.\n- Additional rainfall amounts of 0.5 to 1 inch are possible in the\nwa... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 7:56AM EST until December 24 at 11:15AM EST by NWS State College PA\nExpires: 2026-12-24 16:15 Z\n* WHAT...Small stream and inundation flooding caused by excessive\nrainfall continues.\n\n* WHERE...Northwestern Cumberland County in south central\nPennsylvania...\nSouthwestern Perry County in south central Pennsylvania...\n\n* WHEN...Until 1115 AM EST.\n\n* IMPACTS...Numerous roads remain closed due to flooding. Streams\ncontinue to rise due to excess runoff from earlier rainfall.\n\n* ADDITIONAL DETAILS...\n- At 754 AM EST, 911 centers reported flooding in the warned area.\nFlooding is already occurring. Between 1.5 and 2.5 inches of rain\nhave fallen.\n- Additional rainfall amounts of 0.5 to 1 inch are possible in the\nwa... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   40.2700, -77.6600
   40.3700, -77.5000
   40.4200, -77.2300
@@ -317,7 +342,16 @@ Line: 2,,"Flood Warning issued December 24 at 7:56AM EST until December 24 at 11
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 7:25AM EST until December 24 at 11:30AM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 16:30 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Eastern Mercer County in central New Jersey...\nMonmouth County in central New Jersey...\nSoutheastern Middlesex County in northern New Jersey...\nNorthern Ocean County in southern New Jersey...\n\n* WHEN...Until 1130 AM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Expect many\nareas of slow moving or standing water.\n\n* ADDITIONAL DETAILS...\n- At 724 AM EST, Doppler radar indicated heavy rain. Flooding is\nongoing or expected to begin shortly in the warned area. Betw... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 7:25AM EST until December 26 at 10:00AM EST by NWS Boston/Norton MA\nExpires: 2026-12-25 00:30 Z\n...The National Weather Service in Norton has issued a Flood Warning\nfor the following rivers in Connecticut...\n\nFarmington River At Simsbury affecting Hartford County.\n\nFor the Farmington River...including Unionville, Simsbury,\nTariffville...Minor flooding is forecast.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 730 PM EST.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Farmington River at Simsbury.\n\n* WHEN...From Friday afternoon to Saturday morning.\n\n* ADDITIONAL DETAILS...\n- At 6:30 AM EST Thursday the stage was 3.3 feet.\n- Bankfull stage is... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
+  41.7500, -72.7900
+  41.7800, -72.8600
+  41.9000, -72.8300
+  41.8700, -72.7300
+  41.7500, -72.7900
+End:
+
+Color: 0 200 0
+Line: 2,,"Flood Warning issued December 24 at 7:25AM EST until December 24 at 11:30AM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 16:30 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Eastern Mercer County in central New Jersey...\nMonmouth County in central New Jersey...\nSoutheastern Middlesex County in northern New Jersey...\nNorthern Ocean County in southern New Jersey...\n\n* WHEN...Until 1130 AM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Expect many\nareas of slow moving or standing water.\n\n* ADDITIONAL DETAILS...\n- At 724 AM EST, Doppler radar indicated heavy rain. Flooding is\nongoing or expected to begin shortly in the warned area. Betw... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   40.1500, -74.6100
   40.1900, -74.6200
   40.2500, -74.4700
@@ -335,16 +369,7 @@ Line: 2,,"Flood Warning issued December 24 at 7:25AM EST until December 24 at 11
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 7:25AM EST until December 26 at 10:00AM EST by NWS Boston/Norton MA\nExpires: 2026-12-25 00:30 Z\n...The National Weather Service in Norton has issued a Flood Warning\nfor the following rivers in Connecticut...\n\nFarmington River At Simsbury affecting Hartford County.\n\nFor the Farmington River...including Unionville, Simsbury,\nTariffville...Minor flooding is forecast.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 730 PM EST.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Farmington River at Simsbury.\n\n* WHEN...From Friday afternoon to Saturday morning.\n\n* ADDITIONAL DETAILS...\n- At 6:30 AM EST Thursday the stage was 3.3 feet.\n- Bankfull stage is... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
-  41.7500, -72.7900
-  41.7800, -72.8600
-  41.9000, -72.8300
-  41.8700, -72.7300
-  41.7500, -72.7900
-End:
-
-Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 7:21AM EST until December 24 at 11:15AM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 16:15 Z\n* WHAT...Urban areas and small streams flooding caused by excessive\nrainfall is expected.\n\n* WHERE...Northern Burlington County in southern New Jersey...\nCamden County in southern New Jersey...\nNorth Central Gloucester County in southern New Jersey...\n\n* WHEN...Until 1115 AM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Streams\ncontinue to rise due to excess runoff from earlier rainfall.\n\n* ADDITIONAL DETAILS...\n- At 720 AM EST, Doppler radar indicated heavy rain. Flooding is\nongoing or expected to begin shortly in the warned area... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 7:21AM EST until December 24 at 11:15AM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 16:15 Z\n* WHAT...Urban areas and small streams flooding caused by excessive\nrainfall is expected.\n\n* WHERE...Northern Burlington County in southern New Jersey...\nCamden County in southern New Jersey...\nNorth Central Gloucester County in southern New Jersey...\n\n* WHEN...Until 1115 AM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Streams\ncontinue to rise due to excess runoff from earlier rainfall.\n\n* ADDITIONAL DETAILS...\n- At 720 AM EST, Doppler radar indicated heavy rain. Flooding is\nongoing or expected to begin shortly in the warned area... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   39.8200, -75.2800
   39.8500, -75.2600
   39.8900, -75.1400
@@ -369,7 +394,7 @@ Line: 2,,"Flood Warning issued December 24 at 7:21AM EST until December 24 at 11
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 6:17AM CST until December 26 at 3:51AM CST by NWS Kansas City/Pleasant Hill MO\nExpires: 2026-12-25 12:30 Z\n...The Flood Warning continues for the following rivers in\nMissouri...\n\nGrand River near Sumner affecting Carroll, Linn, Livingston and\nChariton Counties.\n\n* WHAT...Minor flooding is occurring and moderate flooding is\nforecast.\n\n* WHERE...Grand River near Sumner.\n\n* WHEN...Until late Friday night.\n\n* IMPACTS...At 23.0 feet, Bottomland 1 to 2 miles south of the gage\nbegins to flood. At 26.0 feet, Rural land adjacent to the river is\nflooded. At 28.0 feet, Rural roads are under water.\n\n* ADDITIONAL DETAILS...\n- At 5:45 AM CST Thursday the stage was 27.0 feet.\n- Forecast...The river is expected to rise to a crest... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 6:17AM CST until December 26 at 3:51AM CST by NWS Kansas City/Pleasant Hill MO\nExpires: 2026-12-25 12:30 Z\n...The Flood Warning continues for the following rivers in\nMissouri...\n\nGrand River near Sumner affecting Carroll, Linn, Livingston and\nChariton Counties.\n\n* WHAT...Minor flooding is occurring and moderate flooding is\nforecast.\n\n* WHERE...Grand River near Sumner.\n\n* WHEN...Until late Friday night.\n\n* IMPACTS...At 23.0 feet, Bottomland 1 to 2 miles south of the gage\nbegins to flood. At 26.0 feet, Rural land adjacent to the river is\nflooded. At 28.0 feet, Rural roads are under water.\n\n* ADDITIONAL DETAILS...\n- At 5:45 AM CST Thursday the stage was 27.0 feet.\n- Forecast...The river is expected to rise to a crest... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   39.6700, -93.4300
   39.7800, -93.4300
   39.7000, -93.2700
@@ -379,7 +404,7 @@ Line: 2,,"Flood Warning issued December 24 at 6:17AM CST until December 26 at 3:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 6:50AM EST until December 29 at 11:00PM EST by NWS Columbia SC\nExpires: 2026-12-25 00:00 Z\n...The Flood Warning continues for the following rivers in South\nCarolina...\n\nCongaree River At Congaree NP Near Gadsden affecting Calhoun and\nRichland Counties.\n\nCongaree River At Carolina Eastman affecting Calhoun, Richland and\nLexington Counties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Congaree River at Congaree NP Near Gadsden.\n\n* WHEN...From this afternoon to Tuesday evening.\n\n* IMPACTS...At 15.0 feet, Flooding begins in the Congaree National\nPark. This will begin to produce flooding of portions of the lower\nboardwalk. At 17.0 feet, The access road to the Sandy Run\nsubdivision becomes flooded. Th... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 6:50AM EST until December 29 at 11:00PM EST by NWS Columbia SC\nExpires: 2026-12-25 00:00 Z\n...The Flood Warning continues for the following rivers in South\nCarolina...\n\nCongaree River At Congaree NP Near Gadsden affecting Calhoun and\nRichland Counties.\n\nCongaree River At Carolina Eastman affecting Calhoun, Richland and\nLexington Counties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Congaree River at Congaree NP Near Gadsden.\n\n* WHEN...From this afternoon to Tuesday evening.\n\n* IMPACTS...At 15.0 feet, Flooding begins in the Congaree National\nPark. This will begin to produce flooding of portions of the lower\nboardwalk. At 17.0 feet, The access road to the Sandy Run\nsubdivision becomes flooded. Th... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   33.8400, -80.9000
   33.8000, -80.8300
   33.7700, -80.8500
@@ -388,7 +413,7 @@ Line: 2,,"Flood Warning issued December 24 at 6:50AM EST until December 29 at 11
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 6:50AM EST until December 28 at 12:12PM EST by NWS Columbia SC\nExpires: 2026-12-25 00:00 Z\n...The Flood Warning continues for the following rivers in South\nCarolina...\n\nCongaree River At Congaree NP Near Gadsden affecting Calhoun and\nRichland Counties.\n\nCongaree River At Carolina Eastman affecting Calhoun, Richland and\nLexington Counties.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Congaree River at Carolina Eastman.\n\n* WHEN...From this afternoon to Monday afternoon.\n\n* IMPACTS...At 115.0 feet, Flooding occurs in low lying areas of the\nCongaree National Park. At 119.0 feet, Extensive flooding occurs in\nthe Congaree National Park. Some area farmland is flooded. At 122.0\nfeet, Considerable flo... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 6:50AM EST until December 28 at 12:12PM EST by NWS Columbia SC\nExpires: 2026-12-25 00:00 Z\n...The Flood Warning continues for the following rivers in South\nCarolina...\n\nCongaree River At Congaree NP Near Gadsden affecting Calhoun and\nRichland Counties.\n\nCongaree River At Carolina Eastman affecting Calhoun, Richland and\nLexington Counties.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Congaree River at Carolina Eastman.\n\n* WHEN...From this afternoon to Monday afternoon.\n\n* IMPACTS...At 115.0 feet, Flooding occurs in low lying areas of the\nCongaree National Park. At 119.0 feet, Extensive flooding occurs in\nthe Congaree National Park. Some area farmland is flooded. At 122.0\nfeet, Considerable flo... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   33.9600, -81.0000
   33.8700, -80.9200
   33.7900, -80.9700
@@ -397,7 +422,7 @@ Line: 2,,"Flood Warning issued December 24 at 6:50AM EST until December 28 at 12
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 6:46AM EST until December 24 at 9:45AM EST by NWS Blacksburg VA\nExpires: 2026-12-24 14:45 Z\n* WHAT...Small stream flooding caused by excessive rainfall is\nexpected.\n\n* WHERE...Southern Watauga County in northwestern North Carolina...\n\n* WHEN...Until 945 AM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring.\n\n* ADDITIONAL DETAILS...\n- At 644 AM EST, River gages along the Watauga and the headwaters\nof the New River show levels in minor flood. This will lead to\nsome road closures of low water crossings near Sugar Grove and on\nthe east side of Boone.\n- Some locations that will experience flooding include...\nBoone, Blowing Rock, Fo... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 6:46AM EST until December 24 at 9:45AM EST by NWS Blacksburg VA\nExpires: 2026-12-24 14:45 Z\n* WHAT...Small stream flooding caused by excessive rainfall is\nexpected.\n\n* WHERE...Southern Watauga County in northwestern North Carolina...\n\n* WHEN...Until 945 AM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring.\n\n* ADDITIONAL DETAILS...\n- At 644 AM EST, River gages along the Watauga and the headwaters\nof the New River show levels in minor flood. This will lead to\nsome road closures of low water crossings near Sugar Grove and on\nthe east side of Boone.\n- Some locations that will experience flooding include...\nBoone, Blowing Rock, Fo... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   36.2600, -81.5300
   36.1300, -81.5500
   36.1300, -81.8100
@@ -409,7 +434,7 @@ Line: 2,,"Flood Warning issued December 24 at 6:46AM EST until December 24 at 9:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 6:41AM EST until December 25 at 6:00AM EST by NWS Albany NY\nExpires: 2026-12-24 23:45 Z\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Esopus Creek at Cold Brook.\n\n* WHEN...From this afternoon to Friday morning.\n\n* IMPACTS...At 11.0 feet, Flood stage. Water begins to overflow banks\nabove Ashokan Reservoir with little damage.\n\n* ADDITIONAL DETAILS...\n- At 6:00 AM EST Thursday the stage was 6.7 feet.\n- Forecast...The river is expected to rise above flood stage\nshortly after noon to a crest of 11.5 feet this evening. It will\nthen fall below flood stage just after midnight tonight.\n- Flood stage is 11.0 feet.\n- Flood History...This crest compares to a previous crest of 11.5\nfeet on 09/14/1971.\n- htt... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 6:41AM EST until December 25 at 6:00AM EST by NWS Albany NY\nExpires: 2026-12-24 23:45 Z\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Esopus Creek at Cold Brook.\n\n* WHEN...From this afternoon to Friday morning.\n\n* IMPACTS...At 11.0 feet, Flood stage. Water begins to overflow banks\nabove Ashokan Reservoir with little damage.\n\n* ADDITIONAL DETAILS...\n- At 6:00 AM EST Thursday the stage was 6.7 feet.\n- Forecast...The river is expected to rise above flood stage\nshortly after noon to a crest of 11.5 feet this evening. It will\nthen fall below flood stage just after midnight tonight.\n- Flood stage is 11.0 feet.\n- Flood History...This crest compares to a previous crest of 11.5\nfeet on 09/14/1971.\n- htt... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   42.0800, -74.3700
   42.1100, -74.2800
   42.0000, -74.2000
@@ -418,7 +443,7 @@ Line: 2,,"Flood Warning issued December 24 at 6:41AM EST until December 25 at 6:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 6:30AM EST until December 24 at 10:00AM EST by NWS State College PA\nExpires: 2026-12-24 15:00 Z\n* WHAT...Small stream flooding caused by excessive rainfall\ncontinues.\n\n* WHERE...North Central Columbia County in central Pennsylvania...\nSoutheastern Sullivan County in north central Pennsylvania...\n\n* WHEN...Until 1000 AM EST.\n\n* IMPACTS...Streams continue to rise due to excess runoff from\nearlier rainfall. Low-water crossings are inundated with water and\nmay not be passable.\n\n* ADDITIONAL DETAILS...\n- At 629 AM EST, Doppler radar and automated rain gauges indicated\nbetween 1 and 2 inches of rain have fallen. Flooding is ongoing\nor expected to begin shortly in the warned area.\n- Additional rainfall amounts... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 6:30AM EST until December 24 at 10:00AM EST by NWS State College PA\nExpires: 2026-12-24 15:00 Z\n* WHAT...Small stream flooding caused by excessive rainfall\ncontinues.\n\n* WHERE...North Central Columbia County in central Pennsylvania...\nSoutheastern Sullivan County in north central Pennsylvania...\n\n* WHEN...Until 1000 AM EST.\n\n* IMPACTS...Streams continue to rise due to excess runoff from\nearlier rainfall. Low-water crossings are inundated with water and\nmay not be passable.\n\n* ADDITIONAL DETAILS...\n- At 629 AM EST, Doppler radar and automated rain gauges indicated\nbetween 1 and 2 inches of rain have fallen. Flooding is ongoing\nor expected to begin shortly in the warned area.\n- Additional rainfall amounts... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   41.3400, -76.6400
   41.4700, -76.6700
   41.4600, -76.2600
@@ -437,7 +462,7 @@ Line: 2,,"Flood Warning issued December 24 at 6:30AM EST until December 24 at 10
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 6:28AM EST by NWS Newport/Morehead City NC\nExpires: 2026-12-24 22:00 Z\n...Observed flooding changed from Minor to Moderate severity for the\nfollowing rivers in North Carolina...\n\nGreen Mill Run At Green Mill Run in Greenville affecting Pitt\nCounty.\n\nAdditional information is available at water.noaa.gov/wfo/mhx .\n\nThe next statement will be issued this afternoon by 500 PM EST.\n\n* WHAT...Moderate flooding is occurring.\n\n* WHERE...Green Mill Run at Green Mill Run in Greenville.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 8.5 feet, Travel around the ECU campus becomes\nincreasingly difficult with several main roads closed. Charles\nBoulevard is impassable near the stream, as well a... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 6:28AM EST by NWS Newport/Morehead City NC\nExpires: 2026-12-24 22:00 Z\n...Observed flooding changed from Minor to Moderate severity for the\nfollowing rivers in North Carolina...\n\nGreen Mill Run At Green Mill Run in Greenville affecting Pitt\nCounty.\n\nAdditional information is available at water.noaa.gov/wfo/mhx .\n\nThe next statement will be issued this afternoon by 500 PM EST.\n\n* WHAT...Moderate flooding is occurring.\n\n* WHERE...Green Mill Run at Green Mill Run in Greenville.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 8.5 feet, Travel around the ECU campus becomes\nincreasingly difficult with several main roads closed. Charles\nBoulevard is impassable near the stream, as well a... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   35.5900, -77.4000
   35.6100, -77.3700
   35.6100, -77.3400
@@ -448,7 +473,7 @@ Line: 2,,"Flood Warning issued December 24 at 6:28AM EST by NWS Newport/Morehead
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 6:19AM EST until December 24 at 12:15PM EST by NWS Albany NY\nExpires: 2026-12-24 17:15 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Greene County in east central New York...\nNorthern Ulster County in east central New York...\n\n* WHEN...Until 1215 PM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring.\n\n* ADDITIONAL DETAILS...\n- At 619 AM EST, Doppler radar and automated rain gauges indicated\nheavy rain. Flooding is ongoing or expected to begin shortly in\nthe warned area. Between 1 and 2.5 inches of rain have fallen.\n- Additional rainfall amounts of 1 to 2 inches are possible in the\nwarned area.\n- S... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 6:19AM EST until December 24 at 12:15PM EST by NWS Albany NY\nExpires: 2026-12-24 17:15 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Greene County in east central New York...\nNorthern Ulster County in east central New York...\n\n* WHEN...Until 1215 PM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring.\n\n* ADDITIONAL DETAILS...\n- At 619 AM EST, Doppler radar and automated rain gauges indicated\nheavy rain. Flooding is ongoing or expected to begin shortly in\nthe warned area. Between 1 and 2.5 inches of rain have fallen.\n- Additional rainfall amounts of 1 to 2 inches are possible in the\nwarned area.\n- S... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   41.9800, -74.7000
   42.0100, -74.7600
   42.0400, -74.7300
@@ -468,7 +493,7 @@ Line: 2,,"Flood Warning issued December 24 at 6:19AM EST until December 24 at 12
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 5:43AM EST until December 24 at 5:45PM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 22:45 Z\n* WHAT...Flooding caused by excessive rainfall is expected along the\nMillstone River at Griggstown.\n\n* WHERE...South Central Somerset County in northern New Jersey...\n\n* WHEN...Until 545 PM EST Thursday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Streams\ncontinue to rise due to excess runoff from earlier rainfall.\n\n* ADDITIONAL DETAILS...\n- At 542 AM EST, Doppler radar and automated rain gauges indicated\nheavy rain. Flooding is ongoing or expected to begin shortly in\nthe warned area. Between 1 and 1.5 inches of rain have fallen.\n- A... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 5:43AM EST until December 24 at 5:45PM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 22:45 Z\n* WHAT...Flooding caused by excessive rainfall is expected along the\nMillstone River at Griggstown.\n\n* WHERE...South Central Somerset County in northern New Jersey...\n\n* WHEN...Until 545 PM EST Thursday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Streams\ncontinue to rise due to excess runoff from earlier rainfall.\n\n* ADDITIONAL DETAILS...\n- At 542 AM EST, Doppler radar and automated rain gauges indicated\nheavy rain. Flooding is ongoing or expected to begin shortly in\nthe warned area. Between 1 and 1.5 inches of rain have fallen.\n- A... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   40.4500, -74.6300
   40.4400, -74.5800
   40.3800, -74.6100
@@ -480,7 +505,7 @@ Line: 2,,"Flood Warning issued December 24 at 5:43AM EST until December 24 at 5:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 5:43AM EST by NWS Jacksonville FL\nExpires: 2026-12-25 10:45 Z\n...The Flood Warning continues for the following rivers in Florida...\n\nSanta Fe River Near O'Leno State Park affecting Alachua and\nColumbia Counties.\n\nAdditional information is available at\nhttps://water.weather.gov/wfo/JAX\n\nThe next statement will be issued late tonight at 545 AM EST.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Santa Fe River near O'Leno State Park.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 41.0 feet, Swimming becomes dangerous in the river in\nthe park area. At 42.0 feet, Boat ramp at the end of Bible Camp\nRoad begins to flood. At 43.0 feet, Access t... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 5:43AM EST by NWS Jacksonville FL\nExpires: 2026-12-25 10:45 Z\n...The Flood Warning continues for the following rivers in Florida...\n\nSanta Fe River Near O'Leno State Park affecting Alachua and\nColumbia Counties.\n\nAdditional information is available at\nhttps://water.weather.gov/wfo/JAX\n\nThe next statement will be issued late tonight at 545 AM EST.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Santa Fe River near O'Leno State Park.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 41.0 feet, Swimming becomes dangerous in the river in\nthe park area. At 42.0 feet, Boat ramp at the end of Bible Camp\nRoad begins to flood. At 43.0 feet, Access t... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   29.8800, -82.6100
   29.9400, -82.5900
   29.9500, -82.5300
@@ -491,7 +516,7 @@ Line: 2,,"Flood Warning issued December 24 at 5:43AM EST by NWS Jacksonville FL\
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 5:41AM EST until December 26 at 5:00PM EST by NWS Upton NY\nExpires: 2026-12-24 22:45 Z\n...The National Weather Service in Upton has issued a Flood Warning\nfor the following rivers in Connecticut...\n\nYantic River near Yantic affecting New London County.\n\nFor the Yantic River...including Yantic...Major flooding is forecast.\n\n* WHAT...Major flooding is forecast. This approaches the flood of\nrecord.\n\n* WHERE...Yantic River near Yantic.\n\n* WHEN...From this afternoon to Saturday afternoon.\n\n* IMPACTS...At 9.0 feet, Flooding begins along Sturtevant Street. At\n9.5 feet, Flooding begins at several commercial structures along\nwest Town Street in Yantic Flats. At 10.0 feet, Flooding along\nOtrobando Avenue... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 5:41AM EST until December 26 at 5:00PM EST by NWS Upton NY\nExpires: 2026-12-24 22:45 Z\n...The National Weather Service in Upton has issued a Flood Warning\nfor the following rivers in Connecticut...\n\nYantic River near Yantic affecting New London County.\n\nFor the Yantic River...including Yantic...Major flooding is forecast.\n\n* WHAT...Major flooding is forecast. This approaches the flood of\nrecord.\n\n* WHERE...Yantic River near Yantic.\n\n* WHEN...From this afternoon to Saturday afternoon.\n\n* IMPACTS...At 9.0 feet, Flooding begins along Sturtevant Street. At\n9.5 feet, Flooding begins at several commercial structures along\nwest Town Street in Yantic Flats. At 10.0 feet, Flooding along\nOtrobando Avenue... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   41.5200, -72.0400
   41.5100, -72.0900
   41.5600, -72.2500
@@ -501,7 +526,7 @@ Line: 2,,"Flood Warning issued December 24 at 5:41AM EST until December 26 at 5:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 5:36AM EST until December 24 at 11:00AM EST by NWS Baltimore MD/Washington DC\nExpires: 2026-12-24 16:00 Z\n* WHAT...Small stream flooding caused by excessive rainfall\ncontinues.\n\n* WHERE...North Central Frederick County in north central Maryland...\n\n* WHEN...Until 1100 AM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. The Frederick\nCounty 911 Center has reported that 8 intersections remain closed\ndue to high water around Thurmont and Rocky Ridge.\n\n* ADDITIONAL DETAILS...\n- At 534 AM EST, Doppler radar indicated around 2 to 3 inches of\nrain has fallen and excess runoff continues to flow through the\ncreeks and streams.\n- Additional rainfa... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 5:36AM EST until December 24 at 11:00AM EST by NWS Baltimore MD/Washington DC\nExpires: 2026-12-24 16:00 Z\n* WHAT...Small stream flooding caused by excessive rainfall\ncontinues.\n\n* WHERE...North Central Frederick County in north central Maryland...\n\n* WHEN...Until 1100 AM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. The Frederick\nCounty 911 Center has reported that 8 intersections remain closed\ndue to high water around Thurmont and Rocky Ridge.\n\n* ADDITIONAL DETAILS...\n- At 534 AM EST, Doppler radar indicated around 2 to 3 inches of\nrain has fallen and excess runoff continues to flow through the\ncreeks and streams.\n- Additional rainfa... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   39.5600, -77.3600
   39.4700, -77.3900
   39.4700, -77.4400
@@ -524,7 +549,7 @@ Line: 2,,"Flood Warning issued December 24 at 5:36AM EST until December 24 at 11
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 5:35AM EST by NWS Charleston SC\nExpires: 2026-12-25 10:45 Z\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Ohoopee River near Reidsville.\n\n* WHEN...From this morning until further notice.\n\n* IMPACTS...At 17.5 feet, water enters the ground level of homes in\nthe Joy Bluff community. The access road becomes covered with\nwater.\n\n* ADDITIONAL DETAILS...\n- At 500 AM EST Thursday, the stage was 10.7 feet.\n- Forecast...The river is expected to rise above flood stage this\nmorning and continue rising to a crest of 16.7 feet early\nSaturday morning.\n- Flood stage is 11.0 feet.\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 5:35AM EST by NWS Charleston SC\nExpires: 2026-12-25 10:45 Z\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Ohoopee River near Reidsville.\n\n* WHEN...From this morning until further notice.\n\n* IMPACTS...At 17.5 feet, water enters the ground level of homes in\nthe Joy Bluff community. The access road becomes covered with\nwater.\n\n* ADDITIONAL DETAILS...\n- At 500 AM EST Thursday, the stage was 10.7 feet.\n- Forecast...The river is expected to rise above flood stage this\nmorning and continue rising to a crest of 16.7 feet early\nSaturday morning.\n- Flood stage is 11.0 feet.\nGenerated: 2026-12-24 14:15:25 UTC"
   32.1600, -82.2500
   32.1700, -82.1700
   32.0500, -82.1200
@@ -534,7 +559,7 @@ Line: 2,,"Flood Warning issued December 24 at 5:35AM EST by NWS Charleston SC\nE
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 5:34AM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 22:00 Z\n...The National Weather Service in Mount Holly has issued a Flood\nWarning for the following rivers in New Jersey...\n\nRockaway River At Boonton Below Resvr affecting Morris County.\n\nFor the Rockaway River...including Boonton Above Resvr, Boonton Below\nResvr...Minor flooding is forecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Rockaway River at Boonton Below Resvr.\n\n* WHEN...From this afternoon until further notice.\n\n* IMPACTS...At 7.7 feet, Change Bridge Road in Montville, north of\nWoodmont Road and south of Stiles Lane, floods. River Road in\nMontville floods near Condurso's Garden Center. Both roads a... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 5:34AM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 22:00 Z\n...The National Weather Service in Mount Holly has issued a Flood\nWarning for the following rivers in New Jersey...\n\nRockaway River At Boonton Below Resvr affecting Morris County.\n\nFor the Rockaway River...including Boonton Above Resvr, Boonton Below\nResvr...Minor flooding is forecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Rockaway River at Boonton Below Resvr.\n\n* WHEN...From this afternoon until further notice.\n\n* IMPACTS...At 7.7 feet, Change Bridge Road in Montville, north of\nWoodmont Road and south of Stiles Lane, floods. River Road in\nMontville floods near Condurso's Garden Center. Both roads a... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   40.8700, -74.4300
   40.9200, -74.3800
   40.8700, -74.3000
@@ -543,7 +568,7 @@ Line: 2,,"Flood Warning issued December 24 at 5:34AM EST by NWS Mount Holly NJ\n
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 5:31AM EST by NWS Jacksonville FL\nExpires: 2026-12-25 10:45 Z\n...The National Weather Service in Jacksonville has issued a Flood\nWarning for the following rivers in Georgia...\n\nAltamaha River At Baxley affecting Appling, Tattnall, Wayne and\nToombs Counties.\n\nAdditional information is available at\nhttps://water.weather.gov/wfo/JAX\n\nThe next statement will be issued late tonight at 545 AM EST.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Altamaha River at Baxley.\n\n* WHEN...From Saturday morning until further notice.\n\n* IMPACTS...At 74.5 feet, Flooding of agricultural and timber lands\nis expected. Deens Landing and Linton Carter Landing boat ramps,\npicnic areas and park... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 5:31AM EST by NWS Jacksonville FL\nExpires: 2026-12-25 10:45 Z\n...The National Weather Service in Jacksonville has issued a Flood\nWarning for the following rivers in Georgia...\n\nAltamaha River At Baxley affecting Appling, Tattnall, Wayne and\nToombs Counties.\n\nAdditional information is available at\nhttps://water.weather.gov/wfo/JAX\n\nThe next statement will be issued late tonight at 545 AM EST.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Altamaha River at Baxley.\n\n* WHEN...From Saturday morning until further notice.\n\n* IMPACTS...At 74.5 feet, Flooding of agricultural and timber lands\nis expected. Deens Landing and Linton Carter Landing boat ramps,\npicnic areas and park... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   32.0000, -82.4300
   31.9300, -82.1300
   31.8300, -81.9500
@@ -554,7 +579,7 @@ Line: 2,,"Flood Warning issued December 24 at 5:31AM EST by NWS Jacksonville FL\
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 5:27AM EST until December 24 at 10:00AM EST by NWS Baltimore MD/Washington DC\nExpires: 2026-12-24 15:00 Z\n* WHAT...Small stream flooding caused by excessive rainfall\ncontinues.\n\n* WHERE...East Central Madison County in northwestern Virginia...\n\n* WHEN...Until 1000 AM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. The water level\nhas risen above the flood stage of 11 feet at Locust Dale. At 11\nfeet, water covers a portion of Route 721 and agricultural flooding\nis occurring nearby. The water level should crest within the next\nhour or two before falling later this morning.\n\n* ADDITIONAL DETAILS...\n- At 525 AM EST, Doppler radar indicated... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 5:27AM EST until December 24 at 10:00AM EST by NWS Baltimore MD/Washington DC\nExpires: 2026-12-24 15:00 Z\n* WHAT...Small stream flooding caused by excessive rainfall\ncontinues.\n\n* WHERE...East Central Madison County in northwestern Virginia...\n\n* WHEN...Until 1000 AM EST.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. The water level\nhas risen above the flood stage of 11 feet at Locust Dale. At 11\nfeet, water covers a portion of Route 721 and agricultural flooding\nis occurring nearby. The water level should crest within the next\nhour or two before falling later this morning.\n\n* ADDITIONAL DETAILS...\n- At 525 AM EST, Doppler radar indicated... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   38.3800, -78.2000
   38.4000, -78.1700
   38.3800, -78.1400
@@ -568,7 +593,7 @@ Line: 2,,"Flood Warning issued December 24 at 5:27AM EST until December 24 at 10
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 5:23AM EST until December 26 at 7:00AM EST by NWS Upton NY\nExpires: 2026-12-24 22:30 Z\n...The National Weather Service in Upton has issued a Flood Warning\nfor the following rivers in New Jersey...New York...\n\nRamapo River near Mahwah affecting Bergen, Orange, Rockland and\nPassaic Counties.\n\nFor the Ramapo River...including Mahwah...Minor flooding is forecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Ramapo River near Mahwah.\n\n* WHEN...From this afternoon to Saturday morning.\n\n* IMPACTS...At 8.0 feet, Minor flooding along Route 202. At 9.0 feet,\nState Route 202 floods downstream. Moderate flooding along Route\n202 and Route 17. Water into backyards. Minor flooding along\nBrakeshoe Place, Br... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 5:23AM EST until December 26 at 7:00AM EST by NWS Upton NY\nExpires: 2026-12-24 22:30 Z\n...The National Weather Service in Upton has issued a Flood Warning\nfor the following rivers in New Jersey...New York...\n\nRamapo River near Mahwah affecting Bergen, Orange, Rockland and\nPassaic Counties.\n\nFor the Ramapo River...including Mahwah...Minor flooding is forecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Ramapo River near Mahwah.\n\n* WHEN...From this afternoon to Saturday morning.\n\n* IMPACTS...At 8.0 feet, Minor flooding along Route 202. At 9.0 feet,\nState Route 202 floods downstream. Moderate flooding along Route\n202 and Route 17. Water into backyards. Minor flooding along\nBrakeshoe Place, Br... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   40.9600, -74.2500
   41.0200, -74.3000
   41.3100, -74.1700
@@ -578,7 +603,7 @@ Line: 2,,"Flood Warning issued December 24 at 5:23AM EST until December 26 at 7:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 5:19AM EST until December 26 at 1:00PM EST by NWS Caribou ME\nExpires: 2026-12-25 04:30 Z\n...The National Weather Service in Caribou has issued a Flood Warning\nfor the following rivers in Maine...\n\nPiscataquis River Above Dover-Foxcroft affecting Piscataquis\nCounty.\n\nFor the Piscataquis River...including Blanchard, Dover-Foxcroft,\nAbbot, Medford...Moderate flooding is forecast.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Piscataquis River above Dover-Foxcroft.\n\n* WHEN...From late tonight to Saturday afternoon.\n\n* IMPACTS...At 11.0 feet, Back Road in Abbot flooded. Floodwaters\nencroach on Guilford Recreational Fields. At 12.0 feet, Basement\nflooding is possible in several properties in Dover... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 5:19AM EST until December 26 at 1:00PM EST by NWS Caribou ME\nExpires: 2026-12-25 04:30 Z\n...The National Weather Service in Caribou has issued a Flood Warning\nfor the following rivers in Maine...\n\nPiscataquis River Above Dover-Foxcroft affecting Piscataquis\nCounty.\n\nFor the Piscataquis River...including Blanchard, Dover-Foxcroft,\nAbbot, Medford...Moderate flooding is forecast.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Piscataquis River above Dover-Foxcroft.\n\n* WHEN...From late tonight to Saturday afternoon.\n\n* IMPACTS...At 11.0 feet, Back Road in Abbot flooded. Floodwaters\nencroach on Guilford Recreational Fields. At 12.0 feet, Basement\nflooding is possible in several properties in Dover... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   45.1800, -69.4500
   45.1900, -69.4200
   45.2500, -68.9900
@@ -588,7 +613,7 @@ Line: 2,,"Flood Warning issued December 24 at 5:19AM EST until December 26 at 1:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 5:13AM EST until December 24 at 4:00PM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 21:00 Z\n...The National Weather Service in Mount Holly has issued a Flood\nWarning for the following rivers in Pennsylvania...\n\nChester Creek Near Chester affecting Delaware County.\n\nFor the Chester Creek...including Chester...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Chester Creek near Chester.\n\n* WHEN...From early this morning to this afternoon.\n\n* IMPACTS...At 10.5 feet, Flood damage, adjacent to the creek, begins\nin the city of Chester.\n\n* ADDITIONAL DETAILS...\n- At 5:01 AM EST Thursday the stage was 6.1 feet.\n- Forecast...The river is expected to rise above flood stage this\nmorni... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 5:13AM EST until December 24 at 4:00PM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 21:00 Z\n...The National Weather Service in Mount Holly has issued a Flood\nWarning for the following rivers in Pennsylvania...\n\nChester Creek Near Chester affecting Delaware County.\n\nFor the Chester Creek...including Chester...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Chester Creek near Chester.\n\n* WHEN...From early this morning to this afternoon.\n\n* IMPACTS...At 10.5 feet, Flood damage, adjacent to the creek, begins\nin the city of Chester.\n\n* ADDITIONAL DETAILS...\n- At 5:01 AM EST Thursday the stage was 6.1 feet.\n- Forecast...The river is expected to rise above flood stage this\nmorni... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   39.9100, -75.4200
   39.8500, -75.3400
   39.8100, -75.4000
@@ -597,7 +622,7 @@ Line: 2,,"Flood Warning issued December 24 at 5:13AM EST until December 24 at 4:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 5:12AM EST until December 24 at 11:15AM EST by NWS Baltimore MD/Washington DC\nExpires: 2026-12-24 16:15 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...North Central Culpeper County in northern Virginia...\n\n* WHEN...Until 1115 AM EST Thursday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring.\n\n* ADDITIONAL DETAILS...\n- At 507 AM EST, Doppler radar indicated that about 2 to 4 inches\nof rain fell near the Blue Ridge Mountains with 1 to 2 inches of\nrain across the rest of the area. The excess runoff continues to\nflow downstream from the Blue Ridge Mountains. The water level at\nRixeyville along the Hazel River will likely... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 5:12AM EST until December 24 at 11:15AM EST by NWS Baltimore MD/Washington DC\nExpires: 2026-12-24 16:15 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...North Central Culpeper County in northern Virginia...\n\n* WHEN...Until 1115 AM EST Thursday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring.\n\n* ADDITIONAL DETAILS...\n- At 507 AM EST, Doppler radar indicated that about 2 to 4 inches\nof rain fell near the Blue Ridge Mountains with 1 to 2 inches of\nrain across the rest of the area. The excess runoff continues to\nflow downstream from the Blue Ridge Mountains. The water level at\nRixeyville along the Hazel River will likely... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   38.6500, -78.0100
   38.6000, -77.9500
   38.5700, -77.8800
@@ -616,7 +641,7 @@ Line: 2,,"Flood Warning issued December 24 at 5:12AM EST until December 24 at 11
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 4:58AM EST by NWS Charleston SC\nExpires: 2026-12-25 10:00 Z\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Canoochee River near Claxton.\n\n* WHEN...From this afternoon until further notice.\n\n* IMPACTS...At 13.5 feet, Hillside Drive, the main access road into\nCanoochee Properties, will be flooded.\n\n* ADDITIONAL DETAILS...\n- At 415 AM EST Thursday, the stage was 9.3 feet.\n- Forecast...The river is expected to rise above flood stage this\nafternoon and continue rising to a crest of 12.9 feet early\nFriday afternoon.\n- Flood stage is 11.0 feet.\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 4:58AM EST by NWS Charleston SC\nExpires: 2026-12-25 10:00 Z\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Canoochee River near Claxton.\n\n* WHEN...From this afternoon until further notice.\n\n* IMPACTS...At 13.5 feet, Hillside Drive, the main access road into\nCanoochee Properties, will be flooded.\n\n* ADDITIONAL DETAILS...\n- At 415 AM EST Thursday, the stage was 9.3 feet.\n- Forecast...The river is expected to rise above flood stage this\nafternoon and continue rising to a crest of 12.9 feet early\nFriday afternoon.\n- Flood stage is 11.0 feet.\nGenerated: 2026-12-24 14:15:25 UTC"
   32.2200, -81.9900
   32.2200, -81.8200
   32.1500, -81.8300
@@ -625,7 +650,7 @@ Line: 2,,"Flood Warning issued December 24 at 4:58AM EST by NWS Charleston SC\nE
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 4:57AM EST until December 25 at 3:00PM EST by NWS Upton NY\nExpires: 2026-12-24 22:00 Z\n...The National Weather Service in Upton has issued a Flood Warning\nfor the following rivers in New Jersey...\n\nSaddle River near Lodi affecting Bergen County.\n\nFor the Saddle River...including Lodi...Moderate flooding is\nforecast.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Saddle River near Lodi.\n\n* WHEN...From this afternoon to Friday afternoon.\n\n* IMPACTS...At 5.5 feet, Saddle River begins to overflow into the\nback parking lot of the Boys and Girls club. At 6.0 feet, Flooding\non the Boys and Girls Club parking lot. Flooding begins at the\nparking lot of the Portuguese American Club. Flooding starts a... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 4:57AM EST until December 25 at 3:00PM EST by NWS Upton NY\nExpires: 2026-12-24 22:00 Z\n...The National Weather Service in Upton has issued a Flood Warning\nfor the following rivers in New Jersey...\n\nSaddle River near Lodi affecting Bergen County.\n\nFor the Saddle River...including Lodi...Moderate flooding is\nforecast.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Saddle River near Lodi.\n\n* WHEN...From this afternoon to Friday afternoon.\n\n* IMPACTS...At 5.5 feet, Saddle River begins to overflow into the\nback parking lot of the Boys and Girls club. At 6.0 feet, Flooding\non the Boys and Girls Club parking lot. Flooding begins at the\nparking lot of the Portuguese American Club. Flooding starts a... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   40.8400, -74.0900
   40.8800, -74.1200
   41.0900, -74.1200
@@ -635,7 +660,7 @@ Line: 2,,"Flood Warning issued December 24 at 4:57AM EST until December 25 at 3:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 4:35AM EST until December 26 at 1:00PM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 21:00 Z\n...The National Weather Service in Mount Holly has issued a Flood\nWarning for the following rivers in New Jersey...\n\nMillstone River At Blackwells Mills affecting Somerset County.\n\nFor the Millstone River...including Blackwells Mills...Moderate\nflooding is forecast.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Millstone River at Blackwells Mills.\n\n* WHEN...From this evening to Saturday afternoon.\n\n* IMPACTS...At 10.0 feet, The D&R Canal is flooded by the Millstone\nRiver.\n\n* ADDITIONAL DETAILS...\n- At 4:15 AM EST Thursday the stage was 2.3 feet.\n- Forecast...The river is expected to rise above flood stag... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 4:35AM EST until December 26 at 1:00PM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 21:00 Z\n...The National Weather Service in Mount Holly has issued a Flood\nWarning for the following rivers in New Jersey...\n\nMillstone River At Blackwells Mills affecting Somerset County.\n\nFor the Millstone River...including Blackwells Mills...Moderate\nflooding is forecast.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Millstone River at Blackwells Mills.\n\n* WHEN...From this evening to Saturday afternoon.\n\n* IMPACTS...At 10.0 feet, The D&R Canal is flooded by the Millstone\nRiver.\n\n* ADDITIONAL DETAILS...\n- At 4:15 AM EST Thursday the stage was 2.3 feet.\n- Forecast...The river is expected to rise above flood stag... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   40.4500, -74.6300
   40.4800, -74.6100
   40.5500, -74.6000
@@ -646,7 +671,7 @@ Line: 2,,"Flood Warning issued December 24 at 4:35AM EST until December 26 at 1:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 4:31AM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 21:15 Z\n...The National Weather Service in Mount Holly has issued a Flood\nWarning for the following rivers in New Jersey...\n\nPassaic River Above Singac affecting Morris, Essex and Passaic\nCounties.\n\nPassaic River At Pine Brook affecting Morris, Essex and Passaic\nCounties.\n\nFor the Passaic River...including Pine Brook, Singac...Moderate\nflooding is forecast.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Passaic River at Pine Brook.\n\n* WHEN...From late tonight until further notice.\n\n* IMPACTS...At 20.5 feet, Bloomfield Avenue in West Caldwell floods.\nMatt Drive, Brook Street and Oak Road in Fairfield are flooded a... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 4:31AM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 21:15 Z\n...The National Weather Service in Mount Holly has issued a Flood\nWarning for the following rivers in New Jersey...\n\nPassaic River Above Singac affecting Morris, Essex and Passaic\nCounties.\n\nPassaic River At Pine Brook affecting Morris, Essex and Passaic\nCounties.\n\nFor the Passaic River...including Pine Brook, Singac...Moderate\nflooding is forecast.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Passaic River at Pine Brook.\n\n* WHEN...From late tonight until further notice.\n\n* IMPACTS...At 20.5 feet, Bloomfield Avenue in West Caldwell floods.\nMatt Drive, Brook Street and Oak Road in Fairfield are flooded a... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   40.8800, -74.2700
   40.8200, -74.3000
   40.8100, -74.3800
@@ -655,7 +680,7 @@ Line: 2,,"Flood Warning issued December 24 at 4:31AM EST by NWS Mount Holly NJ\n
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 4:31AM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 21:15 Z\n...The National Weather Service in Mount Holly has issued a Flood\nWarning for the following rivers in New Jersey...\n\nPassaic River Above Singac affecting Morris, Essex and Passaic\nCounties.\n\nPassaic River At Pine Brook affecting Morris, Essex and Passaic\nCounties.\n\nFor the Passaic River...including Pine Brook, Singac...Moderate\nflooding is forecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Passaic River above Singac.\n\n* WHEN...From late tonight until further notice.\n\n* IMPACTS...At 10.0 feet, Two Bridges Road in Fairfield begins to\nflood. Finns Drive, Siesta Drive, and Market street in Wayne are\nall su... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 4:31AM EST by NWS Mount Holly NJ\nExpires: 2026-12-24 21:15 Z\n...The National Weather Service in Mount Holly has issued a Flood\nWarning for the following rivers in New Jersey...\n\nPassaic River Above Singac affecting Morris, Essex and Passaic\nCounties.\n\nPassaic River At Pine Brook affecting Morris, Essex and Passaic\nCounties.\n\nFor the Passaic River...including Pine Brook, Singac...Moderate\nflooding is forecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Passaic River above Singac.\n\n* WHEN...From late tonight until further notice.\n\n* IMPACTS...At 10.0 feet, Two Bridges Road in Fairfield begins to\nflood. Finns Drive, Siesta Drive, and Market street in Wayne are\nall su... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   40.9300, -74.2400
   40.9200, -74.2300
   40.8600, -74.2500
@@ -666,7 +691,7 @@ Line: 2,,"Flood Warning issued December 24 at 4:31AM EST by NWS Mount Holly NJ\n
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 3:48AM EST until December 24 at 12:45PM EST by NWS Jacksonville FL\nExpires: 2026-12-24 17:45 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Northeastern Coffee County in southeastern Georgia...\nJeff Davis County in southeastern Georgia...\n\n* WHEN...Until 1245 PM EST Thursday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Numerous roads\nremain closed due to flooding. Low-water crossings are inundated\nwith water and may not be passable. It will take several hours for\nall the water from these storms to work through local drainage\nsystems in urban areas.\n\n* ADDITIONAL DETAILS...\n- At 347 AM EST, Doppler rad... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 3:48AM EST until December 24 at 12:45PM EST by NWS Jacksonville FL\nExpires: 2026-12-24 17:45 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Northeastern Coffee County in southeastern Georgia...\nJeff Davis County in southeastern Georgia...\n\n* WHEN...Until 1245 PM EST Thursday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Numerous roads\nremain closed due to flooding. Low-water crossings are inundated\nwith water and may not be passable. It will take several hours for\nall the water from these storms to work through local drainage\nsystems in urban areas.\n\n* ADDITIONAL DETAILS...\n- At 347 AM EST, Doppler rad... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   31.7900, -82.9900
   31.7800, -82.8600
   31.9100, -82.6800
@@ -684,7 +709,7 @@ Line: 2,,"Flood Warning issued December 24 at 3:48AM EST until December 24 at 12
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 3:46AM EST until December 24 at 12:45PM EST by NWS Jacksonville FL\nExpires: 2026-12-24 17:45 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Appling County in southeastern Georgia...\nNorthwestern Bacon County in southeastern Georgia...\nEast Central Coffee County in southeastern Georgia...\nSoutheastern Jeff Davis County in southeastern Georgia...\n\n* WHEN...Until 1245 PM EST Thursday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Numerous roads\nremain closed due to flooding. Expect many areas of slow moving or\nstanding water. It will take several hours for all the water from\nthese storms to work through lo... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 3:46AM EST until December 24 at 12:45PM EST by NWS Jacksonville FL\nExpires: 2026-12-24 17:45 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Appling County in southeastern Georgia...\nNorthwestern Bacon County in southeastern Georgia...\nEast Central Coffee County in southeastern Georgia...\nSoutheastern Jeff Davis County in southeastern Georgia...\n\n* WHEN...Until 1245 PM EST Thursday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Numerous roads\nremain closed due to flooding. Expect many areas of slow moving or\nstanding water. It will take several hours for all the water from\nthese storms to work through lo... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   31.5400, -82.7000
   31.6700, -82.6700
   31.9700, -82.4400
@@ -709,7 +734,7 @@ Line: 2,,"Flood Warning issued December 24 at 3:46AM EST until December 24 at 12
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 3:45AM EST until December 24 at 12:45PM EST by NWS Jacksonville FL\nExpires: 2026-12-24 17:45 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Northwestern Atkinson County in southeastern Georgia...\nCentral Coffee County in southeastern Georgia...\nSouthwestern Jeff Davis County in southeastern Georgia...\n\n* WHEN...Until 1245 PM EST Thursday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Numerous roads\nremain closed due to flooding. Expect many areas of slow moving or\nstanding water. It will take several hours for all the water from\nthese storms to work through local drainage systems in urban areas.\n\n* ADDI... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 3:45AM EST until December 24 at 12:45PM EST by NWS Jacksonville FL\nExpires: 2026-12-24 17:45 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Northwestern Atkinson County in southeastern Georgia...\nCentral Coffee County in southeastern Georgia...\nSouthwestern Jeff Davis County in southeastern Georgia...\n\n* WHEN...Until 1245 PM EST Thursday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring. Numerous roads\nremain closed due to flooding. Expect many areas of slow moving or\nstanding water. It will take several hours for all the water from\nthese storms to work through local drainage systems in urban areas.\n\n* ADDI... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   31.4600, -83.1500
   31.4700, -83.1500
   31.4800, -83.1100
@@ -734,7 +759,7 @@ Line: 2,,"Flood Warning issued December 24 at 3:45AM EST until December 24 at 12
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 3:40AM EST until December 24 at 10:00PM EST by NWS State College PA\nExpires: 2026-12-24 20:45 Z\n...The National Weather Service in State College has issued a Flood\nWarning for the following rivers in Pennsylvania...\n\nSherman Creek at Shermans Dale affecting Perry County.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Sherman Creek at Shermans Dale.\n\n* WHEN...Until this evening.\n\n* IMPACTS...At 9.0 feet, Several homes along Creek Road are affected\nby high water.\n\n* ADDITIONAL DETAILS...\n- At 3:15 AM EST Thursday the stage was 5.6 feet.\n- Forecast...The river is expected to rise above flood stage this\nmorning to a crest of 9.6 feet this afternoon. It will then fall\nbelow flood stage late this afternoon.... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 3:40AM EST until December 24 at 10:00PM EST by NWS State College PA\nExpires: 2026-12-24 20:45 Z\n...The National Weather Service in State College has issued a Flood\nWarning for the following rivers in Pennsylvania...\n\nSherman Creek at Shermans Dale affecting Perry County.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Sherman Creek at Shermans Dale.\n\n* WHEN...Until this evening.\n\n* IMPACTS...At 9.0 feet, Several homes along Creek Road are affected\nby high water.\n\n* ADDITIONAL DETAILS...\n- At 3:15 AM EST Thursday the stage was 5.6 feet.\n- Forecast...The river is expected to rise above flood stage this\nmorning to a crest of 9.6 feet this afternoon. It will then fall\nbelow flood stage late this afternoon.... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   40.3600, -77.2600
   40.3700, -77.1300
   40.3600, -77.0900
@@ -744,7 +769,7 @@ Line: 2,,"Flood Warning issued December 24 at 3:40AM EST until December 24 at 10
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 3:36AM EST until December 26 at 4:00AM EST by NWS State College PA\nExpires: 2026-12-24 20:45 Z\n...The National Weather Service in State College has issued a Flood\nWarning for the following rivers in Pennsylvania...\n\nSwatara Creek near Hershey affecting Dauphin and Lebanon Counties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Swatara Creek near Hershey.\n\n* WHEN...From early this morning to late Friday night.\n\n* IMPACTS...At 8.0 feet, The right, or north bank overflows. Several\nroads are affected.\n\n* ADDITIONAL DETAILS...\n- At 2:45 AM EST Thursday the stage was 2.8 feet.\n- Forecast...The river is expected to rise above flood stage late\nthis afternoon to a crest of 8.5 feet tomorrow morning. It will\nt... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 3:36AM EST until December 26 at 4:00AM EST by NWS State College PA\nExpires: 2026-12-24 20:45 Z\n...The National Weather Service in State College has issued a Flood\nWarning for the following rivers in Pennsylvania...\n\nSwatara Creek near Hershey affecting Dauphin and Lebanon Counties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Swatara Creek near Hershey.\n\n* WHEN...From early this morning to late Friday night.\n\n* IMPACTS...At 8.0 feet, The right, or north bank overflows. Several\nroads are affected.\n\n* ADDITIONAL DETAILS...\n- At 2:45 AM EST Thursday the stage was 2.8 feet.\n- Forecast...The river is expected to rise above flood stage late\nthis afternoon to a crest of 8.5 feet tomorrow morning. It will\nt... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   40.3800, -76.6300
   40.3400, -76.5900
   40.2700, -76.6200
@@ -755,7 +780,7 @@ Line: 2,,"Flood Warning issued December 24 at 3:36AM EST until December 26 at 4:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 3:33AM EST until December 26 at 2:00AM EST by NWS State College PA\nExpires: 2026-12-24 20:45 Z\n...The National Weather Service in State College has issued a Flood\nWarning for the following rivers in Pennsylvania...\n\nSwatara Creek at Harper Tavern affecting Lebanon and Schuylkill\nCounties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Swatara Creek at Harper Tavern.\n\n* WHEN...From early this morning to late Friday night.\n\n* IMPACTS...At 12.0 feet, A number of secondary roads are closed,\nresulting in some evacuations. A few homes are flooded.\n\n* ADDITIONAL DETAILS...\n- At 3:15 AM EST Thursday the stage was 3.1 feet.\n- Forecast...The river is expected to rise above flood stage late\nthis morning to a cre... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 3:33AM EST until December 26 at 2:00AM EST by NWS State College PA\nExpires: 2026-12-24 20:45 Z\n...The National Weather Service in State College has issued a Flood\nWarning for the following rivers in Pennsylvania...\n\nSwatara Creek at Harper Tavern affecting Lebanon and Schuylkill\nCounties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Swatara Creek at Harper Tavern.\n\n* WHEN...From early this morning to late Friday night.\n\n* IMPACTS...At 12.0 feet, A number of secondary roads are closed,\nresulting in some evacuations. A few homes are flooded.\n\n* ADDITIONAL DETAILS...\n- At 3:15 AM EST Thursday the stage was 3.1 feet.\n- Forecast...The river is expected to rise above flood stage late\nthis morning to a cre... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   40.5900, -76.4800
   40.5200, -76.3900
   40.3700, -76.4700
@@ -766,7 +791,7 @@ Line: 2,,"Flood Warning issued December 24 at 3:33AM EST until December 26 at 2:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 3:23AM EST until December 24 at 10:15AM EST by NWS Peachtree City GA\nExpires: 2026-12-24 15:15 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...A portion of east central Georgia, including the following\ncounty, southern Toombs.\n\n* WHEN...Until 1015 AM EST Thursday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring.\n\n* ADDITIONAL DETAILS...\n- At 322 AM EST, Doppler radar indicated heavy rain. Flooding is\nalready occurring in the warned area. Between 5 and 8 inches of\nrain have fallen.\n- Additional rainfall amounts of 1 to 2 inches are possible in the\nwarned area.\n- Some locations that will experience flooding inc... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 3:23AM EST until December 24 at 10:15AM EST by NWS Peachtree City GA\nExpires: 2026-12-24 15:15 Z\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...A portion of east central Georgia, including the following\ncounty, southern Toombs.\n\n* WHEN...Until 1015 AM EST Thursday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring.\n\n* ADDITIONAL DETAILS...\n- At 322 AM EST, Doppler radar indicated heavy rain. Flooding is\nalready occurring in the warned area. Between 5 and 8 inches of\nrain have fallen.\n- Additional rainfall amounts of 1 to 2 inches are possible in the\nwarned area.\n- Some locations that will experience flooding inc... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   32.1700, -82.1900
   32.1700, -82.1800
   32.1400, -82.1900
@@ -791,7 +816,7 @@ Line: 2,,"Flood Warning issued December 24 at 3:23AM EST until December 24 at 10
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 2:55AM EST by NWS Newport/Morehead City NC\nExpires: 2026-12-24 19:00 Z\n...The National Weather Service in Newport/Morehead City has issued a\nFlood Warning for the following rivers in North Carolina...\n\nTar near Parker Creek Above Greenville affecting Pitt County.\n\n* WHAT...Minor flooding is occurring.\n\n* WHERE...Tar near Parker Creek Above Greenville.\n\n* WHEN...From early this morning until further notice.\n\n* ADDITIONAL DETAILS...\n- At 2:50 AM EST Thursday the stage was 12.5 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending\nat 2:50 AM EST Thursday was 12.5 feet.\n- Forecast...No forecast is available for this location.\n- Flood stage is 12.5 feet.\n- Flood His... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 2:55AM EST by NWS Newport/Morehead City NC\nExpires: 2026-12-24 19:00 Z\n...The National Weather Service in Newport/Morehead City has issued a\nFlood Warning for the following rivers in North Carolina...\n\nTar near Parker Creek Above Greenville affecting Pitt County.\n\n* WHAT...Minor flooding is occurring.\n\n* WHERE...Tar near Parker Creek Above Greenville.\n\n* WHEN...From early this morning until further notice.\n\n* ADDITIONAL DETAILS...\n- At 2:50 AM EST Thursday the stage was 12.5 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending\nat 2:50 AM EST Thursday was 12.5 feet.\n- Forecast...No forecast is available for this location.\n- Flood stage is 12.5 feet.\n- Flood His... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   35.6200, -77.3700
   35.6400, -77.3700
   35.6600, -77.3700
@@ -802,7 +827,7 @@ Line: 2,,"Flood Warning issued December 24 at 2:55AM EST by NWS Newport/Morehead
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 2:08AM EST until December 25 at 8:00AM EST by NWS Northern Indiana\nExpires: 2026-12-25 01:15 Z\n...The National Weather Service in Northern Indiana has issued a\nFlood Warning for the following rivers in Indiana...\n\nSalamonie River at Portland affecting Jay County.\n\nFor the Salamonie River...including Portland...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Salamonie River at Portland.\n\n* WHEN...Through Friday morning.\n\n* IMPACTS...At 11.0 feet, Lowland agricultural flooding.\n\n* ADDITIONAL DETAILS...\n- At 1:45 AM EST Thursday the stage was 11.0 feet.\n- Bankfull stage is 9.0 feet.\n- Forecast...The river is expected to rise to a crest of 11.5 feet\nearly this morning. It will t... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 2:08AM EST until December 25 at 8:00AM EST by NWS Northern Indiana\nExpires: 2026-12-25 01:15 Z\n...The National Weather Service in Northern Indiana has issued a\nFlood Warning for the following rivers in Indiana...\n\nSalamonie River at Portland affecting Jay County.\n\nFor the Salamonie River...including Portland...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Salamonie River at Portland.\n\n* WHEN...Through Friday morning.\n\n* IMPACTS...At 11.0 feet, Lowland agricultural flooding.\n\n* ADDITIONAL DETAILS...\n- At 1:45 AM EST Thursday the stage was 11.0 feet.\n- Bankfull stage is 9.0 feet.\n- Forecast...The river is expected to rise to a crest of 11.5 feet\nearly this morning. It will t... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   40.4200, -85.0500
   40.4400, -85.0500
   40.4300, -85.0000
@@ -814,7 +839,7 @@ Line: 2,,"Flood Warning issued December 24 at 2:08AM EST until December 25 at 8:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 12:08AM CST until December 24 at 12:00PM CST by NWS New Orleans LA\nExpires: 2026-12-24 18:00 Z\n...The Flood Warning continues for the following rivers in\nMississippi...\n\nTchoutacabouffa River Above D'Iberville affecting Harrison County.\n\nFor the Tchoutacabouffa River...including D'Iberville...Minor\nflooding is forecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Tchoutacabouffa River above D'Iberville.\n\n* WHEN...From this morning to this afternoon.\n\n* IMPACTS...At 8.0 feet, Roads along the river will be impassable. A\nfew homes will be isolated.\n\n* ADDITIONAL DETAILS...\n- At 11:30 PM CST Wednesday the stage was 4.3 feet.\n- Bankfull stage is 7.0 feet.\n- Forecast...The river is expected to rise to a... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 12:08AM CST until December 24 at 12:00PM CST by NWS New Orleans LA\nExpires: 2026-12-24 18:00 Z\n...The Flood Warning continues for the following rivers in\nMississippi...\n\nTchoutacabouffa River Above D'Iberville affecting Harrison County.\n\nFor the Tchoutacabouffa River...including D'Iberville...Minor\nflooding is forecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Tchoutacabouffa River above D'Iberville.\n\n* WHEN...From this morning to this afternoon.\n\n* IMPACTS...At 8.0 feet, Roads along the river will be impassable. A\nfew homes will be isolated.\n\n* ADDITIONAL DETAILS...\n- At 11:30 PM CST Wednesday the stage was 4.3 feet.\n- Bankfull stage is 7.0 feet.\n- Forecast...The river is expected to rise to a... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   30.4800, -88.8800
   30.4400, -88.8800
   30.4300, -88.9800
@@ -823,7 +848,7 @@ Line: 2,,"Flood Warning issued December 24 at 12:08AM CST until December 24 at 1
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 12:05AM CST until December 25 at 6:00AM CST by NWS New Orleans LA\nExpires: 2026-12-25 00:15 Z\n...The Flood Warning continues for the following rivers in\nMississippi...\n\nWolf River Above Gulfport affecting Harrison County.\n\nFor the Wolf River...including Landon, Gulfport...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Wolf River above Gulfport.\n\n* WHEN...From late tonight to Friday morning.\n\n* IMPACTS...At 8.0 feet, Bells Ferry Road will begin to flood. There\nwill be water over the access road just upstream of the bridge and\nthe road will become impassable very quickly.\n\n* ADDITIONAL DETAILS...\n- At 11:45 PM CST Wednesday the stage was 5.9 feet.\n- Bankfull stage is 7.0 fee... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 12:05AM CST until December 25 at 6:00AM CST by NWS New Orleans LA\nExpires: 2026-12-25 00:15 Z\n...The Flood Warning continues for the following rivers in\nMississippi...\n\nWolf River Above Gulfport affecting Harrison County.\n\nFor the Wolf River...including Landon, Gulfport...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Wolf River above Gulfport.\n\n* WHEN...From late tonight to Friday morning.\n\n* IMPACTS...At 8.0 feet, Bells Ferry Road will begin to flood. There\nwill be water over the access road just upstream of the bridge and\nthe road will become impassable very quickly.\n\n* ADDITIONAL DETAILS...\n- At 11:45 PM CST Wednesday the stage was 5.9 feet.\n- Bankfull stage is 7.0 fee... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   30.3900, -89.1700
   30.3700, -89.2200
   30.4100, -89.2200
@@ -832,7 +857,35 @@ Line: 2,,"Flood Warning issued December 24 at 12:05AM CST until December 25 at 6
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
+  41.3400, -71.8900
+  41.4400, -71.8800
+  41.4600, -71.7700
+  41.3500, -71.7400
+  41.3400, -71.8900
+End:
+
+Color: 0 200 0
+Line: 2,,"Flood Warning issued December 24 at 12:53AM EST until December 25 at 7:00PM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The National Weather Service in Norton has issued a Flood Warning\nfor the following rivers in Massachusetts...\n\nEast Coastal Massachusetts near Edgartown Harbor affecting Dukes\nCounty.\n\nEast Coastal Massachusetts near Green Harbor affecting Plymouth\nCounty.\n\nWest Deerfield River AT West Deerfield affecting Franklin County.\n\nFor the Tide Gauges...including Edgartown Harbor , Green Harbor...\nMinor flooding is forecast.\nFor the Deerfield River...including Charlemont, West Deerfield...\nMinor flooding is forecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...West Deerfield River at West Deerfield.\n\n* WHEN...... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
+  42.6400, -72.7200
+  42.5800, -72.6500
+  42.6000, -72.5700
+  42.4900, -72.6100
+  42.6000, -72.7700
+  42.6400, -72.7200
+End:
+
+Color: 0 200 0
+Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
+  41.4300, -71.7600
+  41.6000, -71.7400
+  41.6000, -71.6300
+  41.4400, -71.6400
+  41.4300, -71.7600
+End:
+
+Color: 0 200 0
+Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   41.7800, -71.5600
   41.8000, -71.4100
   41.7200, -71.3900
@@ -841,7 +894,52 @@ Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton M
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 12:53AM EST until December 26 at 1:00AM EST by NWS Boston/Norton MA\nExpires: 2026-12-26 06:00 Z\n* WHAT...Urban areas and small streams flooding caused by excessive\nrainfall continues.\n\n* WHERE...East Central Providence County in Rhode Island...\n\n* WHEN...Until 100 AM EST Saturday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring.\n\n* ADDITIONAL DETAILS...\n- At 1251 AM EST, Doppler radar indicated an area of very heavy\nrainfall across the warned area.\n- Additional rainfall amounts of 2 to 4 inches are possible in the\nwarned area.\n- Some locations that will experience flooding include...\nMainly rural areas of East Central Providence Cou... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
+  41.8200, -71.1900
+  42.0200, -70.9700
+  41.9400, -70.8700
+  41.7700, -71.1000
+  41.8200, -71.1900
+End:
+
+Color: 0 200 0
+Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
+  42.2800, -72.7000
+  42.4200, -72.7000
+  42.4300, -72.4600
+  42.2700, -72.5200
+  42.2800, -72.7000
+End:
+
+Color: 0 200 0
+Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
+  41.6300, -72.7000
+  41.8000, -72.7300
+  41.8000, -72.5900
+  41.6400, -72.5800
+  41.6300, -72.7000
+End:
+
+Color: 0 200 0
+Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
+  42.7300, -72.6100
+  42.7300, -72.4000
+  42.4300, -72.4600
+  42.4200, -72.7000
+  42.7300, -72.6100
+End:
+
+Color: 0 200 0
+Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
+  41.8000, -72.7300
+  42.0400, -72.7000
+  42.0300, -72.6100
+  42.0400, -72.5100
+  41.8000, -72.7300
+End:
+
+Color: 0 200 0
+Line: 2,,"Flood Warning issued December 24 at 12:53AM EST until December 26 at 1:00AM EST by NWS Boston/Norton MA\nExpires: 2026-12-26 06:00 Z\n* WHAT...Urban areas and small streams flooding caused by excessive\nrainfall continues.\n\n* WHERE...East Central Providence County in Rhode Island...\n\n* WHEN...Until 100 AM EST Saturday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is imminent or occurring.\n\n* ADDITIONAL DETAILS...\n- At 1251 AM EST, Doppler radar indicated an area of very heavy\nrainfall across the warned area.\n- Additional rainfall amounts of 2 to 4 inches are possible in the\nwarned area.\n- Some locations that will experience flooding include...\nMainly rural areas of East Central Providence Cou... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   41.8200, -71.4300
   41.8300, -71.4400
   41.8400, -71.4400
@@ -853,53 +951,7 @@ Line: 2,,"Flood Warning issued December 24 at 12:53AM EST until December 26 at 1
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 12:53AM EST until December 25 at 7:00PM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The National Weather Service in Norton has issued a Flood Warning\nfor the following rivers in Massachusetts...\n\nEast Coastal Massachusetts near Edgartown Harbor affecting Dukes\nCounty.\n\nEast Coastal Massachusetts near Green Harbor affecting Plymouth\nCounty.\n\nWest Deerfield River AT West Deerfield affecting Franklin County.\n\nFor the Tide Gauges...including Edgartown Harbor , Green Harbor...\nMinor flooding is forecast.\nFor the Deerfield River...including Charlemont, West Deerfield...\nMinor flooding is forecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...West Deerfield River at West Deerfield.\n\n* WHEN...... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
-  42.6400, -72.7200
-  42.5800, -72.6500
-  42.6000, -72.5700
-  42.4900, -72.6100
-  42.6000, -72.7700
-  42.6400, -72.7200
-End:
-
-Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
-  41.8000, -72.7300
-  42.0400, -72.7000
-  42.0300, -72.6100
-  42.0400, -72.5100
-  41.8000, -72.7300
-End:
-
-Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
-  42.7300, -72.6100
-  42.7300, -72.4000
-  42.4300, -72.4600
-  42.4200, -72.7000
-  42.7300, -72.6100
-End:
-
-Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
-  41.6300, -72.7000
-  41.8000, -72.7300
-  41.8000, -72.5900
-  41.6400, -72.5800
-  41.6300, -72.7000
-End:
-
-Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
-  42.2800, -72.7000
-  42.4200, -72.7000
-  42.4300, -72.4600
-  42.2700, -72.5200
-  42.2800, -72.7000
-End:
-
-Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   41.3700, -71.7700
   41.4500, -71.7900
   41.4800, -71.6000
@@ -908,34 +960,7 @@ Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton M
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
-  41.8200, -71.1900
-  42.0200, -70.9700
-  41.9400, -70.8700
-  41.7700, -71.1000
-  41.8200, -71.1900
-End:
-
-Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
-  41.3400, -71.8900
-  41.4400, -71.8800
-  41.4600, -71.7700
-  41.3500, -71.7400
-  41.3400, -71.8900
-End:
-
-Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 12:53AM EST by NWS Boston/Norton MA\nExpires: 2026-12-24 20:00 Z\n...The Flood Warning is extended for the following rivers in\nMassachusetts...Connecticut...Rhode Island...\n\nConnecticut River At Montague affecting Hampshire and Franklin\nCounties.\n\nConnecticut River At Northampton affecting Hampshire and Hampden\nCounties.\n\nConnecticut River At Thompsonville affecting Hartford and Hampden\nCounties.\n\nConnecticut River At Hartford affecting Hartford and Middlesex\nCounties.\n\nPawtuxet River At Cranston affecting Providence and Kent Counties.\n\nPawcatuck River At Westerly affecting New London and Washington\nCounties.\n\nPawcatuck River At Wood River Junction affecting Washington Count... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
-  41.4300, -71.7600
-  41.6000, -71.7400
-  41.6000, -71.6300
-  41.4400, -71.6400
-  41.4300, -71.7600
-End:
-
-Color: 0 200 0
-Line: 2,,"Flood Warning issued December 24 at 12:21AM EST until December 28 at 3:00PM EST by NWS Indianapolis IN\nExpires: 2026-12-24 19:00 Z\n...The Flood Warning is extended for the following rivers in\nIndiana...\n\nEast Fork White River at Seymour.\n\n.Widespread rainfall between 1.5 to 2.5 inches will cause rises along\nportions of the East Fork White River, and push the river at Seymour\ninto minor flood stage by Thursday morning.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...East Fork White River at Seymour.\n\n* WHEN...From this morning to Monday afternoon.\n\n* IMPACTS...At 15.0 feet, Lowland agricultural flooding in progress.\nCounty Road 725 N near Rockford floods.  Indiana 258 east of\nCortland may flood. On December 8 2014 about an inch of water\nf... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 24 at 12:21AM EST until December 28 at 3:00PM EST by NWS Indianapolis IN\nExpires: 2026-12-24 19:00 Z\n...The Flood Warning is extended for the following rivers in\nIndiana...\n\nEast Fork White River at Seymour.\n\n.Widespread rainfall between 1.5 to 2.5 inches will cause rises along\nportions of the East Fork White River, and push the river at Seymour\ninto minor flood stage by Thursday morning.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...East Fork White River at Seymour.\n\n* WHEN...From this morning to Monday afternoon.\n\n* IMPACTS...At 15.0 feet, Lowland agricultural flooding in progress.\nCounty Road 725 N near Rockford floods.  Indiana 258 east of\nCortland may flood. On December 8 2014 about an inch of water\nf... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   39.0500, -85.8300
   38.8600, -85.9900
   38.7700, -86.1300
@@ -946,7 +971,7 @@ Line: 2,,"Flood Warning issued December 24 at 12:21AM EST until December 28 at 3
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 11:28PM EST until December 26 at 7:00AM EST by NWS Greenville-Spartanburg SC\nExpires: 2026-12-24 18:15 Z\n...The Flood Warning continues for the following rivers in North\nCarolina...\n\nFrench Broad River at Grove Bridge Rd in Blantyre affecting\nHenderson and Transylvania Counties.\n\n.Storm-total rainfall of 2.5-4 inches occurred since midnight\nWednesday in the upper French Broad River watershed stretching from\nthe Tanasee Ridge in western Transylvania County to the Mud Creek\nheadwaters near Crab Creek in western Henderson County.  This has\nproduced significant rises along the upper French Broad River from\nRosman to Brevard, Etowah, Horse Shoe, and Avery Creek, with\nout-of-bank, nuisance flood conditions currently de... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 11:28PM EST until December 26 at 7:00AM EST by NWS Greenville-Spartanburg SC\nExpires: 2026-12-24 18:15 Z\n...The Flood Warning continues for the following rivers in North\nCarolina...\n\nFrench Broad River at Grove Bridge Rd in Blantyre affecting\nHenderson and Transylvania Counties.\n\n.Storm-total rainfall of 2.5-4 inches occurred since midnight\nWednesday in the upper French Broad River watershed stretching from\nthe Tanasee Ridge in western Transylvania County to the Mud Creek\nheadwaters near Crab Creek in western Henderson County.  This has\nproduced significant rises along the upper French Broad River from\nRosman to Brevard, Etowah, Horse Shoe, and Avery Creek, with\nout-of-bank, nuisance flood conditions currently de... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   35.3800, -82.5700
   35.3700, -82.5000
   35.2900, -82.5400
@@ -957,7 +982,7 @@ Line: 2,,"Flood Warning issued December 23 at 11:28PM EST until December 26 at 7
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 11:26PM EST until December 24 at 1:00PM EST by NWS Indianapolis IN\nExpires: 2026-12-24 16:30 Z\n...The National Weather Service in Indianapolis has issued a Flood\nWarning for the following rivers in Indiana...\n\nMississinewa River near Ridgeville.\n\n.Heavy rainfall between 1 to 2 inches has brought the Mississinewa\nRiver at Ridgeville into minor flood stage. The river will crest\ntonight around 11.5 feet. The river will fall to below flood stage on\nThursday.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Mississinewa River near Ridgeville.\n\n* WHEN...From this evening to Thursday afternoon.\n\n* IMPACTS...At 11.5 feet, Water on the shoulder and edge of SR 1\nsouth of the juncti... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 11:26PM EST until December 24 at 1:00PM EST by NWS Indianapolis IN\nExpires: 2026-12-24 16:30 Z\n...The National Weather Service in Indianapolis has issued a Flood\nWarning for the following rivers in Indiana...\n\nMississinewa River near Ridgeville.\n\n.Heavy rainfall between 1 to 2 inches has brought the Mississinewa\nRiver at Ridgeville into minor flood stage. The river will crest\ntonight around 11.5 feet. The river will fall to below flood stage on\nThursday.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Mississinewa River near Ridgeville.\n\n* WHEN...From this evening to Thursday afternoon.\n\n* IMPACTS...At 11.5 feet, Water on the shoulder and edge of SR 1\nsouth of the juncti... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   40.2600, -84.9600
   40.2400, -85.2800
   40.3800, -85.5100
@@ -968,7 +993,7 @@ Line: 2,,"Flood Warning issued December 23 at 11:26PM EST until December 24 at 1
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 10:51PM EST until December 24 at 1:00PM EST by NWS Indianapolis IN\nExpires: 2026-12-24 16:00 Z\n...The National Weather Service in Indianapolis has issued a Flood\nWarning for the following rivers in Indiana...\n\nYoungs Creek at Amity.\n\n.Heavy rainfall between 1 to 2 inches has lead to minor flooding at\nYoungs Creek at Amity. Rainfall has ended, but a gradual rise in\nriver level is expected tonight with a crest around 7.5 feet. River\nlevels will begin dropping early Thursday morning.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Youngs Creek at Amity.\n\n* WHEN...From this evening to Thursday afternoon.\n\n* IMPACTS...At 7.0 feet, Youngs Creek at flood stage.  Most low areas... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 10:51PM EST until December 24 at 1:00PM EST by NWS Indianapolis IN\nExpires: 2026-12-24 16:00 Z\n...The National Weather Service in Indianapolis has issued a Flood\nWarning for the following rivers in Indiana...\n\nYoungs Creek at Amity.\n\n.Heavy rainfall between 1 to 2 inches has lead to minor flooding at\nYoungs Creek at Amity. Rainfall has ended, but a gradual rise in\nriver level is expected tonight with a crest around 7.5 feet. River\nlevels will begin dropping early Thursday morning.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Youngs Creek at Amity.\n\n* WHEN...From this evening to Thursday afternoon.\n\n* IMPACTS...At 7.0 feet, Youngs Creek at flood stage.  Most low areas... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   39.4500, -86.0200
   39.4300, -85.9900
   39.3800, -85.9800
@@ -979,7 +1004,7 @@ Line: 2,,"Flood Warning issued December 23 at 10:51PM EST until December 24 at 1
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 10:13PM EST until December 27 at 1:51AM EST by NWS Tallahassee FL\nExpires: 2026-12-24 15:15 Z\n...The Flood Warning continues for the following rivers in Georgia...\n\nKinchafoonee Creek near 11 E Of Dawson At Pinewood Rd In Lee County\naffecting Lee County.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Kinchafoonee Creek near 11 E Of Dawson At Pinewood Rd In\nLee County.\n\n* WHEN...From Thursday morning to late Saturday night.\n\n* IMPACTS...At 16.0 feet, Creekside Drive is flooded in numerous\nareas. Access south of Kinchafoonee Creek Road may be impossible\nabove this level. Several homes of Creekside Drive flood at this\nlevel.\n\n* ADDITIONAL DETAILS...\n- At 9:45 PM EST Wednesday the stage was 9.1 feet.\n- B... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 10:13PM EST until December 27 at 1:51AM EST by NWS Tallahassee FL\nExpires: 2026-12-24 15:15 Z\n...The Flood Warning continues for the following rivers in Georgia...\n\nKinchafoonee Creek near 11 E Of Dawson At Pinewood Rd In Lee County\naffecting Lee County.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Kinchafoonee Creek near 11 E Of Dawson At Pinewood Rd In\nLee County.\n\n* WHEN...From Thursday morning to late Saturday night.\n\n* IMPACTS...At 16.0 feet, Creekside Drive is flooded in numerous\nareas. Access south of Kinchafoonee Creek Road may be impossible\nabove this level. Several homes of Creekside Drive flood at this\nlevel.\n\n* ADDITIONAL DETAILS...\n- At 9:45 PM EST Wednesday the stage was 9.1 feet.\n- B... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   31.9200, -84.3400
   31.8000, -84.1900
   31.6200, -84.1500
@@ -990,7 +1015,7 @@ Line: 2,,"Flood Warning issued December 23 at 10:13PM EST until December 27 at 1
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 10:06PM EST by NWS Tallahassee FL\nExpires: 2026-12-24 15:15 Z\n...The National Weather Service in Tallahassee has issued a Flood\nWarning for the following rivers in Georgia...\n\nSpring Creek near Iron City (CR 16) affecting Miller, Decatur and\nSeminole Counties.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Spring Creek near Iron City (CR 16).\n\n* WHEN...From Thursday morning until further notice.\n\n* IMPACTS...At 18.0 feet, Flood waters approach homes near Yates Road\nand Smith Landing.\n\n* ADDITIONAL DETAILS...\n- At 9:00 PM EST Wednesday the stage was 10.5 feet.\n- Forecast...The river is expected to rise above flood stage late\ntomorrow morning and continue rising to a... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 10:06PM EST by NWS Tallahassee FL\nExpires: 2026-12-24 15:15 Z\n...The National Weather Service in Tallahassee has issued a Flood\nWarning for the following rivers in Georgia...\n\nSpring Creek near Iron City (CR 16) affecting Miller, Decatur and\nSeminole Counties.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Spring Creek near Iron City (CR 16).\n\n* WHEN...From Thursday morning until further notice.\n\n* IMPACTS...At 18.0 feet, Flood waters approach homes near Yates Road\nand Smith Landing.\n\n* ADDITIONAL DETAILS...\n- At 9:00 PM EST Wednesday the stage was 10.5 feet.\n- Forecast...The river is expected to rise above flood stage late\ntomorrow morning and continue rising to a... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   31.1400, -84.7400
   31.1500, -84.7100
   31.0900, -84.6900
@@ -1000,7 +1025,7 @@ Line: 2,,"Flood Warning issued December 23 at 10:06PM EST by NWS Tallahassee FL\
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 10:03PM EST by NWS Melbourne FL\nExpires: 2026-12-24 17:15 Z\n...The Flood Warning continues for the following rivers in Florida...\n\nSt Johns River Near Cocoa 9w affecting Brevard County.\n\n.Water levels on the St Johns River near Cocoa will continue a\ngradual decline as past heavy rainfall near and upstream of the point\ndrains through the basin. It will be a couple more weeks before\nlevels drop below flood stage. Any additional rainfall could slow the\ndecline or produce additional rises.\n\nFor the St. Johns River...including Cocoa 9w...Moderate flooding is\nforecast.\n\n* WHAT...Moderate flooding is occurring and moderate flooding is\nforecast.\n\n* WHERE...St Johns River near... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 10:03PM EST by NWS Melbourne FL\nExpires: 2026-12-24 17:15 Z\n...The Flood Warning continues for the following rivers in Florida...\n\nSt Johns River Near Cocoa 9w affecting Brevard County.\n\n.Water levels on the St Johns River near Cocoa will continue a\ngradual decline as past heavy rainfall near and upstream of the point\ndrains through the basin. It will be a couple more weeks before\nlevels drop below flood stage. Any additional rainfall could slow the\ndecline or produce additional rises.\n\nFor the St. Johns River...including Cocoa 9w...Moderate flooding is\nforecast.\n\n* WHAT...Moderate flooding is occurring and moderate flooding is\nforecast.\n\n* WHERE...St Johns River near... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   28.5400, -80.9900
   28.5500, -80.9000
   28.3500, -80.8000
@@ -1009,7 +1034,7 @@ Line: 2,,"Flood Warning issued December 23 at 10:03PM EST by NWS Melbourne FL\nE
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 10:02PM EST by NWS Jacksonville FL\nExpires: 2026-12-25 03:15 Z\n...The Flood Warning continues for the following rivers in Georgia...\n\nSatilla River At Atkinson affecting Brantley County.\n\nSatilla River At Waycross affecting Ware and Pierce Counties.\n\nAdditional information is available at\nhttps://water.weather.gov/wfo/JAX\n\nThe next statement will be issued Thursday evening at 1015 PM EST.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Satilla River at Atkinson.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 13.0 feet, Warners Landing, Louis Landing and\nsecondary roads around KOA campgrounds begin to flood. At 14.0\nfeet, River Rock Road b... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 10:02PM EST by NWS Jacksonville FL\nExpires: 2026-12-25 03:15 Z\n...The Flood Warning continues for the following rivers in Georgia...\n\nSatilla River At Atkinson affecting Brantley County.\n\nSatilla River At Waycross affecting Ware and Pierce Counties.\n\nAdditional information is available at\nhttps://water.weather.gov/wfo/JAX\n\nThe next statement will be issued Thursday evening at 1015 PM EST.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Satilla River at Atkinson.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 13.0 feet, Warners Landing, Louis Landing and\nsecondary roads around KOA campgrounds begin to flood. At 14.0\nfeet, River Rock Road b... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   31.2900, -81.8400
   31.1400, -81.8300
   31.1400, -81.9000
@@ -1018,7 +1043,7 @@ Line: 2,,"Flood Warning issued December 23 at 10:02PM EST by NWS Jacksonville FL
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 10:02PM EST by NWS Jacksonville FL\nExpires: 2026-12-25 03:15 Z\n...The Flood Warning continues for the following rivers in Georgia...\n\nSatilla River At Atkinson affecting Brantley County.\n\nSatilla River At Waycross affecting Ware and Pierce Counties.\n\nAdditional information is available at\nhttps://water.weather.gov/wfo/JAX\n\nThe next statement will be issued Thursday evening at 1015 PM EST.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Satilla River at Waycross.\n\n* WHEN...From Saturday morning until further notice.\n\n* IMPACTS...At 16.0 feet, Flooding of agriculture and timberlands\nbegins. On the Ware County side, the Jamestown Road Boat Ramp is\nflooded. On the Pierce/Bra... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 10:02PM EST by NWS Jacksonville FL\nExpires: 2026-12-25 03:15 Z\n...The Flood Warning continues for the following rivers in Georgia...\n\nSatilla River At Atkinson affecting Brantley County.\n\nSatilla River At Waycross affecting Ware and Pierce Counties.\n\nAdditional information is available at\nhttps://water.weather.gov/wfo/JAX\n\nThe next statement will be issued Thursday evening at 1015 PM EST.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Satilla River at Waycross.\n\n* WHEN...From Saturday morning until further notice.\n\n* IMPACTS...At 16.0 feet, Flooding of agriculture and timberlands\nbegins. On the Ware County side, the Jamestown Road Boat Ramp is\nflooded. On the Pierce/Bra... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   31.3200, -82.3700
   31.2700, -82.3400
   31.2400, -82.2900
@@ -1029,7 +1054,7 @@ Line: 2,,"Flood Warning issued December 23 at 10:02PM EST by NWS Jacksonville FL
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 9:59PM EST by NWS Melbourne FL\nExpires: 2026-12-24 17:00 Z\n...The Flood Warning continues for the following rivers in Florida...\n\nSt Johns River Near Above Lake Harney affecting Seminole County.\n\n.Water levels on the St Johns River near Geneva above Lake Harney\nremain in Major Flood Stage, and will continue a very slow decline as\npast heavy rainfall drains through the basin. It will be weeks to\nmonths before levels drop below flood stage. Any additional rainfall\ncould slow the decline or produce additional rises.\n\nFor the St. Johns River...including Above Lake Harney...Major\nflooding is forecast.\n\n* WHAT...Major flooding is occurring and major flooding is forecast.\n\n*... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 9:59PM EST by NWS Melbourne FL\nExpires: 2026-12-24 17:00 Z\n...The Flood Warning continues for the following rivers in Florida...\n\nSt Johns River Near Above Lake Harney affecting Seminole County.\n\n.Water levels on the St Johns River near Geneva above Lake Harney\nremain in Major Flood Stage, and will continue a very slow decline as\npast heavy rainfall drains through the basin. It will be weeks to\nmonths before levels drop below flood stage. Any additional rainfall\ncould slow the decline or produce additional rises.\n\nFor the St. Johns River...including Above Lake Harney...Major\nflooding is forecast.\n\n* WHAT...Major flooding is occurring and major flooding is forecast.\n\n*... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   28.7000, -81.2300
   28.7900, -81.1700
   28.7300, -81.0000
@@ -1038,7 +1063,7 @@ Line: 2,,"Flood Warning issued December 23 at 9:59PM EST by NWS Melbourne FL\nEx
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 9:56PM EST by NWS Melbourne FL\nExpires: 2026-12-24 17:00 Z\n...The Flood Warning continues for the following rivers in Florida...\n\nSt Johns River Near Sanford affecting Seminole County.\n\n.Water levels on the St Johns River near Sanford are in Major Flood\nStage, and will continue a gradual decline as past upstream heavy\nrainfall drains through the basin. It will be several more weeks\nbefore levels drop below flood stage. Any additional rainfall could\nslow the decline or produce additional rises.\n\nFor the St. Johns River...including Sanford...Major flooding is\nforecast.\n\n* WHAT...Major flooding is occurring and major flooding is forecast.\n\n* WHERE...St Johns River near S... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 9:56PM EST by NWS Melbourne FL\nExpires: 2026-12-24 17:00 Z\n...The Flood Warning continues for the following rivers in Florida...\n\nSt Johns River Near Sanford affecting Seminole County.\n\n.Water levels on the St Johns River near Sanford are in Major Flood\nStage, and will continue a gradual decline as past upstream heavy\nrainfall drains through the basin. It will be several more weeks\nbefore levels drop below flood stage. Any additional rainfall could\nslow the decline or produce additional rises.\n\nFor the St. Johns River...including Sanford...Major flooding is\nforecast.\n\n* WHAT...Major flooding is occurring and major flooding is forecast.\n\n* WHERE...St Johns River near S... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   28.7000, -81.2300
   28.9000, -81.3900
   28.9300, -81.3100
@@ -1047,7 +1072,7 @@ Line: 2,,"Flood Warning issued December 23 at 9:56PM EST by NWS Melbourne FL\nEx
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 9:51PM EST by NWS Melbourne FL\nExpires: 2026-12-24 17:00 Z\n...The Flood Warning continues for the following rivers in Florida...\n\nSt Johns River Near Deland affecting Lake and Volusia Counties.\n\n.Water levels on the St Johns River near DeLand remain in Major Flood\nStage, and will continue a slow decline as past upstream heavy\nrainfall drains through the basin. It will be weeks to months before\nwater levels drop below flood stage. Any additional rainfall could\nslow the decline or produce additional rises.\n\nFor the St. Johns River...including Deland...Major flooding is\nforecast.\n\n* WHAT...Major flooding is occurring and major flooding is forecast.\n\n* WHERE...St Johns Ri... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 9:51PM EST by NWS Melbourne FL\nExpires: 2026-12-24 17:00 Z\n...The Flood Warning continues for the following rivers in Florida...\n\nSt Johns River Near Deland affecting Lake and Volusia Counties.\n\n.Water levels on the St Johns River near DeLand remain in Major Flood\nStage, and will continue a slow decline as past upstream heavy\nrainfall drains through the basin. It will be weeks to months before\nwater levels drop below flood stage. Any additional rainfall could\nslow the decline or produce additional rises.\n\nFor the St. Johns River...including Deland...Major flooding is\nforecast.\n\n* WHAT...Major flooding is occurring and major flooding is forecast.\n\n* WHERE...St Johns Ri... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   28.9000, -81.3900
   29.0800, -81.5000
   29.1000, -81.4200
@@ -1056,7 +1081,7 @@ Line: 2,,"Flood Warning issued December 23 at 9:51PM EST by NWS Melbourne FL\nEx
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 9:48PM EST by NWS Melbourne FL\nExpires: 2026-12-24 17:15 Z\n...The Flood Warning continues for the following rivers in Florida...\n\nSt Johns River Near Astor affecting Lake and Volusia Counties.\n\n.Water levels on the St Johns River at Astor will rise slightly late\nthis week due to additional rainfall and north winds behind a strong\ncold front. Then the river will begin, again, a very slow decline\nearly next week. It will be weeks to months before levels drop below\nflood stage. Downstream wind and tidal effects, and any additional\nrainfall near or upstream of Astor, could slow the rate of decline or\nproduce additional rises.\n\nFor the St. Johns River...including Astor...M... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 9:48PM EST by NWS Melbourne FL\nExpires: 2026-12-24 17:15 Z\n...The Flood Warning continues for the following rivers in Florida...\n\nSt Johns River Near Astor affecting Lake and Volusia Counties.\n\n.Water levels on the St Johns River at Astor will rise slightly late\nthis week due to additional rainfall and north winds behind a strong\ncold front. Then the river will begin, again, a very slow decline\nearly next week. It will be weeks to months before levels drop below\nflood stage. Downstream wind and tidal effects, and any additional\nrainfall near or upstream of Astor, could slow the rate of decline or\nproduce additional rises.\n\nFor the St. Johns River...including Astor...M... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   29.0800, -81.5000
   29.3200, -81.6900
   29.3500, -81.5700
@@ -1065,7 +1090,7 @@ Line: 2,,"Flood Warning issued December 23 at 9:48PM EST by NWS Melbourne FL\nEx
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 9:42PM EST by NWS Tallahassee FL\nExpires: 2026-12-24 14:45 Z\n...The National Weather Service in Tallahassee has issued a Flood\nWarning for the following rivers in Florida...\n\nOchlockonee River near Concord (CR 12) affecting Leon and Gadsden\nCounties.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Ochlockonee River near Concord (CR 12).\n\n* WHEN...From Thursday afternoon until further notice.\n\n* ADDITIONAL DETAILS...\n- At 8:46 PM EST Wednesday the stage was 32.3 feet.\n- Forecast...The river will rise above flood stage early tomorrow\nafternoon to 36.9 feet Friday morning. It will then fall below\nflood stage early Saturday morning to 35.7 feet Saturday morning.\nIt will... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 9:42PM EST by NWS Tallahassee FL\nExpires: 2026-12-24 14:45 Z\n...The National Weather Service in Tallahassee has issued a Flood\nWarning for the following rivers in Florida...\n\nOchlockonee River near Concord (CR 12) affecting Leon and Gadsden\nCounties.\n\n* WHAT...Moderate flooding is forecast.\n\n* WHERE...Ochlockonee River near Concord (CR 12).\n\n* WHEN...From Thursday afternoon until further notice.\n\n* ADDITIONAL DETAILS...\n- At 8:46 PM EST Wednesday the stage was 32.3 feet.\n- Forecast...The river will rise above flood stage early tomorrow\nafternoon to 36.9 feet Friday morning. It will then fall below\nflood stage early Saturday morning to 35.7 feet Saturday morning.\nIt will... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   30.6800, -84.2200
   30.5600, -84.3600
   30.5800, -84.3900
@@ -1075,7 +1100,7 @@ Line: 2,,"Flood Warning issued December 23 at 9:42PM EST by NWS Tallahassee FL\n
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 9:41PM EST by NWS Tallahassee FL\nExpires: 2026-12-24 14:45 Z\n...The Flood Warning is extended for the following rivers in\nGeorgia...\n\nOchlockonee River near Thomasville (US 84) affecting Thomas and\nGrady Counties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Ochlockonee River near Thomasville (US 84).\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 21.0 feet, Egg and Butter Road North in Thomas County\nbegins to flood about 1 mile south of Dusty Trail.\n\n* ADDITIONAL DETAILS...\n- At 8:45 PM EST Wednesday the stage was 9.4 feet.\n- Bankfull stage is 9.0 feet.\n- Forecast...The river is expected to rise above flood stage late\ntomorrow morning and continue rising to a cres... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 9:41PM EST by NWS Tallahassee FL\nExpires: 2026-12-24 14:45 Z\n...The Flood Warning is extended for the following rivers in\nGeorgia...\n\nOchlockonee River near Thomasville (US 84) affecting Thomas and\nGrady Counties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Ochlockonee River near Thomasville (US 84).\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 21.0 feet, Egg and Butter Road North in Thomas County\nbegins to flood about 1 mile south of Dusty Trail.\n\n* ADDITIONAL DETAILS...\n- At 8:45 PM EST Wednesday the stage was 9.4 feet.\n- Bankfull stage is 9.0 feet.\n- Forecast...The river is expected to rise above flood stage late\ntomorrow morning and continue rising to a cres... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   31.0400, -83.8800
   30.9200, -83.9400
   30.6800, -84.2200
@@ -1086,7 +1111,7 @@ Line: 2,,"Flood Warning issued December 23 at 9:41PM EST by NWS Tallahassee FL\n
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 9:39PM EST by NWS Tallahassee FL\nExpires: 2026-12-24 14:45 Z\n...The Flood Warning is extended for the following rivers in\nGeorgia...\n\nWithlacoochee River above Valdosta (Skipper Bridge Rd) affecting\nBrooks and Lowndes Counties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Withlacoochee River above Valdosta (Skipper Bridge Rd).\n\n* WHEN...From Thursday morning until further notice.\n\n* IMPACTS...At 140.0 feet, Highway 122 east flooded near bridge.\nWater intrudes into backyards along Winding Way, Park Lane, and\nMeadowbrook Drive.\n\n* ADDITIONAL DETAILS...\n- At 8:30 PM EST Wednesday the stage was 132.4 feet.\n- Bankfull stage is 6.0 feet.\n- Forecast...The river is expected... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 9:39PM EST by NWS Tallahassee FL\nExpires: 2026-12-24 14:45 Z\n...The Flood Warning is extended for the following rivers in\nGeorgia...\n\nWithlacoochee River above Valdosta (Skipper Bridge Rd) affecting\nBrooks and Lowndes Counties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Withlacoochee River above Valdosta (Skipper Bridge Rd).\n\n* WHEN...From Thursday morning until further notice.\n\n* IMPACTS...At 140.0 feet, Highway 122 east flooded near bridge.\nWater intrudes into backyards along Winding Way, Park Lane, and\nMeadowbrook Drive.\n\n* ADDITIONAL DETAILS...\n- At 8:30 PM EST Wednesday the stage was 132.4 feet.\n- Bankfull stage is 6.0 feet.\n- Forecast...The river is expected... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   31.0000, -83.1900
   30.7900, -83.3500
   30.8400, -83.4600
@@ -1095,7 +1120,7 @@ Line: 2,,"Flood Warning issued December 23 at 9:39PM EST by NWS Tallahassee FL\n
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 9:24PM EST by NWS Northern Indiana\nExpires: 2026-12-24 20:30 Z\n...The National Weather Service in Northern Indiana has issued a\nFlood Warning for the following rivers in Ohio...\n\nTiffin River at Stryker affecting Defiance, Williams and Fulton OH\nCounties.\n\n.Rises on this river occurred as a result of recent rainfall.\n\nFor the Tiffin River...including Stryker...Minor flooding is\nforecast.\n\nDetailed river forecasts and additional information can be found at\nwww.weather.gov/iwx under Rivers and Lakes.\n\nThis statement will be updated within the next 12 to 24 hours.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Tiffin River at Stryker.\n\n* WHEN...From Thursday morning until... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 9:24PM EST by NWS Northern Indiana\nExpires: 2026-12-24 20:30 Z\n...The National Weather Service in Northern Indiana has issued a\nFlood Warning for the following rivers in Ohio...\n\nTiffin River at Stryker affecting Defiance, Williams and Fulton OH\nCounties.\n\n.Rises on this river occurred as a result of recent rainfall.\n\nFor the Tiffin River...including Stryker...Minor flooding is\nforecast.\n\nDetailed river forecasts and additional information can be found at\nwww.weather.gov/iwx under Rivers and Lakes.\n\nThis statement will be updated within the next 12 to 24 hours.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Tiffin River at Stryker.\n\n* WHEN...From Thursday morning until... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   41.3000, -84.4400
   41.4900, -84.4600
   41.5900, -84.3900
@@ -1105,7 +1130,7 @@ Line: 2,,"Flood Warning issued December 23 at 9:24PM EST by NWS Northern Indiana
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 8:47PM EST until December 28 at 4:00PM EST by NWS Charleston SC\nExpires: 2026-12-25 02:00 Z\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Ogeechee River at Midville.\n\n* WHEN...From late Thursday night to Monday afternoon.\n\n* IMPACTS...At 6.0 feet, the access road into the River Bluff\ncommunity in Midville floods. The lower portion of Johnson Road\nnear Herndon is also flooded.\n\n* ADDITIONAL DETAILS...\n- At 800 PM EST Wednesday, the stage was 3.7 feet.\n- Forecast...The river is expected to rise above flood stage early\nFriday morning to a crest of 6.7 feet early Saturday morning. It\nwill then fall below flood stage early Monday morning.\n- Flood stage is 6.0 feet.\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 8:47PM EST until December 28 at 4:00PM EST by NWS Charleston SC\nExpires: 2026-12-25 02:00 Z\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Ogeechee River at Midville.\n\n* WHEN...From late Thursday night to Monday afternoon.\n\n* IMPACTS...At 6.0 feet, the access road into the River Bluff\ncommunity in Midville floods. The lower portion of Johnson Road\nnear Herndon is also flooded.\n\n* ADDITIONAL DETAILS...\n- At 800 PM EST Wednesday, the stage was 3.7 feet.\n- Forecast...The river is expected to rise above flood stage early\nFriday morning to a crest of 6.7 feet early Saturday morning. It\nwill then fall below flood stage early Monday morning.\n- Flood stage is 6.0 feet.\nGenerated: 2026-12-24 14:15:25 UTC"
   32.7900, -82.3100
   32.8600, -82.2700
   32.8400, -82.1100
@@ -1116,7 +1141,7 @@ Line: 2,,"Flood Warning issued December 23 at 8:47PM EST until December 28 at 4:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 8:44PM EST until December 26 at 5:52AM EST by NWS Tallahassee FL\nExpires: 2026-12-24 13:45 Z\n...The Flood Warning is extended for the following rivers in\nAlabama...\n\nChoctawhatchee River near Newton (SR 134) affecting Dale County.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Choctawhatchee River near Newton (SR 134).\n\n* WHEN...From this evening to late Friday night.\n\n* IMPACTS...At 24.0 feet, Moderate flooding on the Choctawhatchee\nRiver will affect stores and apartments around highway 92 near\nClayhatchee, eight miles downstream of Newton.\n\n* ADDITIONAL DETAILS...\n- At 7:30 PM CST Wednesday the stage was 19.7 feet.\n- Bankfull stage is 19.0 feet.\n- Recent Activity...... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 8:44PM EST until December 26 at 5:52AM EST by NWS Tallahassee FL\nExpires: 2026-12-24 13:45 Z\n...The Flood Warning is extended for the following rivers in\nAlabama...\n\nChoctawhatchee River near Newton (SR 134) affecting Dale County.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Choctawhatchee River near Newton (SR 134).\n\n* WHEN...From this evening to late Friday night.\n\n* IMPACTS...At 24.0 feet, Moderate flooding on the Choctawhatchee\nRiver will affect stores and apartments around highway 92 near\nClayhatchee, eight miles downstream of Newton.\n\n* ADDITIONAL DETAILS...\n- At 7:30 PM CST Wednesday the stage was 19.7 feet.\n- Bankfull stage is 19.0 feet.\n- Recent Activity...... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   31.3300, -85.4700
   31.3200, -85.6000
   31.2000, -85.6600
@@ -1127,7 +1152,7 @@ Line: 2,,"Flood Warning issued December 23 at 8:44PM EST until December 26 at 5:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 8:43PM EST until December 28 at 8:00AM EST by NWS Tallahassee FL\nExpires: 2026-12-24 13:45 Z\n...The National Weather Service in Tallahassee has issued a Flood\nWarning for the following rivers in Alabama...\n\nChoctawhatchee River at Geneva (SR 52) affecting Geneva County.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Choctawhatchee River at Geneva (SR 52).\n\n* WHEN...From Thursday morning to Monday morning.\n\n* IMPACTS...At 30.0 feet, About 30 homes outside the levee will\nflood.\n\n* ADDITIONAL DETAILS...\n- At 6:45 PM CST Wednesday the stage was 16.9 feet.\n- Bankfull stage is 23.0 feet.\n- Forecast...The river is expected to rise above flood stage late\ntomorrow morning to a crest of 28.7 feet Friday eveni... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 8:43PM EST until December 28 at 8:00AM EST by NWS Tallahassee FL\nExpires: 2026-12-24 13:45 Z\n...The National Weather Service in Tallahassee has issued a Flood\nWarning for the following rivers in Alabama...\n\nChoctawhatchee River at Geneva (SR 52) affecting Geneva County.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Choctawhatchee River at Geneva (SR 52).\n\n* WHEN...From Thursday morning to Monday morning.\n\n* IMPACTS...At 30.0 feet, About 30 homes outside the levee will\nflood.\n\n* ADDITIONAL DETAILS...\n- At 6:45 PM CST Wednesday the stage was 16.9 feet.\n- Bankfull stage is 23.0 feet.\n- Forecast...The river is expected to rise above flood stage late\ntomorrow morning to a crest of 28.7 feet Friday eveni... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   31.2000, -85.6600
   31.1200, -85.7800
   30.9900, -85.8000
@@ -1138,7 +1163,7 @@ Line: 2,,"Flood Warning issued December 23 at 8:43PM EST until December 28 at 8:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 7:52PM EST until December 25 at 4:27PM EST by NWS Tallahassee FL\nExpires: 2026-12-24 13:00 Z\n...The Flood Warning continues for the following rivers in Florida...\n\nShoal River near Mossy Head (CR 1087) affecting Walton County.\n\n* WHAT...Minor flooding is occurring and moderate flooding is\nforecast.\n\n* WHERE...Shoal River near Mossy Head (CR 1087).\n\n* WHEN...Until Friday afternoon.\n\n* IMPACTS...At 18.0 feet, Flood waters cross Plantation Lane in\nseveral places isolating many residences. Hinote Road is flooded\nmore than one half mile south of the bridge, restricting access to\nflooded residences on Dallas Drive.\n\n* ADDITIONAL DETAILS...\n- At 1:15 PM CST Wednesday the stage was 14.2 feet.\n- Recent Activit... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 7:52PM EST until December 25 at 4:27PM EST by NWS Tallahassee FL\nExpires: 2026-12-24 13:00 Z\n...The Flood Warning continues for the following rivers in Florida...\n\nShoal River near Mossy Head (CR 1087) affecting Walton County.\n\n* WHAT...Minor flooding is occurring and moderate flooding is\nforecast.\n\n* WHERE...Shoal River near Mossy Head (CR 1087).\n\n* WHEN...Until Friday afternoon.\n\n* IMPACTS...At 18.0 feet, Flood waters cross Plantation Lane in\nseveral places isolating many residences. Hinote Road is flooded\nmore than one half mile south of the bridge, restricting access to\nflooded residences on Dallas Drive.\n\n* ADDITIONAL DETAILS...\n- At 1:15 PM CST Wednesday the stage was 14.2 feet.\n- Recent Activit... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   30.8200, -86.3900
   30.8200, -86.3000
   30.8000, -86.2000
@@ -1149,7 +1174,7 @@ Line: 2,,"Flood Warning issued December 23 at 7:52PM EST until December 25 at 4:
 End:
 
 Color: 0 200 0
-Line: 2,,"Flood Warning issued December 23 at 11:02AM EST by NWS Jacksonville FL\nExpires: 2026-12-24 16:15 Z\n...The National Weather Service in Jacksonville has issued a Flood\nWarning for the following rivers in northeast Florida and southeast\nGeorgia...\n\nSt Mary's River At Macclenny affecting Nassau, Baker and Charlton\nCounties.\n\nAdditional information is available at\nhttps://water.weather.gov/wfo/JAX\n\nThe next statement will be issued Thursday morning at 1115 AM EST.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...St Mary's River at Macclenny.\n\n* WHEN...From late Thursday night until further notice.\n\n* IMPACTS...At 12.0 feet, Minor flooding of low lying areas and\ntimber lands including some properties along St. Ma... (full details at weather.gov)\nGenerated: 2026-12-24 14:00:40 UTC"
+Line: 2,,"Flood Warning issued December 23 at 11:02AM EST by NWS Jacksonville FL\nExpires: 2026-12-24 16:15 Z\n...The National Weather Service in Jacksonville has issued a Flood\nWarning for the following rivers in northeast Florida and southeast\nGeorgia...\n\nSt Mary's River At Macclenny affecting Nassau, Baker and Charlton\nCounties.\n\nAdditional information is available at\nhttps://water.weather.gov/wfo/JAX\n\nThe next statement will be issued Thursday morning at 1115 AM EST.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...St Mary's River at Macclenny.\n\n* WHEN...From late Thursday night until further notice.\n\n* IMPACTS...At 12.0 feet, Minor flooding of low lying areas and\ntimber lands including some properties along St. Ma... (full details at weather.gov)\nGenerated: 2026-12-24 14:15:25 UTC"
   30.4100, -82.2100
   30.3800, -82.0700
   30.6200, -82.0400
