@@ -3,9 +3,50 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-24 10:55:25 UTC
+; Generated: 2026-12-24 11:00:50 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 5:47AM EST by NWS Blacksburg VA\nExpires: 2026-12-24 11:15 Z\nAt 547 AM EST, Doppler radar was tracking gusty showers along a line extending from near Broadford to near Thomas Bridge to near Whitetop. Movement was northeast at 50 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Marion... Saltville... Chilhowie... Rural Retreat... Ceres... Whitetop... and Mount Rogers National Recreation Area.\nGenerated: 2026-12-24 10:55:25 UTC"
+Line: 2,,"Special Weather Statement issued December 24 at 5:56AM EST by NWS Blacksburg VA\nExpires: 2026-12-24 11:30 Z\nAt 556 AM EST, Doppler radar was tracking gusty showers near Amonate, or near Tazewell, moving northeast at 45 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Bluefield... Tazewell... Matoaka... Pocahontas... Bramwell... Ceres... and Amonate.\nGenerated: 2026-12-24 11:00:50 UTC"
+  37.2200, -81.7100
+  37.2000, -81.6800
+  37.2100, -81.5600
+  37.2400, -81.5100
+  37.2600, -81.5000
+  37.2500, -81.4800
+  37.2700, -81.4500
+  37.2700, -81.4200
+  37.3100, -81.4000
+  37.3200, -81.3700
+  37.4200, -81.3100
+  37.4100, -81.2900
+  37.4200, -81.2800
+  37.4600, -81.3100
+  37.3900, -81.1800
+  37.2800, -81.1300
+  37.2200, -81.2800
+  37.2100, -81.2800
+  37.0700, -81.5800
+  37.2200, -81.7100
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 24 at 5:56AM EST by NWS Jacksonville FL\nExpires: 2026-12-24 11:30 Z\nAt 556 AM EST, Doppler radar was tracking a strong thunderstorm 9 miles southwest of Kingsland, moving northeast at 45 mph.  HAZARD...Landspouts and wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... St. Marys, Kingsland, Fernandina Beach, Kings Bay Base, Yulee, Dungeness, Cumberland Island and High Point.\nGenerated: 2026-12-24 11:00:50 UTC"
+  30.5400, -81.8000
+  30.7200, -81.8200
+  30.9800, -81.3800
+  30.9700, -81.3800
+  30.9500, -81.3700
+  30.9300, -81.3900
+  30.7800, -81.4200
+  30.7200, -81.4200
+  30.7200, -81.4100
+  30.7100, -81.4100
+  30.7000, -81.4000
+  30.6800, -81.4100
+  30.5400, -81.8000
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 24 at 5:47AM EST by NWS Blacksburg VA\nExpires: 2026-12-24 11:15 Z\nAt 547 AM EST, Doppler radar was tracking gusty showers along a line extending from near Broadford to near Thomas Bridge to near Whitetop. Movement was northeast at 50 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Marion... Saltville... Chilhowie... Rural Retreat... Ceres... Whitetop... and Mount Rogers National Recreation Area.\nGenerated: 2026-12-24 11:00:50 UTC"
   37.1800, -81.3500
   36.9900, -81.2400
   36.7800, -81.2900
@@ -23,7 +64,7 @@ Line: 2,,"Special Weather Statement issued December 24 at 5:47AM EST by NWS Blac
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 5:42AM EST by NWS Jacksonville FL\nExpires: 2026-12-24 11:15 Z\nAt 542 AM EST, Doppler radar was tracking a strong thunderstorm 6 miles northeast of Kings Bay Base, moving northeast at 40 mph.  HAZARD...Landspouts and wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Brunswick, Jekyll Island, High Point and Cumberland Island.\nGenerated: 2026-12-24 10:55:25 UTC"
+Line: 2,,"Special Weather Statement issued December 24 at 5:42AM EST by NWS Jacksonville FL\nExpires: 2026-12-24 11:15 Z\nAt 542 AM EST, Doppler radar was tracking a strong thunderstorm 6 miles northeast of Kings Bay Base, moving northeast at 40 mph.  HAZARD...Landspouts and wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Brunswick, Jekyll Island, High Point and Cumberland Island.\nGenerated: 2026-12-24 11:00:50 UTC"
   30.8200, -81.4700
   30.8800, -81.5900
   31.1400, -81.4300
@@ -41,7 +82,7 @@ Line: 2,,"Special Weather Statement issued December 24 at 5:42AM EST by NWS Jack
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 5:35AM EST by NWS Newport/Morehead City NC\nExpires: 2026-12-24 11:15 Z\nAt 535 AM EST, Doppler radar was tracking a strong thunderstorm 9 miles southwest of Cape Lookout Lighthouse, or 12 miles south of Harkers Island, moving north at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Harkers Island, Straits, Sealevel, Marshallberg, Smyrna, Davis, Williston, Otway, Open Grounds Farm, Stacy, Cape Lookout Lighthouse, and Gloucester.\nGenerated: 2026-12-24 10:55:25 UTC"
+Line: 2,,"Special Weather Statement issued December 24 at 5:35AM EST by NWS Newport/Morehead City NC\nExpires: 2026-12-24 11:15 Z\nAt 535 AM EST, Doppler radar was tracking a strong thunderstorm 9 miles southwest of Cape Lookout Lighthouse, or 12 miles south of Harkers Island, moving north at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Harkers Island, Straits, Sealevel, Marshallberg, Smyrna, Davis, Williston, Otway, Open Grounds Farm, Stacy, Cape Lookout Lighthouse, and Gloucester.\nGenerated: 2026-12-24 11:00:50 UTC"
   34.5000, -76.7100
   34.9200, -76.5300
   34.8600, -76.2600
