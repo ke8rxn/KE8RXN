@@ -3,9 +3,9 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-24 17:25:20 UTC
+; Generated: 2026-12-24 17:30:23 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 12:24PM EST by NWS Melbourne FL\nExpires: 2026-12-24 18:00 Z\nAt 1224 PM EST, Doppler radar was tracking a strong thunderstorm near Avalon Park, moving northeast at 45 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Orlando, Kissimmee, Titusville, Oviedo, and Wedgefield.\nGenerated: 2026-12-24 17:25:20 UTC"
+Line: 2,,"Special Weather Statement issued December 24 at 12:24PM EST by NWS Melbourne FL\nExpires: 2026-12-24 18:00 Z\nAt 1224 PM EST, Doppler radar was tracking a strong thunderstorm near Avalon Park, moving northeast at 45 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Orlando, Kissimmee, Titusville, Oviedo, and Wedgefield.\nGenerated: 2026-12-24 17:30:23 UTC"
   28.8800, -80.9900
   28.8100, -80.9100
   28.7900, -80.9000
@@ -17,7 +17,7 @@ Line: 2,,"Special Weather Statement issued December 24 at 12:24PM EST by NWS Mel
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 12:16PM EST by NWS Tampa Bay Ruskin FL\nExpires: 2026-12-24 17:45 Z\nAt 1216 PM EST, Doppler radar was tracking a strong thunderstorm near Lake Placid, moving northeast at 35 mph.  HAZARD...Landspouts and wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Lake Placid, Sebring Regional Airport, Sylvan Shores, Lake Josephine, Lorida and Placid Lakes.\nGenerated: 2026-12-24 17:25:20 UTC"
+Line: 2,,"Special Weather Statement issued December 24 at 12:16PM EST by NWS Tampa Bay Ruskin FL\nExpires: 2026-12-24 17:45 Z\nAt 1216 PM EST, Doppler radar was tracking a strong thunderstorm near Lake Placid, moving northeast at 35 mph.  HAZARD...Landspouts and wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Lake Placid, Sebring Regional Airport, Sylvan Shores, Lake Josephine, Lorida and Placid Lakes.\nGenerated: 2026-12-24 17:30:23 UTC"
   27.2400, -81.4300
   27.2900, -81.5200
   27.5300, -81.4100
@@ -27,21 +27,7 @@ Line: 2,,"Special Weather Statement issued December 24 at 12:16PM EST by NWS Tam
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 12:01PM EST by NWS Jacksonville FL\nExpires: 2026-12-24 17:30 Z\nAt 1201 PM EST, Doppler radar was tracking a line of strong thunderstorms extending from near Citra to near San Pablo, moving northeast at 45 mph.  HAZARD...Landspouts and wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Jacksonville, Palatka, Orange Park, Green Cove Springs, Interlachen, Keystone Heights, Middleburg, Fruit Cove, Mandarin and Melrose.\nGenerated: 2026-12-24 17:25:20 UTC"
-  29.9900, -81.2900
-  29.2300, -82.1900
-  29.4300, -82.2700
-  29.9600, -82.0300
-  30.4700, -81.7400
-  30.4100, -81.4400
-  30.3400, -81.3700
-  30.2800, -81.3600
-  30.2600, -81.3400
-  29.9900, -81.2900
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 11:53AM EST by NWS Binghamton NY\nExpires: 2026-12-24 17:45 Z\nAt 1153 AM EST, Doppler radar was tracking gusty showers along a line extending from near Romulus to Monterey. Movement was northeast at 40 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Onondaga, Syracuse, Ithaca, Auburn, Seneca Falls, Solvay, Waterloo, Hector, Romulus, and Fayette.\nGenerated: 2026-12-24 17:25:20 UTC"
+Line: 2,,"Special Weather Statement issued December 24 at 11:53AM EST by NWS Binghamton NY\nExpires: 2026-12-24 17:45 Z\nAt 1153 AM EST, Doppler radar was tracking gusty showers along a line extending from near Romulus to Monterey. Movement was northeast at 40 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Onondaga, Syracuse, Ithaca, Auburn, Seneca Falls, Solvay, Waterloo, Hector, Romulus, and Fayette.\nGenerated: 2026-12-24 17:30:23 UTC"
   42.8900, -76.9100
   43.1300, -76.0800
   42.5200, -76.3000
@@ -52,7 +38,7 @@ Line: 2,,"Special Weather Statement issued December 24 at 11:53AM EST by NWS Bin
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 10:13AM CST by NWS Mobile AL\nExpires: 2026-12-24 17:45 Z\nAt 1013 AM CST, a few patches of sleet and snow are mixing in with light rain across portions of south central and extreme southwest Alabama as well as the western Florida panhandle. No accumulation will occur.  Locations impacted include... Pensacola, Ferry Pass, Brent, West Pensacola, Wright, Fort Walton Beach, Ensley, Daphne, Warrington, Crestview, Fairhope, Niceville, Gonzalez, Destin, Andalusia, Eglin AFB, Bay Minette, Atmore, Foley and Pace.\nGenerated: 2026-12-24 17:25:20 UTC"
+Line: 2,,"Special Weather Statement issued December 24 at 10:13AM CST by NWS Mobile AL\nExpires: 2026-12-24 17:45 Z\nAt 1013 AM CST, a few patches of sleet and snow are mixing in with light rain across portions of south central and extreme southwest Alabama as well as the western Florida panhandle. No accumulation will occur.  Locations impacted include... Pensacola, Ferry Pass, Brent, West Pensacola, Wright, Fort Walton Beach, Ensley, Daphne, Warrington, Crestview, Fairhope, Niceville, Gonzalez, Destin, Andalusia, Eglin AFB, Bay Minette, Atmore, Foley and Pace.\nGenerated: 2026-12-24 17:30:23 UTC"
   30.2400, -88.1200
   32.2200, -87.4000
   32.0500, -87.1700
