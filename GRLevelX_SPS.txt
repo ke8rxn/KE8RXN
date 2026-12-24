@@ -3,9 +3,26 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-24 22:25:22 UTC
+; Generated: 2026-12-24 22:30:40 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 4:53PM EST by NWS Burlington VT\nExpires: 2026-12-24 22:45 Z\nAt 453 PM EST, Observations showed a line of very gusty showers moving across northern New York at 4:50 PM this evening. Emergency management reports additional power outages and trees down with these gusty showers.  HAZARD...Wind gusts of 50 to 55 mph.  SOURCE...At 4:35 PM the Malone Mesonet gusted to 50 mph.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Additional scattered power outages are possible.  Locations impacted include... Burke Village, Chateaugay Village, Malone Village, Adirondack Regional Airport, Dannemora, Brushton, Bellmont, Franklin, Duane, Malone, Brighton, Chateaugay, Burke, Ellenburg, Saranac, St Armand, Clinton, Constable and Brandon.\nGenerated: 2026-12-24 22:25:22 UTC"
+Line: 2,,"Special Weather Statement issued December 24 at 5:29PM EST by NWS Tampa Bay Ruskin FL\nExpires: 2026-12-24 23:00 Z\nAt 529 PM EST, Doppler radar was tracking a strong thunderstorm 10 miles west of Manasota Key, moving northeast at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... North Port, Venice, Englewood, Manasota Key, Warm Mineral Springs, El Jobean, Gulf Cove, Murdock, Venice Gardens, South Venice, Nokomis, Hidden River, Grove City and Palm Island.\nGenerated: 2026-12-24 22:30:40 UTC"
+  27.1000, -82.4700
+  27.3200, -82.2300
+  27.1200, -82.0600
+  27.0600, -82.0600
+  26.8800, -82.3400
+  26.8900, -82.3400
+  26.9000, -82.3500
+  26.9300, -82.3700
+  26.9300, -82.3900
+  26.9400, -82.3900
+  27.0500, -82.4500
+  27.1000, -82.4600
+  27.1000, -82.4700
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 24 at 4:53PM EST by NWS Burlington VT\nExpires: 2026-12-24 22:45 Z\nAt 453 PM EST, Observations showed a line of very gusty showers moving across northern New York at 4:50 PM this evening. Emergency management reports additional power outages and trees down with these gusty showers.  HAZARD...Wind gusts of 50 to 55 mph.  SOURCE...At 4:35 PM the Malone Mesonet gusted to 50 mph.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Additional scattered power outages are possible.  Locations impacted include... Burke Village, Chateaugay Village, Malone Village, Adirondack Regional Airport, Dannemora, Brushton, Bellmont, Franklin, Duane, Malone, Brighton, Chateaugay, Burke, Ellenburg, Saranac, St Armand, Clinton, Constable and Brandon.\nGenerated: 2026-12-24 22:30:40 UTC"
   44.3900, -74.5600
   44.9900, -74.5500
   45.0000, -74.4500
@@ -16,23 +33,4 @@ Line: 2,,"Special Weather Statement issued December 24 at 4:53PM EST by NWS Burl
   44.4000, -73.6300
   44.3300, -74.5500
   44.3900, -74.5600
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 4:45PM EST by NWS Tampa Bay Ruskin FL\nExpires: 2026-12-24 22:30 Z\nAt 445 PM EST, Doppler radar was tracking a line of strong thunderstorms extending from near Fish Hawk to 9 miles southwest of Gulf Gate Estates, or extending from near Fish Hawk to 9 miles south of Siesta Key, moving northeast at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Lakeland, North Port, Sarasota, Plant City, Winter Haven, Venice, Bartow, Auburndale, Wauchula, Fish Hawk, Brandon, Siesta Key, Englewood, Ona, Myakka City, Medulla, Lakeland Linder Airport and Lakewood Ranch.\nGenerated: 2026-12-24 22:25:22 UTC"
-  27.3000, -82.5700
-  27.5200, -82.2800
-  28.0000, -82.2800
-  28.3500, -81.7700
-  28.3500, -81.7400
-  27.4200, -81.7700
-  26.9400, -82.3700
-  26.9500, -82.3700
-  26.9400, -82.3800
-  26.9300, -82.3800
-  27.1000, -82.4600
-  27.1000, -82.4900
-  27.1900, -82.5200
-  27.2400, -82.5600
-  27.3000, -82.5700
 End:
