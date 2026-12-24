@@ -3,15 +3,16 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-24 13:10:41 UTC
+; Generated: 2026-12-24 13:15:30 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 7:33AM EST by NWS Jacksonville FL\nExpires: 2026-12-24 13:15 Z\nAt 733 AM EST, Doppler radar was tracking a line of strong thunderstorms extending from 6 miles southwest of Woodbine to near St. George, moving northeast at 35 mph.  HAZARD...Landspouts and wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... St. Marys, Kingsland, Brunswick, St. Simons Island, Hilliard, Folkston, Woodbine, Callahan and Kings Bay Base.\nGenerated: 2026-12-24 13:10:41 UTC"
-  30.3600, -82.3100
-  30.8100, -82.0400
-  31.2500, -81.2800
-  31.1800, -81.2900
+Line: 2,,"Special Weather Statement issued December 24 at 8:14AM EST by NWS Jacksonville FL\nExpires: 2026-12-24 14:00 Z\nAt 814 AM EST, Doppler radar was tracking a line of strong thunderstorms extending from 8 miles southwest of Jekyll Island to near Callahan, moving east at 30 mph.  HAZARD...Waterspouts and wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Waterspouts can easily overturn boats and create locally hazardous waters. Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Jacksonville, St. Marys, Kingsland, Brunswick, St. Simons Island, Fernandina Beach, Callahan, Kings Bay Base and Jacksonville International Arpt.\nGenerated: 2026-12-24 13:15:30 UTC"
+  30.2500, -82.1700
+  31.0800, -81.6000
+  31.2000, -81.2500
+  31.1800, -81.2600
+  31.1800, -81.3000
   31.1500, -81.3300
-  31.1200, -81.3300
+  31.1100, -81.3300
   31.0900, -81.3900
   31.0300, -81.3900
   31.0000, -81.3800
@@ -19,7 +20,33 @@ Line: 2,,"Special Weather Statement issued December 24 at 7:33AM EST by NWS Jack
   30.9500, -81.3700
   30.9300, -81.3900
   30.7800, -81.4200
-  30.7400, -81.4200
-  30.3200, -81.9900
-  30.3600, -82.3100
+  30.7200, -81.4200
+  30.7000, -81.4000
+  30.5200, -81.4200
+  30.4900, -81.3900
+  30.4400, -81.3900
+  30.2500, -82.1700
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 24 at 8:10AM EST by NWS Raleigh NC\nExpires: 2026-12-24 14:00 Z\nAt 810 AM EST, Doppler radar was tracking a strong thunderstorm 7 miles southwest of Raeford, moving northeast at 65 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Fayetteville, Sanford, Clinton, Raeford, Lillington, Fort Bragg, Dunn, Angier, Benson, Godwin, Pope AAF, Antioch, Hope Mills, Spring Lake, Erwin, Eastover, Coats and Broadway.\nGenerated: 2026-12-24 13:15:30 UTC"
+  34.9500, -79.5600
+  35.0300, -79.5000
+  35.0400, -79.4600
+  35.0500, -79.4700
+  35.5400, -79.0900
+  35.5200, -78.9700
+  35.5400, -78.9600
+  35.5200, -78.5500
+  35.0000, -78.3000
+  34.8500, -78.7200
+  34.8300, -78.9000
+  34.9000, -78.9400
+  34.9500, -79.0300
+  34.8300, -79.1900
+  34.8400, -79.3500
+  34.8200, -79.3600
+  34.7700, -79.3300
+  34.7400, -79.3600
+  34.9500, -79.5600
 End:
