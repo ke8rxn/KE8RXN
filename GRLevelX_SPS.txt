@@ -3,9 +3,43 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-24 02:50:34 UTC
+; Generated: 2026-12-24 02:55:21 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 9:38PM EST by NWS Jacksonville FL\nExpires: 2026-12-24 03:45 Z\nAt 938 PM EST, Doppler radar was tracking a strong thunderstorm near Willacoochee, moving northeast at 40 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Douglas, Hazlehurst, Broxton, Ambrose, Graham, Plant Hatch, Snipesville, West Green and Denton.\nGenerated: 2026-12-24 02:50:34 UTC"
+Line: 2,,"Special Weather Statement issued December 23 at 9:53PM EST by NWS Raleigh NC\nExpires: 2026-12-24 03:30 Z\nAt 953 PM EST, Doppler radar was tracking showers with heavy rain and gusty wind.  HAZARD...Rainfall up to an inch in 30 minutes. Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Minor flooding of urban or low lying areas. In addition, gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Clinton, Mount Olive, Harrells, Roseboro, Garland, Turkey, Ivanhoe, Bushy Lake Natural Area and Brogden.\nGenerated: 2026-12-24 02:55:21 UTC"
+  34.8500, -78.7200
+  35.0300, -78.4600
+  35.1700, -78.3000
+  35.3000, -78.0900
+  35.3400, -77.9700
+  35.3300, -77.9600
+  35.2800, -77.9400
+  35.1700, -77.9500
+  35.1900, -78.0200
+  35.1800, -78.0800
+  35.1900, -78.1600
+  34.9000, -78.1500
+  34.7400, -78.2000
+  34.7100, -78.1300
+  34.7200, -78.1100
+  34.7100, -78.1100
+  34.5500, -78.2500
+  34.6100, -78.3100
+  34.6700, -78.3300
+  34.8600, -78.5000
+  34.8500, -78.7200
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 23 at 9:52PM EST by NWS Newport/Morehead City NC\nExpires: 2026-12-24 03:15 Z\nAt 952 PM EST, Doppler radar was tracking a strong thunderstorm over Jacksonville, moving northeast at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Jacksonville, New River Station, Half Moon, Pumpkin Center, Maysville, Kellum, Belgrade, Richlands South, Deppe, and Loco VFD.\nGenerated: 2026-12-24 02:55:21 UTC"
+  34.6800, -77.4100
+  34.7200, -77.5200
+  35.0500, -77.4600
+  34.9600, -77.1600
+  34.6800, -77.4100
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 23 at 9:38PM EST by NWS Jacksonville FL\nExpires: 2026-12-24 03:45 Z\nAt 938 PM EST, Doppler radar was tracking a strong thunderstorm near Willacoochee, moving northeast at 40 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Douglas, Hazlehurst, Broxton, Ambrose, Graham, Plant Hatch, Snipesville, West Green and Denton.\nGenerated: 2026-12-24 02:55:21 UTC"
   31.4800, -83.1100
   31.5700, -83.0600
   31.9200, -82.6700
@@ -25,7 +59,7 @@ Line: 2,,"Special Weather Statement issued December 23 at 9:38PM EST by NWS Jack
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 9:35PM EST by NWS Raleigh NC\nExpires: 2026-12-24 03:30 Z\nAt 935 PM EST, Doppler radar was tracking a line of strong thunderstorms extending from 7 miles south of Bailey to 14 miles east of Fremont, or extending from 19 miles northeast of Smithfield to 17 miles northeast of Goldsboro, moving northeast at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Rocky Mount, Tarboro, Nashville, Wilson, Elm City, Dortches, Red Oak, Princeville, Sharpsburg, Pinetops, Kenly, Lucama, Stantonsburg, Black Creek, Whitakers, Macclesfield, Saratoga, Conetoe and Sims.\nGenerated: 2026-12-24 02:50:34 UTC"
+Line: 2,,"Special Weather Statement issued December 23 at 9:35PM EST by NWS Raleigh NC\nExpires: 2026-12-24 03:30 Z\nAt 935 PM EST, Doppler radar was tracking a line of strong thunderstorms extending from 7 miles south of Bailey to 14 miles east of Fremont, or extending from 19 miles northeast of Smithfield to 17 miles northeast of Goldsboro, moving northeast at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Rocky Mount, Tarboro, Nashville, Wilson, Elm City, Dortches, Red Oak, Princeville, Sharpsburg, Pinetops, Kenly, Lucama, Stantonsburg, Black Creek, Whitakers, Macclesfield, Saratoga, Conetoe and Sims.\nGenerated: 2026-12-24 02:55:21 UTC"
   35.6700, -78.1500
   36.1900, -77.9300
   36.1400, -77.8900
@@ -50,7 +84,7 @@ Line: 2,,"Special Weather Statement issued December 23 at 9:35PM EST by NWS Rale
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 23 at 9:17PM EST by NWS Grand Rapids MI\nExpires: 2026-12-24 03:15 Z\nAt 917 PM EST, Doppler radar and surface observations indicated a line of gusty showers extending from 17 miles southwest of Silver Lake SP to 5 miles northwest of Hartford, or extending from 23 miles southwest of Hart to 10 miles south of South Haven, moving northeast at 45 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Weather station reported. Benton Harbor and St Joseph have reported gusts to 45 mph.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Muskegon, Holland, Grand Haven, Allegan, South Haven, Paw Paw, Hart, Shelby, Muskegon Heights, Hudsonville, Zeeland, Coopersville, Wayland, Otsego, Roosevelt Park, Plainwell and North Muskegon.\nGenerated: 2026-12-24 02:50:34 UTC"
+Line: 2,,"Special Weather Statement issued December 23 at 9:17PM EST by NWS Grand Rapids MI\nExpires: 2026-12-24 03:15 Z\nAt 917 PM EST, Doppler radar and surface observations indicated a line of gusty showers extending from 17 miles southwest of Silver Lake SP to 5 miles northwest of Hartford, or extending from 23 miles southwest of Hart to 10 miles south of South Haven, moving northeast at 45 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Weather station reported. Benton Harbor and St Joseph have reported gusts to 45 mph.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Muskegon, Holland, Grand Haven, Allegan, South Haven, Paw Paw, Hart, Shelby, Muskegon Heights, Hudsonville, Zeeland, Coopersville, Wayland, Otsego, Roosevelt Park, Plainwell and North Muskegon.\nGenerated: 2026-12-24 02:55:21 UTC"
   43.6300, -86.5400
   43.8200, -86.4300
   43.8200, -86.0400
