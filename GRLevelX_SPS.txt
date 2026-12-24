@@ -3,9 +3,34 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-24 11:25:19 UTC
+; Generated: 2026-12-24 11:30:21 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 6:12AM EST by NWS Jacksonville FL\nExpires: 2026-12-24 11:45 Z\nAt 612 AM EST, Doppler radar was tracking a strong thunderstorm 9 miles northwest of Bell, moving northeast at 20 mph.  HAZARD...Landspouts and wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Lake City, Bell, Ichetucknee Spring, Columbia, High Springs, Fort White, Providence, Watertown, Five Points and Obrien.\nGenerated: 2026-12-24 11:25:19 UTC"
+Line: 2,,"Special Weather Statement issued December 24 at 6:26AM EST by NWS State College PA\nExpires: 2026-12-24 12:00 Z\nAt 626 AM EST, Doppler radar was tracking a line of showers extending from Donegal to Ursina, moving northeast at 50 mph.  HAZARD...Wind gusts up to 50 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Ursina, Somerset, Acosta, Friedens, Boswell, Jerome, Westmont, Southmont, Johnstown, Davidsville, Dale, Daisytown, Belmont, East Conemaugh, Geistown, Paint, Scalp Level, Windber and Central City.  This includes Interstate 76, The Pennsylvania Turnpike, between mile markers 100 and 117, and US Route 30 west of Somerset.\nGenerated: 2026-12-24 11:30:21 UTC"
+  40.3400, -79.0100
+  40.5000, -78.9100
+  40.1600, -78.7300
+  39.7200, -79.3000
+  39.7200, -79.3900
+  39.7400, -79.4100
+  39.7700, -79.3800
+  39.7800, -79.3900
+  39.7900, -79.3500
+  39.7900, -79.3700
+  39.8200, -79.3700
+  39.8500, -79.4200
+  39.9000, -79.4000
+  40.0900, -79.2600
+  40.1200, -79.2100
+  40.1100, -79.1900
+  40.1300, -79.1700
+  40.1600, -79.1600
+  40.1600, -79.1400
+  40.1800, -79.1400
+  40.3400, -79.0100
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 24 at 6:12AM EST by NWS Jacksonville FL\nExpires: 2026-12-24 11:45 Z\nAt 612 AM EST, Doppler radar was tracking a strong thunderstorm 9 miles northwest of Bell, moving northeast at 20 mph.  HAZARD...Landspouts and wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Lake City, Bell, Ichetucknee Spring, Columbia, High Springs, Fort White, Providence, Watertown, Five Points and Obrien.\nGenerated: 2026-12-24 11:30:21 UTC"
   30.0100, -82.9800
   30.1000, -82.9500
   30.3900, -82.6200
@@ -27,45 +52,4 @@ Line: 2,,"Special Weather Statement issued December 24 at 6:12AM EST by NWS Jack
   29.8900, -82.9200
   29.9500, -82.9300
   30.0100, -82.9800
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 5:56AM EST by NWS Blacksburg VA\nExpires: 2026-12-24 11:30 Z\nAt 556 AM EST, Doppler radar was tracking gusty showers near Amonate, or near Tazewell, moving northeast at 45 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Bluefield... Tazewell... Matoaka... Pocahontas... Bramwell... Ceres... and Amonate.\nGenerated: 2026-12-24 11:25:19 UTC"
-  37.2200, -81.7100
-  37.2000, -81.6800
-  37.2100, -81.5600
-  37.2400, -81.5100
-  37.2600, -81.5000
-  37.2500, -81.4800
-  37.2700, -81.4500
-  37.2700, -81.4200
-  37.3100, -81.4000
-  37.3200, -81.3700
-  37.4200, -81.3100
-  37.4100, -81.2900
-  37.4200, -81.2800
-  37.4600, -81.3100
-  37.3900, -81.1800
-  37.2800, -81.1300
-  37.2200, -81.2800
-  37.2100, -81.2800
-  37.0700, -81.5800
-  37.2200, -81.7100
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 24 at 5:56AM EST by NWS Jacksonville FL\nExpires: 2026-12-24 11:30 Z\nAt 556 AM EST, Doppler radar was tracking a strong thunderstorm 9 miles southwest of Kingsland, moving northeast at 45 mph.  HAZARD...Landspouts and wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... St. Marys, Kingsland, Fernandina Beach, Kings Bay Base, Yulee, Dungeness, Cumberland Island and High Point.\nGenerated: 2026-12-24 11:25:19 UTC"
-  30.5400, -81.8000
-  30.7200, -81.8200
-  30.9800, -81.3800
-  30.9700, -81.3800
-  30.9500, -81.3700
-  30.9300, -81.3900
-  30.7800, -81.4200
-  30.7200, -81.4200
-  30.7200, -81.4100
-  30.7100, -81.4100
-  30.7000, -81.4000
-  30.6800, -81.4100
-  30.5400, -81.8000
 End:
