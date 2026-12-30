@@ -3,9 +3,21 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-30 21:00:33 UTC
+; Generated: 2026-12-30 21:05:17 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 30 at 12:55PM PST by NWS Eureka CA\nExpires: 2026-12-30 21:30 Z\nAt 1255 PM PST, Doppler radar was tracking a strong thunderstorm near Eureka, moving northeast at 45 mph.  HAZARD...Pea size hail and wind gusts up to 30 mph.  SOURCE...Radar indicated.  IMPACT...Roads may become slick.  Locations impacted include... Eureka, Arcata, McKinleyville, Westhaven-Moonstone, Blue Lake, Freshwater, Myrtletown, Fieldbrook, Arcata Arpt, Samoa, Cutten, Bayview, Pine Hills and Humboldt Hill.\nGenerated: 2026-12-30 21:00:33 UTC"
+Line: 2,,"Special Weather Statement issued December 30 at 1:00PM PST by NWS Hanford CA\nExpires: 2026-12-30 21:45 Z\nAt 100 PM PST, Doppler radar was tracking a line of showers extending from 17 miles west of Bootjack to near Chowchilla, or extending from 21 miles northeast of Merced to 16 miles southeast of Merced, moving east at 40 mph.  HAZARD...Wind gusts up to 40 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Merced, Atwater, Chowchilla, Winton, Planada, Le Grand, Lake McClure and Catheys Valley.\nGenerated: 2026-12-30 21:05:17 UTC"
+  37.1500, -120.7100
+  37.2800, -120.6600
+  37.5500, -120.6000
+  37.6100, -120.4500
+  37.6100, -120.0500
+  37.1100, -120.2300
+  37.0500, -120.3700
+  37.1500, -120.7100
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 30 at 12:55PM PST by NWS Eureka CA\nExpires: 2026-12-30 21:30 Z\nAt 1255 PM PST, Doppler radar was tracking a strong thunderstorm near Eureka, moving northeast at 45 mph.  HAZARD...Pea size hail and wind gusts up to 30 mph.  SOURCE...Radar indicated.  IMPACT...Roads may become slick.  Locations impacted include... Eureka, Arcata, McKinleyville, Westhaven-Moonstone, Blue Lake, Freshwater, Myrtletown, Fieldbrook, Arcata Arpt, Samoa, Cutten, Bayview, Pine Hills and Humboldt Hill.\nGenerated: 2026-12-30 21:05:17 UTC"
   40.6800, -124.1500
   40.7200, -124.2200
   40.8000, -124.1800
