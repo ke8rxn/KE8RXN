@@ -3,9 +3,33 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-30 02:25:20 UTC
+; Generated: 2026-12-30 02:30:32 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 29 at 6:20PM PST by NWS San Francisco CA\nExpires: 2026-12-30 03:00 Z\nAt 620 PM PST, Doppler radar was tracking a shower near San Pablo, moving northeast at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Concord, Richmond, Pittsburg, Martinez, San Pablo, El Cerrito, Hercules, Pinole, Port Costa, Rodeo, El Sobrante, Tara Hills, Rollingwood, Clyde, West Pittsburg Cdp, West Pittsburg, Crockett and Vine Hill.\nGenerated: 2026-12-30 02:25:20 UTC"
+Line: 2,,"Special Weather Statement issued December 29 at 6:30PM PST by NWS San Francisco CA\nExpires: 2026-12-30 03:00 Z\nAt 630 PM PST, Doppler radar was tracking a shower 7 miles west of Daly City, moving northeast at 45 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... San Francisco, Daly City, South San Francisco, San Bruno, Pacifica, Brisbane, Colma and Broadmoor.\nGenerated: 2026-12-30 02:30:32 UTC"
+  37.7800, -122.5100
+  37.7900, -122.4900
+  37.8100, -122.4800
+  37.8100, -122.4100
+  37.7900, -122.3900
+  37.7500, -122.3800
+  37.7500, -122.3900
+  37.7400, -122.3800
+  37.7300, -122.3800
+  37.7300, -122.3600
+  37.7100, -122.3600
+  37.7200, -122.3900
+  37.7100, -122.3800
+  37.7100, -122.3900
+  37.6700, -122.3800
+  37.6600, -122.4000
+  37.6600, -122.3700
+  37.6000, -122.5000
+  37.6600, -122.4900
+  37.7800, -122.5100
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 29 at 6:20PM PST by NWS San Francisco CA\nExpires: 2026-12-30 03:00 Z\nAt 620 PM PST, Doppler radar was tracking a shower near San Pablo, moving northeast at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Concord, Richmond, Pittsburg, Martinez, San Pablo, El Cerrito, Hercules, Pinole, Port Costa, Rodeo, El Sobrante, Tara Hills, Rollingwood, Clyde, West Pittsburg Cdp, West Pittsburg, Crockett and Vine Hill.\nGenerated: 2026-12-30 02:30:32 UTC"
   37.9800, -122.3600
   38.0100, -122.3700
   38.0100, -122.3000
@@ -29,7 +53,7 @@ Line: 2,,"Special Weather Statement issued December 29 at 6:20PM PST by NWS San 
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 29 at 6:16PM PST by NWS San Francisco CA\nExpires: 2026-12-30 02:45 Z\nAt 616 PM PST, Doppler radar was tracking a shower over San Rafael, moving northeast at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... San Rafael, Mill Valley, San Anselmo, Larkspur, Corte Madera, Tiburon, Kentfield, Tamalpais-Homestead, Strawberry, Tamalpais-Homestead Valley, Ross and Santa Venetia.\nGenerated: 2026-12-30 02:25:20 UTC"
+Line: 2,,"Special Weather Statement issued December 29 at 6:16PM PST by NWS San Francisco CA\nExpires: 2026-12-30 02:45 Z\nAt 616 PM PST, Doppler radar was tracking a shower over San Rafael, moving northeast at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... San Rafael, Mill Valley, San Anselmo, Larkspur, Corte Madera, Tiburon, Kentfield, Tamalpais-Homestead, Strawberry, Tamalpais-Homestead Valley, Ross and Santa Venetia.\nGenerated: 2026-12-30 02:30:32 UTC"
   37.9600, -122.6200
   38.0200, -122.5000
   37.9900, -122.4500
@@ -44,28 +68,4 @@ Line: 2,,"Special Weather Statement issued December 29 at 6:16PM PST by NWS San 
   37.8800, -122.5200
   37.8700, -122.5700
   37.9600, -122.6200
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 29 at 5:56PM PST by NWS San Francisco CA\nExpires: 2026-12-30 02:30 Z\nAt 556 PM PST, Doppler radar was tracking a shower over Stinson Beach, or 6 miles southwest of San Rafael, moving east at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... San Rafael, Novato, Mill Valley, San Anselmo, Larkspur, Corte Madera, Tiburon, Fairfax, Sausalito, Kentfield, Lucas Valley-Marinwood, San Geronimo, Stinson Beach, Tamalpais-Homestead, Tamalpais-Homestead Valley, Strawberry, Muir Beach, Black Point-Green Point, Ross and Belvedere.\nGenerated: 2026-12-30 02:25:20 UTC"
-  37.9000, -122.7200
-  38.0900, -122.6900
-  38.1300, -122.4200
-  38.1100, -122.4900
-  38.0200, -122.5000
-  37.9900, -122.4500
-  37.9700, -122.5100
-  37.9500, -122.4900
-  37.9500, -122.4700
-  37.9400, -122.4800
-  37.9500, -122.5400
-  37.8700, -122.4600
-  37.8600, -122.4600
-  37.9000, -122.5000
-  37.8800, -122.5000
-  37.9000, -122.5200
-  37.8300, -122.4800
-  37.8200, -122.5300
-  37.9300, -122.6900
-  37.9000, -122.7200
 End:
