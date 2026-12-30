@@ -3,9 +3,33 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-30 01:55:22 UTC
+; Generated: 2026-12-30 02:00:38 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 29 at 5:44PM PST by NWS San Francisco CA\nExpires: 2026-12-30 02:15 Z\nAt 544 PM PST, Doppler radar was tracking a shower near Napa, moving east at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Napa and American Canyon.\nGenerated: 2026-12-30 01:55:22 UTC"
+Line: 2,,"Special Weather Statement issued December 29 at 5:56PM PST by NWS San Francisco CA\nExpires: 2026-12-30 02:30 Z\nAt 556 PM PST, Doppler radar was tracking a shower over Stinson Beach, or 6 miles southwest of San Rafael, moving east at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... San Rafael, Novato, Mill Valley, San Anselmo, Larkspur, Corte Madera, Tiburon, Fairfax, Sausalito, Kentfield, Lucas Valley-Marinwood, San Geronimo, Stinson Beach, Tamalpais-Homestead, Tamalpais-Homestead Valley, Strawberry, Muir Beach, Black Point-Green Point, Ross and Belvedere.\nGenerated: 2026-12-30 02:00:38 UTC"
+  37.9000, -122.7200
+  38.0900, -122.6900
+  38.1300, -122.4200
+  38.1100, -122.4900
+  38.0200, -122.5000
+  37.9900, -122.4500
+  37.9700, -122.5100
+  37.9500, -122.4900
+  37.9500, -122.4700
+  37.9400, -122.4800
+  37.9500, -122.5400
+  37.8700, -122.4600
+  37.8600, -122.4600
+  37.9000, -122.5000
+  37.8800, -122.5000
+  37.9000, -122.5200
+  37.8300, -122.4800
+  37.8200, -122.5300
+  37.9300, -122.6900
+  37.9000, -122.7200
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 29 at 5:44PM PST by NWS San Francisco CA\nExpires: 2026-12-30 02:15 Z\nAt 544 PM PST, Doppler radar was tracking a shower near Napa, moving east at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... Napa and American Canyon.\nGenerated: 2026-12-30 02:00:38 UTC"
   38.1400, -122.4300
   38.3400, -122.3800
   38.4100, -122.1100
@@ -27,24 +51,4 @@ Line: 2,,"Special Weather Statement issued December 29 at 5:44PM PST by NWS San 
   38.1600, -122.4100
   38.1400, -122.4100
   38.1400, -122.4300
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 29 at 5:32PM PST by NWS San Francisco CA\nExpires: 2026-12-30 02:00 Z\nAt 532 PM PST, Doppler radar was tracking a shower 5 miles west of San Geronimo, or 12 miles west of San Rafael, moving northeast at 40 mph.  HAZARD...Wind gusts up to 50 mph.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.  Locations impacted include... San Rafael, Novato, Mill Valley, San Anselmo, Larkspur, Corte Madera, Fairfax, Lucas Valley-Marinwood, San Geronimo, Kentfield, Black Point-Green Point, Stinson Beach, Ross, Woodacre, Lagunitas-Forest Knolls, Santa Venetia and Bolinas.\nGenerated: 2026-12-30 01:55:22 UTC"
-  38.2300, -122.4400
-  38.1600, -122.4000
-  38.1100, -122.4900
-  38.0200, -122.5000
-  37.9900, -122.4500
-  37.9700, -122.5100
-  37.9500, -122.4700
-  37.9400, -122.4800
-  37.9400, -122.4900
-  37.9500, -122.5400
-  37.9200, -122.4900
-  37.8900, -122.6400
-  37.9300, -122.7000
-  37.8900, -122.7000
-  38.0100, -122.8400
-  38.2300, -122.4400
 End:
