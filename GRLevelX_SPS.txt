@@ -3,9 +3,9 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-31 03:25:35 UTC
+; Generated: 2026-12-31 03:30:39 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 30 at 7:15PM PST by NWS San Francisco CA\nExpires: 2026-12-31 03:45 Z\nAt 715 PM PST, Doppler radar was tracking a rain shower crossing into Walnut Creek.  HAZARD...Pea size hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Hail may accumulate on roadways causing hazardous travel.  Locations impacted include... Walnut Creek, Danville, Lafayette, Moraga, Alamo and Waldon.\nGenerated: 2026-12-31 03:25:35 UTC"
+Line: 2,,"Special Weather Statement issued December 30 at 7:15PM PST by NWS San Francisco CA\nExpires: 2026-12-31 03:45 Z\nAt 715 PM PST, Doppler radar was tracking a rain shower crossing into Walnut Creek.  HAZARD...Pea size hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Hail may accumulate on roadways causing hazardous travel.  Locations impacted include... Walnut Creek, Danville, Lafayette, Moraga, Alamo and Waldon.\nGenerated: 2026-12-31 03:30:39 UTC"
   37.8100, -122.1400
   37.9400, -122.0600
   37.8800, -121.9300
@@ -18,7 +18,7 @@ Line: 2,,"Special Weather Statement issued December 30 at 7:15PM PST by NWS San 
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 30 at 7:08PM PST by NWS San Francisco CA\nExpires: 2026-12-31 03:45 Z\nA thunderstorm capable of producing accumulating pea sized hail was spotted on Doppler radar moving through South San Francisco.\nGenerated: 2026-12-31 03:25:35 UTC"
+Line: 2,,"Special Weather Statement issued December 30 at 7:08PM PST by NWS San Francisco CA\nExpires: 2026-12-31 03:45 Z\nA thunderstorm capable of producing accumulating pea sized hail was spotted on Doppler radar moving through South San Francisco.\nGenerated: 2026-12-31 03:30:39 UTC"
   37.6800, -122.5000
   37.7500, -122.3800
   37.7300, -122.3600
@@ -36,28 +36,4 @@ Line: 2,,"Special Weather Statement issued December 30 at 7:08PM PST by NWS San 
   37.5900, -122.5200
   37.6100, -122.5000
   37.6800, -122.5000
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 30 at 6:28PM PST by NWS Eureka CA\nExpires: 2026-12-31 03:30 Z\nAt 628 PM PST, Doppler radar was tracking a line of strong thunderstorms extending from 17 miles west of Jack McNamera Field to 8 miles southwest of Klamath, moving northeast at 45 mph.  HAZARD...Wind gusts up to 40 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Crescent City, Jedediah Smith State Park, Klamath, Jack McNamera Field, Gasquet, Bertsch-Oceanview, Smith River, Crescent City North, Fort Dick, Requa and Klamath Glen.\nGenerated: 2026-12-31 03:25:35 UTC"
-  42.0000, -123.7200
-  41.8900, -123.6200
-  41.8800, -123.6500
-  41.8400, -123.6700
-  41.8300, -123.7000
-  41.8000, -123.6700
-  41.7800, -123.6900
-  41.6900, -123.6600
-  41.4700, -123.9800
-  41.4500, -124.0400
-  41.4300, -124.0300
-  41.4000, -124.0700
-  41.5500, -124.0800
-  41.6600, -124.1400
-  41.7200, -124.1500
-  41.7400, -124.1600
-  41.7700, -124.2500
-  41.8900, -124.2100
-  42.0000, -124.2100
-  42.0000, -123.7200
 End:
