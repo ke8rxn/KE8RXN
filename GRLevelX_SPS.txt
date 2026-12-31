@@ -3,9 +3,22 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-31 03:15:24 UTC
+; Generated: 2026-12-31 03:20:20 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 30 at 7:08PM PST by NWS San Francisco CA\nExpires: 2026-12-31 03:45 Z\nA thunderstorm capable of producing accumulating pea sized hail was spotted on Doppler radar moving through South San Francisco.\nGenerated: 2026-12-31 03:15:24 UTC"
+Line: 2,,"Special Weather Statement issued December 30 at 7:15PM PST by NWS San Francisco CA\nExpires: 2026-12-31 03:45 Z\nAt 715 PM PST, Doppler radar was tracking a rain shower crossing into Walnut Creek.  HAZARD...Pea size hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Hail may accumulate on roadways causing hazardous travel.  Locations impacted include... Walnut Creek, Danville, Lafayette, Moraga, Alamo and Waldon.\nGenerated: 2026-12-31 03:20:20 UTC"
+  37.8100, -122.1400
+  37.9400, -122.0600
+  37.8800, -121.9300
+  37.7700, -122.0500
+  37.7700, -122.0600
+  37.7900, -122.0800
+  37.8000, -122.1000
+  37.8000, -122.1200
+  37.8100, -122.1400
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 30 at 7:08PM PST by NWS San Francisco CA\nExpires: 2026-12-31 03:45 Z\nA thunderstorm capable of producing accumulating pea sized hail was spotted on Doppler radar moving through South San Francisco.\nGenerated: 2026-12-31 03:20:20 UTC"
   37.6800, -122.5000
   37.7500, -122.3800
   37.7300, -122.3600
@@ -26,7 +39,7 @@ Line: 2,,"Special Weather Statement issued December 30 at 7:08PM PST by NWS San 
 End:
 
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 30 at 6:28PM PST by NWS Eureka CA\nExpires: 2026-12-31 03:30 Z\nAt 628 PM PST, Doppler radar was tracking a line of strong thunderstorms extending from 17 miles west of Jack McNamera Field to 8 miles southwest of Klamath, moving northeast at 45 mph.  HAZARD...Wind gusts up to 40 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Crescent City, Jedediah Smith State Park, Klamath, Jack McNamera Field, Gasquet, Bertsch-Oceanview, Smith River, Crescent City North, Fort Dick, Requa and Klamath Glen.\nGenerated: 2026-12-31 03:15:24 UTC"
+Line: 2,,"Special Weather Statement issued December 30 at 6:28PM PST by NWS Eureka CA\nExpires: 2026-12-31 03:30 Z\nAt 628 PM PST, Doppler radar was tracking a line of strong thunderstorms extending from 17 miles west of Jack McNamera Field to 8 miles southwest of Klamath, moving northeast at 45 mph.  HAZARD...Wind gusts up to 40 mph and pea size hail.  SOURCE...Radar indicated.  IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.  Locations impacted include... Crescent City, Jedediah Smith State Park, Klamath, Jack McNamera Field, Gasquet, Bertsch-Oceanview, Smith River, Crescent City North, Fort Dick, Requa and Klamath Glen.\nGenerated: 2026-12-31 03:20:20 UTC"
   42.0000, -123.7200
   41.8900, -123.6200
   41.8800, -123.6500
