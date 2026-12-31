@@ -3,25 +3,33 @@ Title: Special Weather Statements
 Font: 0, 11, 1, "Arial"
 Font: 1, 11, 1, "Arial"
 
-; Generated: 2026-12-31 06:10:40 UTC
+; Generated: 2026-12-31 06:15:20 UTC
 Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 30 at 9:58PM PST by NWS San Francisco CA\nExpires: 2026-12-31 06:30 Z\nAt 958 PM PST, Doppler radar was tracking a strong thunderstorm over Boyes Hot Springs, or 6 miles northeast of Petaluma, moving northeast at 35 mph.  HAZARD...Pea size hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible.  Locations impacted include... Sonoma, St. Helena, Boyes Hot Springs, Yountville, Fetters Hot Spring, Fetters Hot Springs-Agua Caliente, Eldridge, Glen Ellen, El Verano, Deer Park and Temelec.\nGenerated: 2026-12-31 06:10:40 UTC"
+Line: 2,,"Special Weather Statement issued December 30 at 10:12PM PST by NWS San Francisco CA\nExpires: 2026-12-31 06:45 Z\nAt 1012 PM PST, Doppler radar was tracking a strong thunderstorm 7 miles northwest of Dillon Beach, or 21 miles west of Rohnert Park, moving north at 25 mph.  HAZARD...Pea size hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible.  Locations impacted include... Forestville, Guerneville, Monte Rio, Occidental, Bodega Bay and Graton.\nGenerated: 2026-12-31 06:15:20 UTC"
+  38.5800, -123.0800
+  38.5000, -122.8200
+  38.2700, -122.9800
+  38.3100, -123.0200
+  38.3100, -123.0500
+  38.3200, -123.0500
+  38.3200, -123.0400
+  38.3400, -123.0600
+  38.3000, -123.0600
+  38.3200, -123.0800
+  38.3300, -123.0700
+  38.3600, -123.0700
+  38.3900, -123.0900
+  38.3900, -123.1000
+  38.4100, -123.1000
+  38.4400, -123.1300
+  38.5800, -123.0800
+End:
+
+Color: 222 184 135
+Line: 2,,"Special Weather Statement issued December 30 at 9:58PM PST by NWS San Francisco CA\nExpires: 2026-12-31 06:30 Z\nAt 958 PM PST, Doppler radar was tracking a strong thunderstorm over Boyes Hot Springs, or 6 miles northeast of Petaluma, moving northeast at 35 mph.  HAZARD...Pea size hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible.  Locations impacted include... Sonoma, St. Helena, Boyes Hot Springs, Yountville, Fetters Hot Spring, Fetters Hot Springs-Agua Caliente, Eldridge, Glen Ellen, El Verano, Deer Park and Temelec.\nGenerated: 2026-12-31 06:15:20 UTC"
   38.2800, -122.6500
   38.5800, -122.4200
   38.5000, -122.2000
   38.2200, -122.5400
   38.2800, -122.6500
-End:
-
-Color: 222 184 135
-Line: 2,,"Special Weather Statement issued December 30 at 9:46PM PST by NWS San Francisco CA\nExpires: 2026-12-31 06:15 Z\nAt 946 PM PST, Doppler radar was tracking a shower over Calistoga, or 10 miles northeast of Santa Rosa, moving northeast at 35 mph.  HAZARD...Pea size hail.  SOURCE...Radar indicated.  IMPACT...Minor damage to outdoor objects is possible. Hail may accumulate on roadways causing hazardous travel.  Locations impacted include... Calistoga and Angwin.\nGenerated: 2026-12-31 06:10:40 UTC"
-  38.5800, -122.7000
-  38.6700, -122.6200
-  38.7100, -122.4600
-  38.7700, -122.4200
-  38.7700, -122.4000
-  38.7800, -122.4100
-  38.6800, -122.2700
-  38.4900, -122.5900
-  38.5800, -122.7000
 End:
